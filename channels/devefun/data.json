@@ -1,19 +1,19 @@
 [
   {
     "index": 1,
-    "post_url": "https://t.me/devefun/4847",
-    "post_id": "devefun/4847",
-    "date": "2026-12-16T05:23:01+00:00",
-    "date_unix": 1797398581,
+    "post_url": "https://t.me/devefun/4848",
+    "post_id": "devefun/4848",
+    "date": "2026-12-18T05:28:25+00:00",
+    "date_unix": 1797571705,
     "edit_date": null,
     "edit_date_unix": null,
     "author": null,
     "author_url": null,
-    "text": "پایان دوران IDEهای سنتی؛ تغییر مسیر بزرگ JetBrains\n\nشرکت JetBrains پس از ۲۶ سال توسعه محیط‌های برنامه‌نویسی، در مطلبی جدید رسماً اعلام کرده که دوران IDE به شکلی که تاکنون می‌شناختیم، رو به پایان است.\n\nبرنامه‌نویسان زمان کمتری را در محیط‌های توسعه سپری می‌کنند. وظایف را به ایجنت‌های هوش مصنوعی می‌سپارند، خروجی را بررسی می‌کنند و در صورت نیاز، چند خط کد را تغییر می‌دهند.\n\nجت‌برینز تصمیم گرفته به‌جای تمرکز بر محیط ویرایش کد، موتور تحلیل و شناخت کد خود (Code Intelligence) را در اختیار ایجنت‌ها قرار دهد.\n\n🔹 استراتژی جدید جت‌برینز چهار بخش اصلی دارد:\n\n• ابزار IDE CLI: دسترسی ایجنت‌ها به موتور تحلیل کد، بدون نیاز به اجرای محیط توسعه.\n\n• ابزار JetBrains Air: مدیریت و اجرای هم‌زمان چند ایجنت و حتی کنترل آن‌ها از طریق گوشی.\n\n• محیط JetBrains Focus: یک محیط توسعه یکپارچه برای زبان‌های برنامه‌نویسی، مخازن کد و ایجنت‌های مختلف.\n\n• ارائه قابلیت‌های تحلیل کد جت‌برینز در سایر ویرایشگرها، از جمله VS Code.\n\nدر آزمایشی که شرکت نتفلیکس روی پروژه‌های واقعی خود انجام داده، اتصال موتور تحلیل کد جت‌برینز به ایجنت‌های Claude Code و Codex باعث افزایش ۲۰ تا ۳۰ درصدی بهره‌وری، کاهش مصرف توکن و زمان اجرا شده است.\n\nاما مهم‌ترین بخش این خبر:\n\nجت‌برینز از سال ۲۰۲۷ به‌تدریج تمرکز توسعه IDEهای فعلی خود را به محصول جدید JetBrains Focus منتقل خواهد کرد.\n\nاین محصول دارای یک ویرایشگر پایه رایگان خواهد بود و قابلیت‌های تخصصی زبان‌های برنامه‌نویسی از طریق افزونه‌ها ارائه خواهند شد. اشتراک‌های فعلی نیز برای افزونه‌های متناظر معتبر خواهند بود.\n\nنسخه دسترسی زودهنگام آن برای اوایل سال ۲۰۲۷ برنامه‌ریزی شده است.\n\n💡 نکته جالب این تغییر مسیر این است که حتی شرکتی که کسب‌وکارش بر پایه ساخت ابزارهای کدنویسی شکل گرفته، حالا آینده خود را بیشتر در «فهم کد» می‌بیند تا «نوشتن کد».\n\nبه نظر می‌رسد محیط توسعه آینده، بیش از آنکه محل نوشتن کد باشد، محیطی برای مدیریت، نظارت و ارزیابی کار ایجنت‌ها خواهد بود.\n\nمنبع:\nhttps://blog.jetbrains.com/blog/2026/12/15/redefining-the-ide-intelligence-delivered-everywhere/",
-    "text_html": "<b>پایان دوران IDEهای سنتی؛ تغییر مسیر بزرگ JetBrains<br/></b><br/>شرکت JetBrains پس از ۲۶ سال توسعه محیط‌های برنامه‌نویسی، در مطلبی جدید رسماً اعلام کرده که دوران IDE به شکلی که تاکنون می‌شناختیم، رو به پایان است.<br/><br/>برنامه‌نویسان زمان کمتری را در محیط‌های توسعه سپری می‌کنند. وظایف را به ایجنت‌های هوش مصنوعی می‌سپارند، خروجی را بررسی می‌کنند و در صورت نیاز، چند خط کد را تغییر می‌دهند.<br/><br/>جت‌برینز تصمیم گرفته به‌جای تمرکز بر محیط ویرایش کد، موتور تحلیل و شناخت کد خود (Code Intelligence) را در اختیار ایجنت‌ها قرار دهد.<br/><br/><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94B9.png')\"><b>🔹</b></i> استراتژی جدید جت‌برینز چهار بخش اصلی دارد:<br/><br/>• ابزار IDE CLI: دسترسی ایجنت‌ها به موتور تحلیل کد، بدون نیاز به اجرای محیط توسعه.<br/><br/>• ابزار JetBrains Air: مدیریت و اجرای هم‌زمان چند ایجنت و حتی کنترل آن‌ها از طریق گوشی.<br/><br/>• محیط JetBrains Focus: یک محیط توسعه یکپارچه برای زبان‌های برنامه‌نویسی، مخازن کد و ایجنت‌های مختلف.<br/><br/>• ارائه قابلیت‌های تحلیل کد جت‌برینز در سایر ویرایشگرها، از جمله VS Code.<br/><br/>در آزمایشی که شرکت نتفلیکس روی پروژه‌های واقعی خود انجام داده، اتصال موتور تحلیل کد جت‌برینز به ایجنت‌های Claude Code و Codex باعث افزایش ۲۰ تا ۳۰ درصدی بهره‌وری، کاهش مصرف توکن و زمان اجرا شده است.<br/><br/>اما مهم‌ترین بخش این خبر:<br/><br/>جت‌برینز از سال ۲۰۲۷ به‌تدریج تمرکز توسعه IDEهای فعلی خود را به محصول جدید <b>JetBrains Focus </b>منتقل خواهد کرد.<br/><br/>این محصول دارای یک ویرایشگر پایه رایگان خواهد بود و قابلیت‌های تخصصی زبان‌های برنامه‌نویسی از طریق افزونه‌ها ارائه خواهند شد. اشتراک‌های فعلی نیز برای افزونه‌های متناظر معتبر خواهند بود.<br/><br/>نسخه دسترسی زودهنگام آن برای اوایل سال ۲۰۲۷ برنامه‌ریزی شده است.<br/><br/><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F92A1.png')\"><b>💡</b></i> نکته جالب این تغییر مسیر این است که حتی شرکتی که کسب‌وکارش بر پایه ساخت ابزارهای کدنویسی شکل گرفته، حالا آینده خود را بیشتر در «فهم کد» می‌بیند تا «نوشتن کد».<br/><br/>به نظر می‌رسد محیط توسعه آینده، بیش از آنکه محل نوشتن کد باشد، محیطی برای مدیریت، نظارت و ارزیابی کار ایجنت‌ها خواهد بود.<br/><br/>منبع:<br/><a href=\"https://blog.jetbrains.com/blog/2026/12/15/redefining-the-ide-intelligence-delivered-everywhere/\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm('Open this link?\\n\\n'+this.href);\">https://blog.jetbrains.com/blog/2026/12/15/redefining-the-ide-intelligence-delivered-everywhere/</a>",
+    "text": "لیست قیمت ها\n\n@devefun",
+    "text_html": "<b>لیست قیمت ها</b><br/><br/><a href=\"https://t.me/devefun\" target=\"_blank\">@devefun</a>",
     "is_edited": false,
-    "views": 588,
-    "views_raw": "588",
+    "views": 628,
+    "views_raw": "628",
     "forward": {
       "forwarded": false,
       "from": null,
@@ -33,23 +33,23 @@
       "items": [
         {
           "type": "photo",
-          "post_id": "devefun/4847",
-          "url": "https://cdn4.telesco.pe/file/jehd6MiJpjpZkA0611-JuYn43yA3jqpcPv5IyWy2tfwnz7baQpD47pkIAj4ZNJQCsY-T7jWRCs1MRipjtcPKsNfks1tQwvznhq2cNqfohLit8Xd-iUDRkOyYgj6JBGGPsP8DAbR4aw--RD0tnBuqMSW4m_iEQlV-eA7035sOPyqAg2Sd62yCdVL6XziCdfjSiQ6ap6cggxYqWBRPefNP48uDIJlmHDMOX2NhXqx37kwfKfkY6vg3soEjMP6eA_UNTEUnoCTXsWXSK_I32WodQNzxNfBWqq0EhwHU2DoZmpl5j9TMW9Zhxk6WEjN4x1_I0phj1Z2f7ZZTeXpw_5M8ug.jpg",
-          "full_url": "https://cdn4.telesco.pe/file/jehd6MiJpjpZkA0611-JuYn43yA3jqpcPv5IyWy2tfwnz7baQpD47pkIAj4ZNJQCsY-T7jWRCs1MRipjtcPKsNfks1tQwvznhq2cNqfohLit8Xd-iUDRkOyYgj6JBGGPsP8DAbR4aw--RD0tnBuqMSW4m_iEQlV-eA7035sOPyqAg2Sd62yCdVL6XziCdfjSiQ6ap6cggxYqWBRPefNP48uDIJlmHDMOX2NhXqx37kwfKfkY6vg3soEjMP6eA_UNTEUnoCTXsWXSK_I32WodQNzxNfBWqq0EhwHU2DoZmpl5j9TMW9Zhxk6WEjN4x1_I0phj1Z2f7ZZTeXpw_5M8ug.jpg",
+          "post_id": "devefun/4848",
+          "url": "https://cdn4.telesco.pe/file/qnO_ckAObPO9Q-cc4nBSDPZBzfQDlMIE-OJilntTfcJkHL_zvyfb_jdJaYz62rZI7gBa9-DQKEn0e9f0FUaKW7UIteVoNbOetfmK96Tz1aYFVCKjqRGEUetrvE_o6WIztW28zNfeXr02pr1pCeyKQxDf8AploOxCb71HS89vJEJIpuuX6HFoi5A2PGpb5W07nJ5BuctkObNaE66MrYrdZ1C_jkMV_SNql5NOEYiS5bG0HKcXZPvwIl_s9HG26apdHpy_5220oh__BPejGTxNVB2GZzLfDH-oMLByGJLIiU0mWFl2AGLEN0d0l2TZfzrn1cQWKf4mSRH-6nDHC2KJFA.jpg",
+          "full_url": "https://cdn4.telesco.pe/file/qnO_ckAObPO9Q-cc4nBSDPZBzfQDlMIE-OJilntTfcJkHL_zvyfb_jdJaYz62rZI7gBa9-DQKEn0e9f0FUaKW7UIteVoNbOetfmK96Tz1aYFVCKjqRGEUetrvE_o6WIztW28zNfeXr02pr1pCeyKQxDf8AploOxCb71HS89vJEJIpuuX6HFoi5A2PGpb5W07nJ5BuctkObNaE66MrYrdZ1C_jkMV_SNql5NOEYiS5bG0HKcXZPvwIl_s9HG26apdHpy_5220oh__BPejGTxNVB2GZzLfDH-oMLByGJLIiU0mWFl2AGLEN0d0l2TZfzrn1cQWKf4mSRH-6nDHC2KJFA.jpg",
           "thumbnail": null,
-          "local_path": "channels/devefun/media/photo/devefun_4847_0.jpg",
-          "raw_url": "https://raw.githubusercontent.com/FutureCodeSystems/telscraper/main/channels/devefun/media/photo/devefun_4847_0.jpg",
+          "local_path": "channels/devefun/media/photo/devefun_4848_0.jpg",
+          "raw_url": "https://raw.githubusercontent.com/FutureCodeSystems/telscraper/main/channels/devefun/media/photo/devefun_4848_0.jpg",
           "size_bytes": 11549
         },
         {
           "type": "photo",
-          "post_id": "devefun/4847",
-          "url": "https://cdn4.telesco.pe/file/aZN8XUoJ6nCo3DwNtJ1HiZCKKuRHy4S7lbEfYlyoKVRnXkcGZ9ZIQwY3j6PmfvnYEtWrqgBc9vYLSFYcYZIyItvCckhEabAxBEddfj65YsAlJzpLyW288cWA5D0auhqW9lvDUkmoJi1vkg3Kabp6cUhSwBVd1CNnnxVV-2p5foVpUI12ifGH0uJXzqj8JWCRpTe5pzUUa8-zW4ItmiuBULRGF1zX9hGZQSPsaGiK_GWCu80Y_TjkGU-_3T-bc-5wVfAU1qcGZuH521ZgpjWVrp0RWMWK8wcDND0h9jLZbnIuU3FiAizRIBj0lM0YPY9vrDc31vN2Ve6Nhp-DRRLFoQ.jpg",
-          "full_url": "https://cdn4.telesco.pe/file/aZN8XUoJ6nCo3DwNtJ1HiZCKKuRHy4S7lbEfYlyoKVRnXkcGZ9ZIQwY3j6PmfvnYEtWrqgBc9vYLSFYcYZIyItvCckhEabAxBEddfj65YsAlJzpLyW288cWA5D0auhqW9lvDUkmoJi1vkg3Kabp6cUhSwBVd1CNnnxVV-2p5foVpUI12ifGH0uJXzqj8JWCRpTe5pzUUa8-zW4ItmiuBULRGF1zX9hGZQSPsaGiK_GWCu80Y_TjkGU-_3T-bc-5wVfAU1qcGZuH521ZgpjWVrp0RWMWK8wcDND0h9jLZbnIuU3FiAizRIBj0lM0YPY9vrDc31vN2Ve6Nhp-DRRLFoQ.jpg",
+          "post_id": "devefun/4848",
+          "url": "https://cdn4.telesco.pe/file/PtlHRRIaR96UcvBV1eo8kqR2JlowwZC8JYKI3ROeM7_DxkGlJr6IynG2O0im4FUwlCrRW9zSAzh4KaDabxgXFifTjt8lVSTXZnZpHSpwh8fw7VFn1D8p_wko-okP5vuZy6LX9krrWDjcy254SrLAZzHhFjUZrrzbUvmG2jyIlTdo0YTsbylsGM3jzRJLkl3t7m3r4YAMHVkB8DA0dAeDprgN032EqrGSWBbW_NtIOoDHUrogzV4mFrtKpqU2DRGc1L3y9YBmllZEdsofSHwvD1D2zWdPPTYjWRp0VSDs6Uu63kq__6ncn2CB_D4Xov43jAA8ZbyRecGPBMaT8LvZBg.jpg",
+          "full_url": "https://cdn4.telesco.pe/file/PtlHRRIaR96UcvBV1eo8kqR2JlowwZC8JYKI3ROeM7_DxkGlJr6IynG2O0im4FUwlCrRW9zSAzh4KaDabxgXFifTjt8lVSTXZnZpHSpwh8fw7VFn1D8p_wko-okP5vuZy6LX9krrWDjcy254SrLAZzHhFjUZrrzbUvmG2jyIlTdo0YTsbylsGM3jzRJLkl3t7m3r4YAMHVkB8DA0dAeDprgN032EqrGSWBbW_NtIOoDHUrogzV4mFrtKpqU2DRGc1L3y9YBmllZEdsofSHwvD1D2zWdPPTYjWRp0VSDs6Uu63kq__6ncn2CB_D4Xov43jAA8ZbyRecGPBMaT8LvZBg.jpg",
           "thumbnail": null,
-          "local_path": "channels/devefun/media/photo/devefun_4847_1.jpg",
-          "raw_url": "https://raw.githubusercontent.com/FutureCodeSystems/telscraper/main/channels/devefun/media/photo/devefun_4847_1.jpg",
-          "size_bytes": 61940
+          "local_path": "channels/devefun/media/photo/devefun_4848_1.jpg",
+          "raw_url": "https://raw.githubusercontent.com/FutureCodeSystems/telscraper/main/channels/devefun/media/photo/devefun_4848_1.jpg",
+          "size_bytes": 133474
         }
       ]
     },
@@ -71,6 +71,89 @@
   },
   {
     "index": 2,
+    "post_url": "https://t.me/devefun/4847",
+    "post_id": "devefun/4847",
+    "date": "2026-12-16T05:23:01+00:00",
+    "date_unix": 1797398581,
+    "edit_date": null,
+    "edit_date_unix": null,
+    "author": null,
+    "author_url": null,
+    "text": "پایان دوران IDEهای سنتی؛ تغییر مسیر بزرگ JetBrains\n\nشرکت JetBrains پس از ۲۶ سال توسعه محیط‌های برنامه‌نویسی، در مطلبی جدید رسماً اعلام کرده که دوران IDE به شکلی که تاکنون می‌شناختیم، رو به پایان است.\n\nبرنامه‌نویسان زمان کمتری را در محیط‌های توسعه سپری می‌کنند. وظایف را به ایجنت‌های هوش مصنوعی می‌سپارند، خروجی را بررسی می‌کنند و در صورت نیاز، چند خط کد را تغییر می‌دهند.\n\nجت‌برینز تصمیم گرفته به‌جای تمرکز بر محیط ویرایش کد، موتور تحلیل و شناخت کد خود (Code Intelligence) را در اختیار ایجنت‌ها قرار دهد.\n\n🔹 استراتژی جدید جت‌برینز چهار بخش اصلی دارد:\n\n• ابزار IDE CLI: دسترسی ایجنت‌ها به موتور تحلیل کد، بدون نیاز به اجرای محیط توسعه.\n\n• ابزار JetBrains Air: مدیریت و اجرای هم‌زمان چند ایجنت و حتی کنترل آن‌ها از طریق گوشی.\n\n• محیط JetBrains Focus: یک محیط توسعه یکپارچه برای زبان‌های برنامه‌نویسی، مخازن کد و ایجنت‌های مختلف.\n\n• ارائه قابلیت‌های تحلیل کد جت‌برینز در سایر ویرایشگرها، از جمله VS Code.\n\nدر آزمایشی که شرکت نتفلیکس روی پروژه‌های واقعی خود انجام داده، اتصال موتور تحلیل کد جت‌برینز به ایجنت‌های Claude Code و Codex باعث افزایش ۲۰ تا ۳۰ درصدی بهره‌وری، کاهش مصرف توکن و زمان اجرا شده است.\n\nاما مهم‌ترین بخش این خبر:\n\nجت‌برینز از سال ۲۰۲۷ به‌تدریج تمرکز توسعه IDEهای فعلی خود را به محصول جدید JetBrains Focus منتقل خواهد کرد.\n\nاین محصول دارای یک ویرایشگر پایه رایگان خواهد بود و قابلیت‌های تخصصی زبان‌های برنامه‌نویسی از طریق افزونه‌ها ارائه خواهند شد. اشتراک‌های فعلی نیز برای افزونه‌های متناظر معتبر خواهند بود.\n\nنسخه دسترسی زودهنگام آن برای اوایل سال ۲۰۲۷ برنامه‌ریزی شده است.\n\n💡 نکته جالب این تغییر مسیر این است که حتی شرکتی که کسب‌وکارش بر پایه ساخت ابزارهای کدنویسی شکل گرفته، ح��لا آینده خود را بیشتر در «فهم کد» می‌بیند تا «نوشتن کد».\n\nبه نظر می‌رسد محیط توسعه آینده، بیش از آنکه محل نوشتن کد باشد، محیطی برای مدیریت، نظارت و ارزیابی کار ایجنت‌ها خواهد بود.\n\nمنبع:\nhttps://blog.jetbrains.com/blog/2026/12/15/redefining-the-ide-intelligence-delivered-everywhere/",
+    "text_html": "<b>پایان دوران IDEهای سنتی؛ تغییر مسیر بزرگ JetBrains<br/></b><br/>شرکت JetBrains پس از ۲۶ سال توسعه محیط‌های برنامه‌نویسی، در مطلبی جدید رسماً اعلام کرده که دوران IDE به شکلی که تاکنون می‌شناختیم، رو به پایان است.<br/><br/>برنامه‌نویسان زمان کمتری را در محیط‌های توسعه سپری می‌کنند. وظایف را به ایجنت‌های هوش مصنوعی می‌سپارند، خروجی را بررسی می‌کنند و در صورت نیاز، چند خط کد را تغییر می‌دهند.<br/><br/>جت‌برینز تصمیم گرفته به‌جای تمرکز بر محیط ویرایش کد، موتور تحلیل و شناخت کد خود (Code Intelligence) را در اختیار ایجنت‌ها قرار دهد.<br/><br/><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94B9.png')\"><b>🔹</b></i> استراتژی جدید جت‌برینز چهار بخش اصلی دارد:<br/><br/>• ابزار IDE CLI: دسترسی ایجنت‌ها به موتور تحلیل کد، بدون نیاز به اجرای محیط توسعه.<br/><br/>• ابزار JetBrains Air: مدیریت و اجرای هم‌زمان چند ایجنت و حتی کنترل آن‌ها از طریق گوشی.<br/><br/>• محیط JetBrains Focus: یک محیط توسعه یکپارچه برای زبان‌های برنامه‌نویسی، مخازن کد و ایجنت‌های مختلف.<br/><br/>• ارائه قابلیت‌های تحلیل کد جت‌برینز در سایر ویرایشگرها، از جمله VS Code.<br/><br/>در آزمایشی که شرکت نتفلیکس روی پروژه‌های واقعی خود انجام داده، اتصال موتور تحلیل کد جت‌برینز به ایجنت‌های Claude Code و Codex باعث افزایش ۲۰ تا ۳۰ درصدی بهره‌وری، کاهش مصرف توکن و زمان اجرا شده است.<br/><br/>اما مهم‌ترین بخش این خبر:<br/><br/>جت‌برینز از سال ۲۰۲۷ به‌تدریج تمرکز توسعه IDEهای فعلی خود را به محصول جدید <b>JetBrains Focus </b>منتقل خواهد کرد.<br/><br/>این محصول دارای یک ویرایشگر پایه رایگان خواهد بود و قابلیت‌های تخصصی زبان‌های برنامه‌نویسی از طریق افزونه‌ها ارائه خواهند شد. اشتراک‌های فعلی نیز برای افزونه‌های متناظر معتبر خواهند بود.<br/><br/>نسخه دسترسی زودهنگام آن برای اوایل سال ۲۰۲۷ برنامه‌ریزی شده است.<br/><br/><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F92A1.png')\"><b>💡</b></i> نکته جالب این تغییر مسیر این است که حتی شرکتی که کسب‌وکارش بر پایه ساخت ابزارهای کدنویسی شکل گرفته، ح��لا آینده خود را بیشتر در «فهم کد» می‌بیند تا «نوشتن کد».<br/><br/>به نظر می‌رسد محیط توسعه آینده، بیش از آنکه محل نوشتن کد باشد، محیطی برای مدیریت، نظارت و ارزیابی کار ایجنت‌ها خواهد بود.<br/><br/>منبع:<br/><a href=\"https://blog.jetbrains.com/blog/2026/12/15/redefining-the-ide-intelligence-delivered-everywhere/\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm('Open this link?\\n\\n'+this.href);\">https://blog.jetbrains.com/blog/2026/12/15/redefining-the-ide-intelligence-delivered-everywhere/</a>",
+    "is_edited": false,
+    "views": 853,
+    "views_raw": "853",
+    "forward": {
+      "forwarded": false,
+      "from": null,
+      "from_url": null,
+      "date": null,
+      "date_unix": null
+    },
+    "reply": {
+      "is_reply": false,
+      "to_url": null,
+      "to_text": null
+    },
+    "pinned": false,
+    "media": {
+      "has_media": true,
+      "type": "album",
+      "items": [
+        {
+          "type": "photo",
+          "post_id": "devefun/4847",
+          "url": "https://cdn4.telesco.pe/file/qnO_ckAObPO9Q-cc4nBSDPZBzfQDlMIE-OJilntTfcJkHL_zvyfb_jdJaYz62rZI7gBa9-DQKEn0e9f0FUaKW7UIteVoNbOetfmK96Tz1aYFVCKjqRGEUetrvE_o6WIztW28zNfeXr02pr1pCeyKQxDf8AploOxCb71HS89vJEJIpuuX6HFoi5A2PGpb5W07nJ5BuctkObNaE66MrYrdZ1C_jkMV_SNql5NOEYiS5bG0HKcXZPvwIl_s9HG26apdHpy_5220oh__BPejGTxNVB2GZzLfDH-oMLByGJLIiU0mWFl2AGLEN0d0l2TZfzrn1cQWKf4mSRH-6nDHC2KJFA.jpg",
+          "full_url": "https://cdn4.telesco.pe/file/qnO_ckAObPO9Q-cc4nBSDPZBzfQDlMIE-OJilntTfcJkHL_zvyfb_jdJaYz62rZI7gBa9-DQKEn0e9f0FUaKW7UIteVoNbOetfmK96Tz1aYFVCKjqRGEUetrvE_o6WIztW28zNfeXr02pr1pCeyKQxDf8AploOxCb71HS89vJEJIpuuX6HFoi5A2PGpb5W07nJ5BuctkObNaE66MrYrdZ1C_jkMV_SNql5NOEYiS5bG0HKcXZPvwIl_s9HG26apdHpy_5220oh__BPejGTxNVB2GZzLfDH-oMLByGJLIiU0mWFl2AGLEN0d0l2TZfzrn1cQWKf4mSRH-6nDHC2KJFA.jpg",
+          "thumbnail": null,
+          "local_path": "channels/devefun/media/photo/devefun_4847_0.jpg",
+          "raw_url": "https://raw.githubusercontent.com/FutureCodeSystems/telscraper/main/channels/devefun/media/photo/devefun_4847_0.jpg",
+          "size_bytes": 11549
+        },
+        {
+          "type": "photo",
+          "post_id": "devefun/4847",
+          "url": "https://cdn4.telesco.pe/file/Q-NZyeIj7laT4FB1T_Ob6opXvgPcs2kHqQt2kFtXuyFuGsLoGUgWiEDbu1MiV-9gTCZPuGYsJqf-bmdPIFISsELixb2UWHlB6bvml_c6NKIGN45k-H29-Oabpc9x9BVVjq3DsWzrJEk-k12CARNv_wgWGp_p6D0QZJZOOQ0r-BuLg14P3NQ10PEgXdnWb1ShPBvBoQfkTquP-JS53lw4514cS7C2rI5yfHuizA54aW-XrA7z7l-qJylqNOmQIQQD7U0Z2fQfVHcyCfvKxZL-uWpO9m94Fe9hA5xVEBDBBZw5WwfHpEu85_d7NUj8x_lFHqZFfi-LNL-naxdOf7-Z2w.jpg",
+          "full_url": "https://cdn4.telesco.pe/file/Q-NZyeIj7laT4FB1T_Ob6opXvgPcs2kHqQt2kFtXuyFuGsLoGUgWiEDbu1MiV-9gTCZPuGYsJqf-bmdPIFISsELixb2UWHlB6bvml_c6NKIGN45k-H29-Oabpc9x9BVVjq3DsWzrJEk-k12CARNv_wgWGp_p6D0QZJZOOQ0r-BuLg14P3NQ10PEgXdnWb1ShPBvBoQfkTquP-JS53lw4514cS7C2rI5yfHuizA54aW-XrA7z7l-qJylqNOmQIQQD7U0Z2fQfVHcyCfvKxZL-uWpO9m94Fe9hA5xVEBDBBZw5WwfHpEu85_d7NUj8x_lFHqZFfi-LNL-naxdOf7-Z2w.jpg",
+          "thumbnail": null,
+          "local_path": "channels/devefun/media/photo/devefun_4847_1.jpg",
+          "raw_url": "https://raw.githubusercontent.com/FutureCodeSystems/telscraper/main/channels/devefun/media/photo/devefun_4847_1.jpg",
+          "size_bytes": 61940
+        }
+      ]
+    },
+    "poll": {
+      "has_poll": false,
+      "question": null,
+      "options": [],
+      "total_votes": null,
+      "is_anonymous": null,
+      "is_closed": false
+    },
+    "buttons": [],
+    "hashtags": [
+      "ffffff",
+      "d7e3ec"
+    ],
+    "mentions": [],
+    "links": [
+      "https://blog.jetbrains.com/blog/2026/12/15/redefining-the-ide-intelligence-delivered-everywhere",
+      "https://blog.jetbrains.com/blog/2026/12/15/redefining-the-ide-intelligence-delivered-everywhere/"
+    ],
+    "emoji": [
+      "🔹",
+      "💡",
+      "😁",
+      "👍",
+      "😢",
+      "🆒"
+    ],
+    "reactions": [],
+    "type": "album"
+  },
+  {
+    "index": 3,
     "post_url": "https://t.me/devefun/4846",
     "post_id": "devefun/4846",
     "date": "2026-12-15T18:07:55+00:00",
@@ -82,8 +165,8 @@
     "text": "وقتی تولید کد ارزان می‌شود، فهمیدن کد ارزشمندتر می‌شود&#33;\n\nتیم توسعه زبان Go در مطلبی درباره مشارکت در پروژه‌های متن‌باز در عصر هوش مصنوعی، به مشکل جالبی اشاره کرده است: هوش مصنوعی نوشتن کد را آسان‌تر کرده، اما لزوماً توسعه نرم‌افزار را آسان‌تر نکرده است.\n\n📊 آمار پروژه Go در سه ماه گذشته نسبت به مدت مشابه سال قبل:\n\n• تعداد درخواست‌های تغییر کد بیش از دو برابر شده است.\n• مشارکت توسعه‌دهندگان غیرمستمر سه برابر شده است.\n• نرخ پذیرش تغییرات این گروه به ۳۰ درصد کاهش یافته است.\n\nمشکل اینجاست که هزینه تولید کد کاهش یافته، اما هزینه بررسی، اصلاح و نگهداری آن همچنان بر عهده توسعه‌دهندگان پروژه است.\n\nحالا تیم Go قوانین جدیدی برای مشارکت تعیین کرده است:\n\n- توسعه‌دهنده باید بتواند تک‌تک خطوط کد ارسالی را توضیح دهد.\n- تمام محتوای تولیدشده توسط هوش مصنوعی باید توسط خود توسعه‌دهنده بررسی شود.\n- ابزارهای هوش مصنوعی نباید به‌عنوان نویسنده مشترک معرفی شوند.\n- گزارش باگ باید اهمیت و تأثیر واقعی آن را مشخص کند.\n- تغییراتی که این شرایط را رعایت نکنند، ممکن است بدون بررسی بسته شوند.\n\nتیم Go مخالف استفاده از هوش مصنوعی نیست؛ مسئله اصلی، جایگزین کردن درک انسانی با خروجی هوش مصنوعی است.\n\nنگرانی دیگر این است که برنامه‌نویسان تازه‌کار با واگذاری فرایند کدنویسی به هوش مصنوعی، فرصت کسب تجربه و پرورش قدرت تصمیم‌گیری مهندسی را از دست بدهند.\n\n💡 شاید مهم‌ترین تغییر در حرفه برنامه‌نویسی همین باشد: ارزش یک توسعه‌دهنده بیش از گذشته به تشخیص اینکه چه چیزی، چرا و چگونه باید ساخته شود وابسته است، نه صرفاً توانایی نوشتن کد.\n\nمنبع:\nhttps://go.dev/blog/llm-era\n@devefun",
     "text_html": "<b>وقتی تولید کد ارزان می‌شود، فهمیدن کد ارزشمندتر می‌شود&#33;<br/></b><br/>تیم توسعه زبان <b>Go</b> در مطلبی درباره مشارکت در پروژه‌های متن‌باز در عصر هوش مصنوعی، به مشکل جالبی اشاره کرده است: هوش مصنوعی نوشتن کد را آسان‌تر کرده، اما لزوماً توسعه نرم‌افزار را آسان‌تر نکرده است.<br/><br/><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F938A.png')\"><b>📊</b></i> آمار پروژه Go در سه ماه گذشته نسبت به مدت مشابه سال قبل:<br/><br/>• تعداد درخواست‌های تغییر کد بیش از دو برابر شده است.<br/>• مشارکت توسعه‌دهندگان غیرمستمر سه برابر شده است.<br/>• نرخ پذیرش تغییرات این گروه به ۳۰ درصد کاهش یافته است.<br/><br/>مشکل اینجاست که هزینه تولید کد کاهش یافته، اما هزینه بررسی، اصلاح و نگهداری آن همچنان بر عهده توسعه‌دهندگان پروژه است.<br/><br/>حالا تیم Go قوانین جدیدی برای مشارکت تعیین کرده است:<br/><br/>- توسعه‌دهنده باید بتواند تک‌تک خطوط کد ارسالی را توضیح دهد.<br/>- تمام محتوای تولیدشده توسط هوش مصنوعی باید توسط خود توسعه‌دهنده بررسی شود.<br/>- ابزارهای هوش مصنوعی نباید به‌عنوان نویسنده مشترک معرفی شوند.<br/>- گزارش باگ باید اهمیت و تأثیر واقعی آن را مشخص کند.<br/>- تغییراتی که این شرایط را رعایت نکنند، ممکن است بدون بررسی بسته شوند.<br/><br/>تیم Go مخالف استفاده از هوش مصنوعی نیست؛ مسئله اصلی، جایگزین کردن درک انسانی با خروجی هوش مصنوعی است.<br/><br/>نگرانی دیگر این است که برنامه‌نویسان تازه‌کار با واگذاری فرایند کدنویسی به هوش مصنوعی، فرصت کسب تجربه و پرورش قدرت تصمیم‌گیری مهندسی را از دست بدهند.<br/><br/><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F92A1.png')\"><b>💡</b></i> شاید مهم‌ترین تغییر در حرفه برنامه‌نویسی همین باشد: ارزش یک توسعه‌دهنده بیش از گذشته به تشخیص اینکه چه چیزی، چرا و چگونه باید ساخته شود وابسته است، نه صرفاً توانایی نوشتن کد.<br/><br/>منبع:<br/><a href=\"https://go.dev/blog/llm-era\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm('Open this link?\\n\\n'+this.href);\">https://go.dev/blog/llm-era</a><u><br/></u><a href=\"https://t.me/devefun\" target=\"_blank\">@devefun</a>",
     "is_edited": false,
-    "views": 760,
-    "views_raw": "760",
+    "views": 935,
+    "views_raw": "935",
     "forward": {
       "forwarded": false,
       "from": null,
@@ -104,8 +187,8 @@
         {
           "type": "photo",
           "post_id": "devefun/4846",
-          "url": "https://cdn4.telesco.pe/file/jehd6MiJpjpZkA0611-JuYn43yA3jqpcPv5IyWy2tfwnz7baQpD47pkIAj4ZNJQCsY-T7jWRCs1MRipjtcPKsNfks1tQwvznhq2cNqfohLit8Xd-iUDRkOyYgj6JBGGPsP8DAbR4aw--RD0tnBuqMSW4m_iEQlV-eA7035sOPyqAg2Sd62yCdVL6XziCdfjSiQ6ap6cggxYqWBRPefNP48uDIJlmHDMOX2NhXqx37kwfKfkY6vg3soEjMP6eA_UNTEUnoCTXsWXSK_I32WodQNzxNfBWqq0EhwHU2DoZmpl5j9TMW9Zhxk6WEjN4x1_I0phj1Z2f7ZZTeXpw_5M8ug.jpg",
-          "full_url": "https://cdn4.telesco.pe/file/jehd6MiJpjpZkA0611-JuYn43yA3jqpcPv5IyWy2tfwnz7baQpD47pkIAj4ZNJQCsY-T7jWRCs1MRipjtcPKsNfks1tQwvznhq2cNqfohLit8Xd-iUDRkOyYgj6JBGGPsP8DAbR4aw--RD0tnBuqMSW4m_iEQlV-eA7035sOPyqAg2Sd62yCdVL6XziCdfjSiQ6ap6cggxYqWBRPefNP48uDIJlmHDMOX2NhXqx37kwfKfkY6vg3soEjMP6eA_UNTEUnoCTXsWXSK_I32WodQNzxNfBWqq0EhwHU2DoZmpl5j9TMW9Zhxk6WEjN4x1_I0phj1Z2f7ZZTeXpw_5M8ug.jpg",
+          "url": "https://cdn4.telesco.pe/file/qnO_ckAObPO9Q-cc4nBSDPZBzfQDlMIE-OJilntTfcJkHL_zvyfb_jdJaYz62rZI7gBa9-DQKEn0e9f0FUaKW7UIteVoNbOetfmK96Tz1aYFVCKjqRGEUetrvE_o6WIztW28zNfeXr02pr1pCeyKQxDf8AploOxCb71HS89vJEJIpuuX6HFoi5A2PGpb5W07nJ5BuctkObNaE66MrYrdZ1C_jkMV_SNql5NOEYiS5bG0HKcXZPvwIl_s9HG26apdHpy_5220oh__BPejGTxNVB2GZzLfDH-oMLByGJLIiU0mWFl2AGLEN0d0l2TZfzrn1cQWKf4mSRH-6nDHC2KJFA.jpg",
+          "full_url": "https://cdn4.telesco.pe/file/qnO_ckAObPO9Q-cc4nBSDPZBzfQDlMIE-OJilntTfcJkHL_zvyfb_jdJaYz62rZI7gBa9-DQKEn0e9f0FUaKW7UIteVoNbOetfmK96Tz1aYFVCKjqRGEUetrvE_o6WIztW28zNfeXr02pr1pCeyKQxDf8AploOxCb71HS89vJEJIpuuX6HFoi5A2PGpb5W07nJ5BuctkObNaE66MrYrdZ1C_jkMV_SNql5NOEYiS5bG0HKcXZPvwIl_s9HG26apdHpy_5220oh__BPejGTxNVB2GZzLfDH-oMLByGJLIiU0mWFl2AGLEN0d0l2TZfzrn1cQWKf4mSRH-6nDHC2KJFA.jpg",
           "thumbnail": null,
           "local_path": "channels/devefun/media/photo/devefun_4846_0.jpg",
           "raw_url": "https://raw.githubusercontent.com/FutureCodeSystems/telscraper/main/channels/devefun/media/photo/devefun_4846_0.jpg",
@@ -114,8 +197,8 @@
         {
           "type": "photo",
           "post_id": "devefun/4846",
-          "url": "https://cdn4.telesco.pe/file/WLWoHDD2zLd0Y8vMlOeH7T6BRzLvDWmBbsZfBPIy8MDF89q6ka4axGt6WkVf3EXkOj576s2hOOpTF8J1AebHEZAmCVV4jCO8dXd-py8wJV-e8SU6cCpAe4nTSOzcZLXCZNuCdtcHYGiBvGijgnulJAkHP7oMh-nOCTh9RfIm2xZiCUTI3nz6LYwfI0u2BCHjPrngFddXwHnxPHp-Ck4kBsJmTIbEcd_nq3MDGXjolVzY21K4eYlbHiQXgJ5_1LR6pti8jUEdugCRVzaawxbUn761q7E6JinCsHTVSa5v3WKgZ-R9D0omgZrDkWPLUGhFzHdjUzUdKw3kDdjn7wxGpw.jpg",
-          "full_url": "https://cdn4.telesco.pe/file/WLWoHDD2zLd0Y8vMlOeH7T6BRzLvDWmBbsZfBPIy8MDF89q6ka4axGt6WkVf3EXkOj576s2hOOpTF8J1AebHEZAmCVV4jCO8dXd-py8wJV-e8SU6cCpAe4nTSOzcZLXCZNuCdtcHYGiBvGijgnulJAkHP7oMh-nOCTh9RfIm2xZiCUTI3nz6LYwfI0u2BCHjPrngFddXwHnxPHp-Ck4kBsJmTIbEcd_nq3MDGXjolVzY21K4eYlbHiQXgJ5_1LR6pti8jUEdugCRVzaawxbUn761q7E6JinCsHTVSa5v3WKgZ-R9D0omgZrDkWPLUGhFzHdjUzUdKw3kDdjn7wxGpw.jpg",
+          "url": "https://cdn4.telesco.pe/file/GAuvD8YELjrVXp9K9g1Tg5xT0e3XI12p-hm4Yue5taeW8m1TIWPjHvhKwIYtm-KYI7aEdkEhbYDpbt_nqCjupe4FDOWczfd5Yxj4Qyi2kERotx2PtPCUoe5yKGiBALVV5xzE9PNgcW4jUVN-t6pd1f7I0EhytN_8CdziDAU0ThhiLUtZV3oiFN1OMP2YFpciz6qrdpb6TSEV-bXYiiW77QBJGgN6Z4ouCqMyXgycU0hDf4vVr0QHAtL-ZxmYVdJJe4zztfXtzVJIa8FQNesW0vQNmCLLRshnjOeOdlAbvmS4OMzJwBeGUEtxa_BwpiwkSo2SfCvj_9HTXck3-4j8Sg.jpg",
+          "full_url": "https://cdn4.telesco.pe/file/GAuvD8YELjrVXp9K9g1Tg5xT0e3XI12p-hm4Yue5taeW8m1TIWPjHvhKwIYtm-KYI7aEdkEhbYDpbt_nqCjupe4FDOWczfd5Yxj4Qyi2kERotx2PtPCUoe5yKGiBALVV5xzE9PNgcW4jUVN-t6pd1f7I0EhytN_8CdziDAU0ThhiLUtZV3oiFN1OMP2YFpciz6qrdpb6TSEV-bXYiiW77QBJGgN6Z4ouCqMyXgycU0hDf4vVr0QHAtL-ZxmYVdJJe4zztfXtzVJIa8FQNesW0vQNmCLLRshnjOeOdlAbvmS4OMzJwBeGUEtxa_BwpiwkSo2SfCvj_9HTXck3-4j8Sg.jpg",
           "thumbnail": null,
           "local_path": "channels/devefun/media/photo/devefun_4846_1.jpg",
           "raw_url": "https://raw.githubusercontent.com/FutureCodeSystems/telscraper/main/channels/devefun/media/photo/devefun_4846_1.jpg",
@@ -152,7 +235,7 @@
     "type": "album"
   },
   {
-    "index": 3,
+    "index": 4,
     "post_url": "https://t.me/devefun/4845",
     "post_id": "devefun/4845",
     "date": "2026-12-15T06:59:48+00:00",
@@ -161,11 +244,11 @@
     "edit_date_unix": null,
     "author": null,
     "author_url": null,
-    "text": "وضعیت PHP در سال ۲۰۲۶؛ لاراول همچنان در صدر\n\nشرکت JetBrains با همکاری بنیاد PHP، نتایج نظرسنجی سال ۲۰۲۶ خود را با مشارکت حدود ۶۵۰۰ نفر منتشر کرده است. آمارها نکات جالبی دارند:\n\n📊 وضعیت اکوسیستم PHP\n\n- فریم‌ورک Laravel با ۶۲٪، Symfony با ۳۰٪ و WordPress با ۲۳٪ بیشترین میزان استفاده را دارند.\n- بیش از ۷۰٪ توسعه‌دهندگان حداقل ۷ سال سابقه کار با PHP دارند.\n- تنها ۵٪ کمتر از ۳ سال است که با PHP کار می‌کنند.\n- نسخه 8.4 با ۵۷٪ بیشترین میزان استفاده را دارد و ۴۲٪ نیز از نسخه 8.5 استفاده می‌کنند.\n- همچنان حدود ۲۵٪ از توسعه‌دهندگان با PHP 7.4 کار می‌کنند&#33;\n- حدود ۶۴٪ برنامه‌های خود را روی سرور مجازی یا اختصاصی میزبانی می‌کنند.\n- حدود ۵۴٪ به‌طور منظم از PHPStan استفاده می‌کنند.\n\nهوش مصنوعی در توسعه PHP\n\nدر میان پاسخ‌دهندگان بخش هوش مصنوعی، ۹۴٪ از ابزارهای AI استفاده می‌کنند و Claude با ۶۱٪ بیشترین محبوبیت را دارد.\n\nنکته جالب اینکه توسعه‌دهندگان باتجربه تقریباً به همان اندازه افراد کم‌تجربه از هوش مصنوعی استفاده می‌کنند، اما نسبت به کیفیت کد تولیدشده دیدگاه انتقادی‌تری دارند.\n\nتنها ۱۹٪ معتقدند هوش مصنوعی در نهایت جایگزین برنامه‌نویسان خواهد شد.\n\nتوسعه‌دهندگان از آینده PHP چه می‌خواهند؟\n\n- پشتیبانی بومی از Async: ۴۶٪\n- آرایه‌های دارای نوع مشخص (Typed Arrays): ۴۵٪\n- بهبود عملکرد: ۴۲٪\n- پشتیبانی از Generics: ۳۸٪\n\nشاید نگران‌کننده‌ترین بخش گزارش، نه استفاده از نسخه‌های قدیمی PHP، بلکه سهم پایین توسعه‌دهندگان تازه‌وارد باشد.\n\nزبان PHP هنوز بخش مهمی از زیرساخت نرم‌افزاری کسب‌وکارهاست؛ اما جذب نسل جدید برنامه‌نویسان می‌تواند یکی از چالش‌های آینده آن باشد.\n\n🔗 \"مطالعه گزارش کامل\" (https://blog.jetbrains.com/phpstorm/2026/12/the-state-of-php-2026-key-insights/)\n\n@devefun",
-    "text_html": "<b>وضعیت PHP در سال ۲۰۲۶؛ لاراول همچنان در صدر<br/></b><br/>شرکت JetBrains با همکاری بنیاد PHP، نتایج نظرسنجی سال ۲۰۲۶ خود را با مشارکت حدود ۶۵۰۰ نفر منتشر کرده است. آمارها نکات جالبی دارند:<br/><br/><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F938A.png')\"><b>📊</b></i> <b>وضعیت اکوسیستم PHP</b><br/><br/>- فریم‌ورک Laravel با ۶۲٪، Symfony با ۳۰٪ و WordPress با ۲۳٪ بیشترین میزان استفاده را دارند.<br/>- بیش از ۷۰٪ توسعه‌دهندگان حداقل ۷ سال سابقه کار با PHP دارند.<br/>- تنها ۵٪ کمتر از ۳ سال است که با PHP کار می‌کنند.<br/>- نسخه 8.4 با ۵۷٪ بیشترین میزان استفاده را دارد و ۴۲٪ نیز از نسخه 8.5 استفاده می‌کنند.<br/>- همچنان حدود ۲۵٪ از توسعه‌دهندگان با PHP 7.4 کار می‌کنند&#33;<br/>- حدود ۶۴٪ برنامه‌های خود را روی سرور مجازی یا اختصاصی میزبانی می‌کنند.<br/>- حدود ۵۴٪ به‌طور منظم از PHPStan استفاده می‌کنند.<br/><br/><b>هوش مصنوعی در توسعه PHP</b><br/><br/>در میان پاسخ‌دهندگان بخش هوش مصنوعی، ۹۴٪ از ابزارهای AI استفاده می‌کنند و Claude با ۶۱٪ بیشترین محبوبیت را دارد.<br/><br/>نکته جالب اینکه توسعه‌دهندگان باتجربه تقریباً به همان اندازه افراد کم‌تجربه از هوش مصنوعی استفاده می‌کنند، اما نسبت به کیفیت کد تولیدشده دیدگاه انتقادی‌تری دارند.<br/><br/>تنها ۱۹٪ معتقدند هوش مصنوعی در نهایت جایگزین برنامه‌نویسان خواهد شد.<br/><br/><b>توسعه‌دهندگان از آینده PHP چه می‌خواهند؟</b><br/><br/>- پشتیبانی بومی از Async: ۴۶٪<br/>- آرایه‌های دارای نوع مشخص (Typed Arrays): ۴۵٪<br/>- بهبود عملکرد: ۴۲٪<br/>- پشتیبانی از Generics: ۳۸٪<br/><br/>شاید نگران‌کننده‌ترین بخش گزارش، نه استفاده از نسخه‌های قدیمی PHP، بلکه سهم پایین توسعه‌دهندگان تازه‌وارد باشد.<br/><br/>زبان PHP هنوز بخش مهمی از زیرساخت نرم‌افزاری کسب‌وکارهاست؛ اما جذب نسل جدید برنامه‌نویسان می‌تواند یکی از چالش‌های آینده آن باشد.<br/><br/><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9497.png')\"><b>🔗</b></i> &quot;مطالعه گزارش کامل&quot; (<a href=\"https://blog.jetbrains.com/phpstorm/2026/12/the-state-of-php-2026-key-insights/\" target=\"_blank\" rel=\"noopener\">https://blog.jetbrains.com/phpstorm/2026/12/the-state-of-php-2026-key-insights/</a>)<br/><br/><a href=\"https://t.me/devefun\" target=\"_blank\">@devefun</a>",
+    "text": "وضعیت PHP در سال ۲۰۲۶؛ لاراول همچنان در صدر\n\nشرکت JetBrains با همکاری بنیاد PHP، نتایج نظرسنجی سال ۲۰۲۶ خود را با مشارکت حدود ۶۵۰۰ نفر منتشر کرده است. آمارها نکات جالبی دارند:\n\n📊 وضعیت اکوسیستم PHP\n\n- فریم‌ورک Laravel با ۶۲٪، Symfony با ۳۰٪ و WordPress با ۲۳٪ بیشترین میزان استفاده را دارند.\n- بیش از ۷۰٪ توسعه‌دهندگان حداقل ۷ سال سابقه کار با PHP دارند.\n- تنها ۵٪ کمتر از ۳ سال است که با PHP کار می‌کنند.\n- نسخه 8.4 با ۵۷٪ بیشترین میزان استفاده را دارد و ۴۲٪ نیز از نسخه 8.5 استفاده می‌کنند.\n- همچنان حدود ۲۵٪ از توسعه‌دهندگان با PHP 7.4 کار می‌کنند&#33;\n- حدود ۶۴٪ برنامه‌های خود را روی سرور مجازی یا اختصاصی میزبانی می‌کنند.\n- حدود ۵۴٪ به‌طور منظم از PHPStan استفاده می‌کنند.\n\nهوش مصنوعی در توسعه PHP\n\nدر میان پاسخ‌دهندگان بخش هوش مصنوعی، ۹۴٪ از ابزارهای AI استفاده می‌کنند و Claude با ۶۱٪ بیشترین محبوبیت را دارد.\n\nنکته جالب اینکه توسعه‌دهندگان باتجربه تقریباً به همان اندازه افراد کم‌تجربه از هوش مصنوعی استفاده می‌کنند، اما نسبت به کیفیت کد تولیدشده دیدگاه انتقادی‌تری دارند.\n\nتنها ۱۹٪ معتقدند هوش مصنوعی در نهایت جایگزین برنامه‌نویسان خواهد شد.\n\nتوسعه‌دهندگان از آینده PHP چه می‌خواهند؟\n\n- پشتیبانی بومی از Async: ۴۶٪\n- آرایه‌های دارای نوع مشخص (Typed Arrays): ۴۵٪\n- بهبود عملکرد: ۴۲٪\n- پشتیبانی از Generics: ۳۸٪\n\nشاید نگران‌کننده‌ترین بخش گزارش، ��ه استفاده از نسخه‌های قدیمی PHP، بلکه سهم پایین توسعه‌دهندگان تازه‌وارد باشد.\n\nزبان PHP هنوز بخش مهمی از زیرساخت نرم‌افزاری کسب‌وکارهاست؛ اما جذب نسل جدید برنامه‌نویسان می‌تواند یکی از چالش‌های آینده آن باشد.\n\n🔗 \"مطالعه گزارش کامل\" (https://blog.jetbrains.com/phpstorm/2026/12/the-state-of-php-2026-key-insights/)\n\n@devefun",
+    "text_html": "<b>وضعیت PHP در سال ۲۰۲۶؛ لاراول همچنان در صدر<br/></b><br/>شرکت JetBrains با همکاری بنیاد PHP، نتایج نظرسنجی سال ۲۰۲۶ خود را با مشارکت حدود ۶۵۰۰ نفر منتشر کرده است. آمارها نکات جالبی دارند:<br/><br/><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F938A.png')\"><b>📊</b></i> <b>وضعیت اکوسیستم PHP</b><br/><br/>- فریم‌ورک Laravel با ۶۲٪، Symfony با ۳۰٪ و WordPress با ۲۳٪ بیشترین میزان استفاده را دارند.<br/>- بیش از ۷۰٪ توسعه‌دهندگان حداقل ۷ سال سابقه کار با PHP دارند.<br/>- تنها ۵٪ کمتر از ۳ سال است که با PHP کار می‌کنند.<br/>- نسخه 8.4 با ۵۷٪ بیشترین میزان استفاده را دارد و ۴۲٪ نیز از نسخه 8.5 استفاده می‌کنند.<br/>- همچنان حدود ۲۵٪ از توسعه‌دهندگان با PHP 7.4 کار می‌کنند&#33;<br/>- حدود ۶۴٪ برنامه‌های خود را روی سرور مجازی یا اختصاصی میزبانی می‌کنند.<br/>- حدود ۵۴٪ به‌طور منظم از PHPStan استفاده می‌کنند.<br/><br/><b>هوش مصنوعی در توسعه PHP</b><br/><br/>در میان پاسخ‌دهندگان بخش هوش مصنوعی، ۹۴٪ از ابزارهای AI استفاده می‌کنند و Claude با ۶۱٪ بیشترین محبوبیت را دارد.<br/><br/>نکته جالب اینکه توسعه‌دهندگان باتجربه تقریباً به همان اندازه افراد کم‌تجربه از هوش مصنوعی استفاده می‌کنند، اما نسبت به کیفیت کد تولیدشده دیدگاه انتقادی‌تری دارند.<br/><br/>تنها ۱۹٪ معتقدند هوش مصنوعی در نهایت جایگزین برنامه‌نویسان خواهد شد.<br/><br/><b>توسعه‌دهندگان از آینده PHP چه می‌خواهند؟</b><br/><br/>- پشتیبانی بومی از Async: ۴۶٪<br/>- آرایه‌های دارای نوع مشخص (Typed Arrays): ۴۵٪<br/>- بهبود عملکرد: ۴۲٪<br/>- پشتیبانی از Generics: ۳۸٪<br/><br/>شاید نگران‌کننده‌ترین بخش گزارش، ��ه استفاده از نسخه‌های قدیمی PHP، بلکه سهم پایین توسعه‌دهندگان تازه‌وارد باشد.<br/><br/>زبان PHP هنوز بخش مهمی از زیرساخت نرم‌افزاری کسب‌وکارهاست؛ اما جذب نسل جدید برنامه‌نویسان می‌تواند یکی از چالش‌های آینده آن باشد.<br/><br/><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9497.png')\"><b>🔗</b></i> &quot;مطالعه گزارش کامل&quot; (<a href=\"https://blog.jetbrains.com/phpstorm/2026/12/the-state-of-php-2026-key-insights/\" target=\"_blank\" rel=\"noopener\">https://blog.jetbrains.com/phpstorm/2026/12/the-state-of-php-2026-key-insights/</a>)<br/><br/><a href=\"https://t.me/devefun\" target=\"_blank\">@devefun</a>",
     "is_edited": false,
-    "views": 758,
-    "views_raw": "758",
+    "views": 874,
+    "views_raw": "874",
     "forward": {
       "forwarded": false,
       "from": null,
@@ -186,8 +269,8 @@
         {
           "type": "photo",
           "post_id": "devefun/4845",
-          "url": "https://cdn4.telesco.pe/file/jehd6MiJpjpZkA0611-JuYn43yA3jqpcPv5IyWy2tfwnz7baQpD47pkIAj4ZNJQCsY-T7jWRCs1MRipjtcPKsNfks1tQwvznhq2cNqfohLit8Xd-iUDRkOyYgj6JBGGPsP8DAbR4aw--RD0tnBuqMSW4m_iEQlV-eA7035sOPyqAg2Sd62yCdVL6XziCdfjSiQ6ap6cggxYqWBRPefNP48uDIJlmHDMOX2NhXqx37kwfKfkY6vg3soEjMP6eA_UNTEUnoCTXsWXSK_I32WodQNzxNfBWqq0EhwHU2DoZmpl5j9TMW9Zhxk6WEjN4x1_I0phj1Z2f7ZZTeXpw_5M8ug.jpg",
-          "full_url": "https://cdn4.telesco.pe/file/jehd6MiJpjpZkA0611-JuYn43yA3jqpcPv5IyWy2tfwnz7baQpD47pkIAj4ZNJQCsY-T7jWRCs1MRipjtcPKsNfks1tQwvznhq2cNqfohLit8Xd-iUDRkOyYgj6JBGGPsP8DAbR4aw--RD0tnBuqMSW4m_iEQlV-eA7035sOPyqAg2Sd62yCdVL6XziCdfjSiQ6ap6cggxYqWBRPefNP48uDIJlmHDMOX2NhXqx37kwfKfkY6vg3soEjMP6eA_UNTEUnoCTXsWXSK_I32WodQNzxNfBWqq0EhwHU2DoZmpl5j9TMW9Zhxk6WEjN4x1_I0phj1Z2f7ZZTeXpw_5M8ug.jpg",
+          "url": "https://cdn4.telesco.pe/file/qnO_ckAObPO9Q-cc4nBSDPZBzfQDlMIE-OJilntTfcJkHL_zvyfb_jdJaYz62rZI7gBa9-DQKEn0e9f0FUaKW7UIteVoNbOetfmK96Tz1aYFVCKjqRGEUetrvE_o6WIztW28zNfeXr02pr1pCeyKQxDf8AploOxCb71HS89vJEJIpuuX6HFoi5A2PGpb5W07nJ5BuctkObNaE66MrYrdZ1C_jkMV_SNql5NOEYiS5bG0HKcXZPvwIl_s9HG26apdHpy_5220oh__BPejGTxNVB2GZzLfDH-oMLByGJLIiU0mWFl2AGLEN0d0l2TZfzrn1cQWKf4mSRH-6nDHC2KJFA.jpg",
+          "full_url": "https://cdn4.telesco.pe/file/qnO_ckAObPO9Q-cc4nBSDPZBzfQDlMIE-OJilntTfcJkHL_zvyfb_jdJaYz62rZI7gBa9-DQKEn0e9f0FUaKW7UIteVoNbOetfmK96Tz1aYFVCKjqRGEUetrvE_o6WIztW28zNfeXr02pr1pCeyKQxDf8AploOxCb71HS89vJEJIpuuX6HFoi5A2PGpb5W07nJ5BuctkObNaE66MrYrdZ1C_jkMV_SNql5NOEYiS5bG0HKcXZPvwIl_s9HG26apdHpy_5220oh__BPejGTxNVB2GZzLfDH-oMLByGJLIiU0mWFl2AGLEN0d0l2TZfzrn1cQWKf4mSRH-6nDHC2KJFA.jpg",
           "thumbnail": null,
           "local_path": "channels/devefun/media/photo/devefun_4845_0.jpg",
           "raw_url": "https://raw.githubusercontent.com/FutureCodeSystems/telscraper/main/channels/devefun/media/photo/devefun_4845_0.jpg",
@@ -196,8 +279,8 @@
         {
           "type": "photo",
           "post_id": "devefun/4845",
-          "url": "https://cdn4.telesco.pe/file/KHwjcyoyH-1ubvG8VkSGkuIgb1ltoUCoAl_1IXWbqSnYd54mkaRaJb4u1u3xWHoVeDSbszMnLDqHNDu78cIMEYpn4TtcCDtd23vQud6WW549BoFaau1zOsGB5cHpCik3UDYhlR2bIpPvVL6mMebTQ3TH3DsbipMrbho205Gzvdze7rkTz7GkX-tEcIMZOUJ2N5lk38Qi5qBrn1tiXPFx3kH-QGrSmXlDRVsdj_HkVqKbW8cMfIdtVYmahp9ScOF6SS00ZnsYYn8N_dAnUZIr30J-XOqo2EpncxTjgbSGu20DqVO21nKdT7SNLJ3bFn7TQJNx6xy6LOo8G8vv6kbTTw.jpg",
-          "full_url": "https://cdn4.telesco.pe/file/KHwjcyoyH-1ubvG8VkSGkuIgb1ltoUCoAl_1IXWbqSnYd54mkaRaJb4u1u3xWHoVeDSbszMnLDqHNDu78cIMEYpn4TtcCDtd23vQud6WW549BoFaau1zOsGB5cHpCik3UDYhlR2bIpPvVL6mMebTQ3TH3DsbipMrbho205Gzvdze7rkTz7GkX-tEcIMZOUJ2N5lk38Qi5qBrn1tiXPFx3kH-QGrSmXlDRVsdj_HkVqKbW8cMfIdtVYmahp9ScOF6SS00ZnsYYn8N_dAnUZIr30J-XOqo2EpncxTjgbSGu20DqVO21nKdT7SNLJ3bFn7TQJNx6xy6LOo8G8vv6kbTTw.jpg",
+          "url": "https://cdn4.telesco.pe/file/opIURXuJg5CmkuM8K2zTIuP5jlfsrfzPocNzTDx3pLRacmw3txUAHapBg5gbOpHYkzXUVENjtg_YnrR_z9YSMJZXQjLE0jW7mM6AIc6zm7JV0Oq6LMPgUCDJTNBOyUo1T7bJkHbDTN3-45ji5CuDMf-fev7_WbVIAMPHnFPbQi4Qi1CxDdt5vHmWFJpINuzC72C72DWobSVVHRscK98KJtWA5hzBt5oc02yU8wUAGADry0lK-uijwYutreDafn-eBhHIOOQuoRNTR3J39mAw2ouJipCICN7gtUJPzLM4I3lvW9hBSj7IYILDd20y8vNQaC70WtbVB7IYSO8h4xlqwA.jpg",
+          "full_url": "https://cdn4.telesco.pe/file/opIURXuJg5CmkuM8K2zTIuP5jlfsrfzPocNzTDx3pLRacmw3txUAHapBg5gbOpHYkzXUVENjtg_YnrR_z9YSMJZXQjLE0jW7mM6AIc6zm7JV0Oq6LMPgUCDJTNBOyUo1T7bJkHbDTN3-45ji5CuDMf-fev7_WbVIAMPHnFPbQi4Qi1CxDdt5vHmWFJpINuzC72C72DWobSVVHRscK98KJtWA5hzBt5oc02yU8wUAGADry0lK-uijwYutreDafn-eBhHIOOQuoRNTR3J39mAw2ouJipCICN7gtUJPzLM4I3lvW9hBSj7IYILDd20y8vNQaC70WtbVB7IYSO8h4xlqwA.jpg",
           "thumbnail": null,
           "local_path": "channels/devefun/media/photo/devefun_4845_1.jpg",
           "raw_url": "https://raw.githubusercontent.com/FutureCodeSystems/telscraper/main/channels/devefun/media/photo/devefun_4845_1.jpg",
@@ -235,7 +318,7 @@
     "type": "album"
   },
   {
-    "index": 4,
+    "index": 5,
     "post_url": "https://t.me/devefun/4844",
     "post_id": "devefun/4844",
     "date": "2026-12-15T04:11:10+00:00",
@@ -247,8 +330,8 @@
     "text": "🤖 اضطراب هوش مصنوعی؛ وقتی آینده شغلی دیگر قابل پیش‌بینی نیست\n\nیکی از کاربران Hacker News در مطلبی پربحث نوشته که پیشرفت هوش مصنوعی باعث شده انگیزه‌اش را برای کار و یادگیری از دست بدهد. مدام از خودش می‌پرسد:\n\nاگر مهارت‌هایی که امروز برای یادگیری آن‌ها وقت می‌گذارم، فردا ارزشی نداشته باشند، چه؟\n\nاین مطلب با بیش از ۶۰۰ کامنت، بحث جالبی میان توسعه‌دهندگان شکل داده است.\n\nچند دیدگاه قابل تأمل از کاربران:\n\n▪️ اگر بهره‌وری برنامه‌نویسان ۱۰ برابر شود، اما تقاضای بازار ۱۰ برابر نشود، احتمالاً به برنامه‌نویسان کمتری نیاز خواهیم داشت.\n\n▪️ اینکه همه بتوانند نرم‌افزار بسازند، به این معنی نیست که همه بخواهند مسئولیت ساخت و نگهداری آن را بر عهده بگیرند.\n\n▪️ حتی متخصص شدن در ابزارهای هوش مصنوعی هم تضمینی برای آینده شغلی نیست؛ چون خود این ابزارها روزبه‌روز ساده‌تر می‌شوند.\n\n▪️ برای بعضی از توسعه‌دهندگان، نگرانی فقط از دست دادن شغل نیست؛ بلکه از دست دادن لذت برنامه‌نویسی و تبدیل شدن به ناظر کدهای تولیدشده توسط ماشین است.\n\n▪️ بخشی از این اضطراب هم محصول تبلیغات شرکت‌های تکنولوژی و احساس دائمی عقب ماندن از دیگران است.\n\nشاید مسئله اصلی دیگر این نباشد که هوش مصنوعی جای برنامه‌نویسان را می‌گیرد یا نه.\n\nسؤال مهم‌تر این است: وقتی تولید نرم‌افزار بسیار ارزان‌تر شود، سود حاصل از این افزایش بهره‌وری به جیب چه کسی خواهد رفت؟\n\nتوسعه‌دهندگان، مشتریان یا صاحبان پلتفرم‌های هوش مصنوعی؟\n\n🔗 https://news.ycombinator.com/item?id=50890747\n\n@devefun",
     "text_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09FA496.png')\"><b>🤖</b></i> اضطراب هوش مصنوعی؛ وقتی آینده شغلی دیگر قابل پیش‌بینی نیست<br/><br/>یکی از کاربران Hacker News در مطلبی پربحث نوشته که پیشرفت هوش مصنوعی باعث شده انگیزه‌اش را برای کار و یادگیری از دست بدهد. مدام از خودش می‌پرسد:<br/><br/>اگر مهارت‌هایی که امروز برای یادگیری آن‌ها وقت می‌گذارم، فردا ارزشی نداشته باشند، چه؟<br/><br/>این مطلب با بیش از ۶۰۰ کامنت، بحث جالبی میان توسعه‌دهندگان شکل داده است.<br/><br/>چند دیدگاه قابل تأمل از کاربران:<br/><br/><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E296AA.png')\"><b>▪️</b></i> اگر بهره‌وری برنامه‌نویسان ۱۰ برابر شود، اما تقاضای بازار ۱۰ برابر نشود، احتمالاً به برنامه‌نویسان کمتری نیاز خواهیم داشت.<br/><br/><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E296AA.png')\"><b>▪️</b></i> اینکه همه بتوانند نرم‌افزار بسازند، به این معنی نیست که همه بخواهند مسئولیت ساخت و نگهداری آن را بر عهده بگیرند.<br/><br/><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E296AA.png')\"><b>▪️</b></i> حتی متخصص شدن در ابزارهای هوش مصنوعی هم تضمینی برای آینده شغلی نیست؛ چون خود این ابزارها روزبه‌روز ساده‌تر می‌شوند.<br/><br/><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E296AA.png')\"><b>▪️</b></i> برای بعضی از توسعه‌دهندگان، نگرانی فقط از دست دادن شغل نیست؛ بلکه از دست دادن لذت برنامه‌نویسی و تبدیل شدن به ناظر کدهای تولیدشده توسط ماشین است.<br/><br/><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E296AA.png')\"><b>▪️</b></i> بخشی از این اضطراب هم محصول تبلیغات شرکت‌های تکنولوژی و احساس دائمی عقب ماندن از دیگران است.<br/><br/>شاید مسئله اصلی دیگر این نباشد که هوش مصنوعی جای برنامه‌نویسان را می‌گیرد یا نه.<br/><br/>سؤال مهم‌تر این است: وقتی تولید نرم‌افزار بسیار ارزان‌تر شود، سود حاصل از این افزایش بهره‌وری به جیب چه کسی خواهد رفت؟<br/><br/>توسعه‌دهندگان، مشتریان یا صاحبان پلتفرم‌های هوش مصنوعی؟<br/><br/><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9497.png')\"><b>🔗</b></i> <a href=\"https://news.ycombinator.com/item?id=50890747\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm('Open this link?\\n\\n'+this.href);\">https://news.ycombinator.com/item?id=50890747</a><br/><br/><a href=\"https://t.me/devefun\" target=\"_blank\">@devefun</a>",
     "is_edited": false,
-    "views": 780,
-    "views_raw": "780",
+    "views": 892,
+    "views_raw": "892",
     "forward": {
       "forwarded": false,
       "from": null,
@@ -269,8 +352,8 @@
         {
           "type": "photo",
           "post_id": "devefun/4844",
-          "url": "https://cdn4.telesco.pe/file/jehd6MiJpjpZkA0611-JuYn43yA3jqpcPv5IyWy2tfwnz7baQpD47pkIAj4ZNJQCsY-T7jWRCs1MRipjtcPKsNfks1tQwvznhq2cNqfohLit8Xd-iUDRkOyYgj6JBGGPsP8DAbR4aw--RD0tnBuqMSW4m_iEQlV-eA7035sOPyqAg2Sd62yCdVL6XziCdfjSiQ6ap6cggxYqWBRPefNP48uDIJlmHDMOX2NhXqx37kwfKfkY6vg3soEjMP6eA_UNTEUnoCTXsWXSK_I32WodQNzxNfBWqq0EhwHU2DoZmpl5j9TMW9Zhxk6WEjN4x1_I0phj1Z2f7ZZTeXpw_5M8ug.jpg",
-          "full_url": "https://cdn4.telesco.pe/file/jehd6MiJpjpZkA0611-JuYn43yA3jqpcPv5IyWy2tfwnz7baQpD47pkIAj4ZNJQCsY-T7jWRCs1MRipjtcPKsNfks1tQwvznhq2cNqfohLit8Xd-iUDRkOyYgj6JBGGPsP8DAbR4aw--RD0tnBuqMSW4m_iEQlV-eA7035sOPyqAg2Sd62yCdVL6XziCdfjSiQ6ap6cggxYqWBRPefNP48uDIJlmHDMOX2NhXqx37kwfKfkY6vg3soEjMP6eA_UNTEUnoCTXsWXSK_I32WodQNzxNfBWqq0EhwHU2DoZmpl5j9TMW9Zhxk6WEjN4x1_I0phj1Z2f7ZZTeXpw_5M8ug.jpg",
+          "url": "https://cdn4.telesco.pe/file/qnO_ckAObPO9Q-cc4nBSDPZBzfQDlMIE-OJilntTfcJkHL_zvyfb_jdJaYz62rZI7gBa9-DQKEn0e9f0FUaKW7UIteVoNbOetfmK96Tz1aYFVCKjqRGEUetrvE_o6WIztW28zNfeXr02pr1pCeyKQxDf8AploOxCb71HS89vJEJIpuuX6HFoi5A2PGpb5W07nJ5BuctkObNaE66MrYrdZ1C_jkMV_SNql5NOEYiS5bG0HKcXZPvwIl_s9HG26apdHpy_5220oh__BPejGTxNVB2GZzLfDH-oMLByGJLIiU0mWFl2AGLEN0d0l2TZfzrn1cQWKf4mSRH-6nDHC2KJFA.jpg",
+          "full_url": "https://cdn4.telesco.pe/file/qnO_ckAObPO9Q-cc4nBSDPZBzfQDlMIE-OJilntTfcJkHL_zvyfb_jdJaYz62rZI7gBa9-DQKEn0e9f0FUaKW7UIteVoNbOetfmK96Tz1aYFVCKjqRGEUetrvE_o6WIztW28zNfeXr02pr1pCeyKQxDf8AploOxCb71HS89vJEJIpuuX6HFoi5A2PGpb5W07nJ5BuctkObNaE66MrYrdZ1C_jkMV_SNql5NOEYiS5bG0HKcXZPvwIl_s9HG26apdHpy_5220oh__BPejGTxNVB2GZzLfDH-oMLByGJLIiU0mWFl2AGLEN0d0l2TZfzrn1cQWKf4mSRH-6nDHC2KJFA.jpg",
           "thumbnail": null,
           "local_path": "channels/devefun/media/photo/devefun_4844_0.jpg",
           "raw_url": "https://raw.githubusercontent.com/FutureCodeSystems/telscraper/main/channels/devefun/media/photo/devefun_4844_0.jpg",
@@ -310,7 +393,7 @@
     "type": "photo"
   },
   {
-    "index": 5,
+    "index": 6,
     "post_url": "https://t.me/devefun/4843",
     "post_id": "devefun/4843",
     "date": "2026-12-12T17:14:00+00:00",
@@ -322,8 +405,8 @@
     "text": "بدون کپشن 😶\n\n@devefun 😎",
     "text_html": "بدون کپشن <i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F98B6.png')\"><b>😶</b></i><br/><br/><a href=\"https://t.me/devefun\" target=\"_blank\">@devefun</a> <i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F988E.png')\"><b>😎</b></i>",
     "is_edited": false,
-    "views": 1090,
-    "views_raw": "1.09K",
+    "views": 1170,
+    "views_raw": "1.17K",
     "forward": {
       "forwarded": false,
       "from": null,
@@ -344,8 +427,8 @@
         {
           "type": "photo",
           "post_id": "devefun/4843",
-          "url": "https://cdn4.telesco.pe/file/jehd6MiJpjpZkA0611-JuYn43yA3jqpcPv5IyWy2tfwnz7baQpD47pkIAj4ZNJQCsY-T7jWRCs1MRipjtcPKsNfks1tQwvznhq2cNqfohLit8Xd-iUDRkOyYgj6JBGGPsP8DAbR4aw--RD0tnBuqMSW4m_iEQlV-eA7035sOPyqAg2Sd62yCdVL6XziCdfjSiQ6ap6cggxYqWBRPefNP48uDIJlmHDMOX2NhXqx37kwfKfkY6vg3soEjMP6eA_UNTEUnoCTXsWXSK_I32WodQNzxNfBWqq0EhwHU2DoZmpl5j9TMW9Zhxk6WEjN4x1_I0phj1Z2f7ZZTeXpw_5M8ug.jpg",
-          "full_url": "https://cdn4.telesco.pe/file/jehd6MiJpjpZkA0611-JuYn43yA3jqpcPv5IyWy2tfwnz7baQpD47pkIAj4ZNJQCsY-T7jWRCs1MRipjtcPKsNfks1tQwvznhq2cNqfohLit8Xd-iUDRkOyYgj6JBGGPsP8DAbR4aw--RD0tnBuqMSW4m_iEQlV-eA7035sOPyqAg2Sd62yCdVL6XziCdfjSiQ6ap6cggxYqWBRPefNP48uDIJlmHDMOX2NhXqx37kwfKfkY6vg3soEjMP6eA_UNTEUnoCTXsWXSK_I32WodQNzxNfBWqq0EhwHU2DoZmpl5j9TMW9Zhxk6WEjN4x1_I0phj1Z2f7ZZTeXpw_5M8ug.jpg",
+          "url": "https://cdn4.telesco.pe/file/qnO_ckAObPO9Q-cc4nBSDPZBzfQDlMIE-OJilntTfcJkHL_zvyfb_jdJaYz62rZI7gBa9-DQKEn0e9f0FUaKW7UIteVoNbOetfmK96Tz1aYFVCKjqRGEUetrvE_o6WIztW28zNfeXr02pr1pCeyKQxDf8AploOxCb71HS89vJEJIpuuX6HFoi5A2PGpb5W07nJ5BuctkObNaE66MrYrdZ1C_jkMV_SNql5NOEYiS5bG0HKcXZPvwIl_s9HG26apdHpy_5220oh__BPejGTxNVB2GZzLfDH-oMLByGJLIiU0mWFl2AGLEN0d0l2TZfzrn1cQWKf4mSRH-6nDHC2KJFA.jpg",
+          "full_url": "https://cdn4.telesco.pe/file/qnO_ckAObPO9Q-cc4nBSDPZBzfQDlMIE-OJilntTfcJkHL_zvyfb_jdJaYz62rZI7gBa9-DQKEn0e9f0FUaKW7UIteVoNbOetfmK96Tz1aYFVCKjqRGEUetrvE_o6WIztW28zNfeXr02pr1pCeyKQxDf8AploOxCb71HS89vJEJIpuuX6HFoi5A2PGpb5W07nJ5BuctkObNaE66MrYrdZ1C_jkMV_SNql5NOEYiS5bG0HKcXZPvwIl_s9HG26apdHpy_5220oh__BPejGTxNVB2GZzLfDH-oMLByGJLIiU0mWFl2AGLEN0d0l2TZfzrn1cQWKf4mSRH-6nDHC2KJFA.jpg",
           "thumbnail": null,
           "local_path": "channels/devefun/media/photo/devefun_4843_0.jpg",
           "raw_url": "https://raw.githubusercontent.com/FutureCodeSystems/telscraper/main/channels/devefun/media/photo/devefun_4843_0.jpg",
@@ -354,8 +437,8 @@
         {
           "type": "photo",
           "post_id": "devefun/4843",
-          "url": "https://cdn4.telesco.pe/file/kMt_Vf5cAlRSJ5pxFSundpUOYxc1XmWUnhumqTmJA_2MIaUcJnExy0tH37FdsLDNR7okwtW2qrac5ioZWLo3KVIakupbGmBHZ0uY0FSDjaEW6I03sD7GvlzgJrU7D7jsCcSfbMx98zr31W2QE8p4Udy_sQft28fA9P8JrB5Vn9RQNl04kqXUbHbrHwGg2wJ5X0Zq5rG4HAxG_lUxavvY-lh0NmNnl5haFIQLG6MoW81-x4tKXNrCgDUyAV_kW0ocsKOvpCYgTRjqGuPsbdumHEROQSICB8h1Wgf90HEG16pvXPTn90XBelp7V84ZiiLxsWTlXXjpFzc6_cXhNkBD3g.jpg",
-          "full_url": "https://cdn4.telesco.pe/file/kMt_Vf5cAlRSJ5pxFSundpUOYxc1XmWUnhumqTmJA_2MIaUcJnExy0tH37FdsLDNR7okwtW2qrac5ioZWLo3KVIakupbGmBHZ0uY0FSDjaEW6I03sD7GvlzgJrU7D7jsCcSfbMx98zr31W2QE8p4Udy_sQft28fA9P8JrB5Vn9RQNl04kqXUbHbrHwGg2wJ5X0Zq5rG4HAxG_lUxavvY-lh0NmNnl5haFIQLG6MoW81-x4tKXNrCgDUyAV_kW0ocsKOvpCYgTRjqGuPsbdumHEROQSICB8h1Wgf90HEG16pvXPTn90XBelp7V84ZiiLxsWTlXXjpFzc6_cXhNkBD3g.jpg",
+          "url": "https://cdn4.telesco.pe/file/N3C1Hd7IPuw97ZtgqArg337i4YamosNz4YlWQrFEH6sZp2QBjPaXgEUkh1OWH2eXXK5ixEHifSaeTCEAFqnpLf7VvLps4qDxNTnCSIhTs9v37SvF8B61XWvMzxf8oImVDrOchj_BQhYl_vhPiaGjagIr94h40_pO4Nw8bV9RbjXPZiCdqjHn9jIK5lwr1RSo1mkOKTpPfv6WMzoGmDzWbzLULt8j8d69Di0nvWXvZJ3MT39HTwsjlxyHMhCBV0FEUJkEpf4VjN__IaXfoD21qyd1b03Cb24Z-3ysQL541t7B6en1i2O14UDT5AD9HLnJa-6__zShodtDU6RYiTtYpA.jpg",
+          "full_url": "https://cdn4.telesco.pe/file/N3C1Hd7IPuw97ZtgqArg337i4YamosNz4YlWQrFEH6sZp2QBjPaXgEUkh1OWH2eXXK5ixEHifSaeTCEAFqnpLf7VvLps4qDxNTnCSIhTs9v37SvF8B61XWvMzxf8oImVDrOchj_BQhYl_vhPiaGjagIr94h40_pO4Nw8bV9RbjXPZiCdqjHn9jIK5lwr1RSo1mkOKTpPfv6WMzoGmDzWbzLULt8j8d69Di0nvWXvZJ3MT39HTwsjlxyHMhCBV0FEUJkEpf4VjN__IaXfoD21qyd1b03Cb24Z-3ysQL541t7B6en1i2O14UDT5AD9HLnJa-6__zShodtDU6RYiTtYpA.jpg",
           "thumbnail": null,
           "local_path": "channels/devefun/media/photo/devefun_4843_1.jpg",
           "raw_url": "https://raw.githubusercontent.com/FutureCodeSystems/telscraper/main/channels/devefun/media/photo/devefun_4843_1.jpg",
@@ -390,7 +473,7 @@
     "type": "album"
   },
   {
-    "index": 6,
+    "index": 7,
     "post_url": "https://t.me/devefun/4842",
     "post_id": "devefun/4842",
     "date": "2026-12-11T15:49:22+00:00",
@@ -402,8 +485,8 @@
     "text": "اوبونتو هم رسماً رفت سمت AI 🐧\n\nجان سیگر، معاون مهندسی Canonical، تو فروم Ubuntu Discourse نقشه‌راه هوش مصنوعی اوبونتو رو گذاشت. خلاصه‌ش:\n\n• قابلیت‌ها دو دسته‌ان. دسته اول «ضمنی»ه: مدل‌هایی که پشت صحنه کارهای فعلی سیستم رو بهتر می‌کنن. دسته دوم «صریح»ه: ورک‌فلو و ابزارهای جدید AI-محور که فقط برای کسی که بخواد فعال می‌شن.\n• تمرکز روی اجرای لوکاله. مدل‌ها از طریق inference snap و داخل snap های confined میان، نه اینکه همه‌چی بره سمت کلاود.\n• ایده‌هایی مثل عیب‌یابی سیستم، تحلیل لاگ و کمک به ادمین سرور مطرحه.\n• طبق گزارش Neowin، اولش به‌صورت پیش‌نمایش اختیاری تو 26.10 میاد و از 27.04 یه ویزارد موقع نصب می‌پرسه می‌خوای فعالش کنی یا نه.\n• خودشون می‌گن اوبونتو قرار نیست «محصول AI» بشه.\n\nولی کامیونیتی زیاد راضی نیست. فعلاً یه کلید خاموش سراسری برای همه قابلیت‌های AI تو برنامه نیست و زیر پست کلی نفر نوشتن «پس می‌رم دبیان».\n\n@devefun",
     "text_html": "اوبونتو هم رسماً رفت سمت AI <i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F90A7.png')\"><b>🐧</b></i><br/><br/>جان سیگر، معاون مهندسی Canonical، تو فروم Ubuntu Discourse نقشه‌راه هوش مصنوعی اوبونتو رو گذاشت. خلاصه‌ش:<br/><br/>• قابلیت‌ها دو دسته‌ان. دسته اول «ضمنی»ه: مدل‌هایی که پشت صحنه کارهای فعلی سیستم رو بهتر می‌کنن. دسته دوم «صریح»ه: ورک‌فلو و ابزارهای جدید AI-محور که فقط برای کسی که بخواد فعال می‌شن.<br/>• تمرکز روی اجرای لوکاله. مدل‌ها از طریق inference snap و داخل snap های confined میان، نه اینکه همه‌چی بره سمت کلاود.<br/>• ایده‌هایی مثل عیب‌یابی سیستم، تحلیل لاگ و کمک به ادمین سرور مطرحه.<br/>• طبق گزارش Neowin، اولش به‌صورت پیش‌نمایش اختیاری تو 26.10 میاد و از 27.04 یه ویزارد موقع نصب می‌پرسه می‌خوای فعالش کنی یا نه.<br/>• خودشون می‌گن اوبونتو قرار نیست «محصول AI» بشه.<br/><br/>ولی کامیونیتی زیاد راضی نیست. فعلاً یه کلید خاموش سراسری برای همه قابلیت‌های AI تو برنامه نیست و زیر پست کلی نفر نوشتن «پس می‌رم دبیان».<br/><br/><a href=\"https://t.me/devefun\" target=\"_blank\">@devefun</a>",
     "is_edited": false,
-    "views": 1750,
-    "views_raw": "1.75K",
+    "views": 1850,
+    "views_raw": "1.85K",
     "forward": {
       "forwarded": false,
       "from": null,
@@ -424,8 +507,8 @@
         {
           "type": "photo",
           "post_id": "devefun/4842",
-          "url": "https://cdn4.telesco.pe/file/jehd6MiJpjpZkA0611-JuYn43yA3jqpcPv5IyWy2tfwnz7baQpD47pkIAj4ZNJQCsY-T7jWRCs1MRipjtcPKsNfks1tQwvznhq2cNqfohLit8Xd-iUDRkOyYgj6JBGGPsP8DAbR4aw--RD0tnBuqMSW4m_iEQlV-eA7035sOPyqAg2Sd62yCdVL6XziCdfjSiQ6ap6cggxYqWBRPefNP48uDIJlmHDMOX2NhXqx37kwfKfkY6vg3soEjMP6eA_UNTEUnoCTXsWXSK_I32WodQNzxNfBWqq0EhwHU2DoZmpl5j9TMW9Zhxk6WEjN4x1_I0phj1Z2f7ZZTeXpw_5M8ug.jpg",
-          "full_url": "https://cdn4.telesco.pe/file/jehd6MiJpjpZkA0611-JuYn43yA3jqpcPv5IyWy2tfwnz7baQpD47pkIAj4ZNJQCsY-T7jWRCs1MRipjtcPKsNfks1tQwvznhq2cNqfohLit8Xd-iUDRkOyYgj6JBGGPsP8DAbR4aw--RD0tnBuqMSW4m_iEQlV-eA7035sOPyqAg2Sd62yCdVL6XziCdfjSiQ6ap6cggxYqWBRPefNP48uDIJlmHDMOX2NhXqx37kwfKfkY6vg3soEjMP6eA_UNTEUnoCTXsWXSK_I32WodQNzxNfBWqq0EhwHU2DoZmpl5j9TMW9Zhxk6WEjN4x1_I0phj1Z2f7ZZTeXpw_5M8ug.jpg",
+          "url": "https://cdn4.telesco.pe/file/qnO_ckAObPO9Q-cc4nBSDPZBzfQDlMIE-OJilntTfcJkHL_zvyfb_jdJaYz62rZI7gBa9-DQKEn0e9f0FUaKW7UIteVoNbOetfmK96Tz1aYFVCKjqRGEUetrvE_o6WIztW28zNfeXr02pr1pCeyKQxDf8AploOxCb71HS89vJEJIpuuX6HFoi5A2PGpb5W07nJ5BuctkObNaE66MrYrdZ1C_jkMV_SNql5NOEYiS5bG0HKcXZPvwIl_s9HG26apdHpy_5220oh__BPejGTxNVB2GZzLfDH-oMLByGJLIiU0mWFl2AGLEN0d0l2TZfzrn1cQWKf4mSRH-6nDHC2KJFA.jpg",
+          "full_url": "https://cdn4.telesco.pe/file/qnO_ckAObPO9Q-cc4nBSDPZBzfQDlMIE-OJilntTfcJkHL_zvyfb_jdJaYz62rZI7gBa9-DQKEn0e9f0FUaKW7UIteVoNbOetfmK96Tz1aYFVCKjqRGEUetrvE_o6WIztW28zNfeXr02pr1pCeyKQxDf8AploOxCb71HS89vJEJIpuuX6HFoi5A2PGpb5W07nJ5BuctkObNaE66MrYrdZ1C_jkMV_SNql5NOEYiS5bG0HKcXZPvwIl_s9HG26apdHpy_5220oh__BPejGTxNVB2GZzLfDH-oMLByGJLIiU0mWFl2AGLEN0d0l2TZfzrn1cQWKf4mSRH-6nDHC2KJFA.jpg",
           "thumbnail": null,
           "local_path": "channels/devefun/media/photo/devefun_4842_0.jpg",
           "raw_url": "https://raw.githubusercontent.com/FutureCodeSystems/telscraper/main/channels/devefun/media/photo/devefun_4842_0.jpg",
@@ -434,8 +517,8 @@
         {
           "type": "photo",
           "post_id": "devefun/4842",
-          "url": "https://cdn4.telesco.pe/file/KDYCmnO5ezBRbw8477v0067-KYb2wGbY9GSJkCACraB3lKw2P6KYGJEDvP7haNBe1F2NrmPz1sxyE_dN4rl6X50yv_Z8FZ0kWLl-x3sF1QPrjPd5pHoB2j_ja4OT_b5OXUqPe1Vt29MgjKIxMLSYAfQHrD_84UYQ-45JTBh7HvMYTT674LpM7X0oz9BSnAI5Nel0hqcFJku8Tqq40rGdqvxL2c0EbGWsGLsCXraanOtktWPmpfy_d8c7F9eYMb_WA5oit9kPczAeT4oxkKjd1yUmmYTrqKsZh4dlQoNIG4byjKcZRidrIYjuQX67jIIRySYYbk2DyOo36iRKJ-U33Q.jpg",
-          "full_url": "https://cdn4.telesco.pe/file/KDYCmnO5ezBRbw8477v0067-KYb2wGbY9GSJkCACraB3lKw2P6KYGJEDvP7haNBe1F2NrmPz1sxyE_dN4rl6X50yv_Z8FZ0kWLl-x3sF1QPrjPd5pHoB2j_ja4OT_b5OXUqPe1Vt29MgjKIxMLSYAfQHrD_84UYQ-45JTBh7HvMYTT674LpM7X0oz9BSnAI5Nel0hqcFJku8Tqq40rGdqvxL2c0EbGWsGLsCXraanOtktWPmpfy_d8c7F9eYMb_WA5oit9kPczAeT4oxkKjd1yUmmYTrqKsZh4dlQoNIG4byjKcZRidrIYjuQX67jIIRySYYbk2DyOo36iRKJ-U33Q.jpg",
+          "url": "https://cdn4.telesco.pe/file/XTl1JZ1vawA6FYRFx682UeeOEt562QfcRqsCZGBGVCP9bR2K-BlxXxUaVq98fTToIcKfFtbEwawV8mS7LNcwbTREWBOprfzWOnfcel-wwh1PtgxsfdiS1PXf7HEAlZR9udEP2VWuStzq-9zrM8keKgLg4E76QwTJwL3RG5fLk6bUTK39cFZqjFOVL18lY9h5XVwhRx2lVga16ft0U_1JIWrEpZqUcnBiYgvSOarE7gpFnOFwZRAL6ify2vm0hEvNjtmcyBrfFPCh5uV_qetCbjaEKkz9OjYPT6vGwtoOUme8EmBkRr_qDuUNgjveTwx-8Cqc8v-rMLt4Z-MIPPS37w.jpg",
+          "full_url": "https://cdn4.telesco.pe/file/XTl1JZ1vawA6FYRFx682UeeOEt562QfcRqsCZGBGVCP9bR2K-BlxXxUaVq98fTToIcKfFtbEwawV8mS7LNcwbTREWBOprfzWOnfcel-wwh1PtgxsfdiS1PXf7HEAlZR9udEP2VWuStzq-9zrM8keKgLg4E76QwTJwL3RG5fLk6bUTK39cFZqjFOVL18lY9h5XVwhRx2lVga16ft0U_1JIWrEpZqUcnBiYgvSOarE7gpFnOFwZRAL6ify2vm0hEvNjtmcyBrfFPCh5uV_qetCbjaEKkz9OjYPT6vGwtoOUme8EmBkRr_qDuUNgjveTwx-8Cqc8v-rMLt4Z-MIPPS37w.jpg",
           "thumbnail": null,
           "local_path": "channels/devefun/media/photo/devefun_4842_1.jpg",
           "raw_url": "https://raw.githubusercontent.com/FutureCodeSystems/telscraper/main/channels/devefun/media/photo/devefun_4842_1.jpg",
@@ -463,14 +546,14 @@
     "emoji": [
       "🐧",
       "⚡",
-      "👎",
-      "😁"
+      "😁",
+      "👎"
     ],
     "reactions": [],
     "type": "album"
   },
   {
-    "index": 7,
+    "index": 8,
     "post_url": "https://t.me/devefun/4841",
     "post_id": "devefun/4841",
     "date": "2026-12-10T15:05:07+00:00",
@@ -479,11 +562,11 @@
     "edit_date_unix": null,
     "author": null,
     "author_url": null,
-    "text": "وقتی هوش مصنوعی کد می‌نویسد، چگونه مطمئن شویم باگ ندارد؟ 🛡️📐\n\nدر هکر نیوز درباره ابزار Anneal (پروژه‌ای از گوگل برای اثبات صوری برنامه‌های Rust در Lean 4) بحث داغی شکل گرفته است.\n\n موضوع اصلی حول یک تغییر مهم در دنیای برنامه‌نویسی و هوش مصنوعی می‌چرخد: حرکت از تست کردن کد به سمت اثبات ریاضی کد (Formal Verification)؛ آن هم در عصری که هوش مصنوعی بخش بزرگی از کدنویسی را انجام می‌دهد.\n\nاصل ماجرا چیست؟\nدر روش‌های معمول برنامه‌نویسی، ما چند تست می‌نویسیم (مثلاً ورودی ۱ و ۲ را می‌دهیم و چک می‌کنیم خروجی ۳ بشود). اما تست فقط نشان می‌دهد کد در همان چند حالت خاص درست کار می‌کند و هیچ تضمینی برای میلیون‌ها حالت دیگر نمی‌دهد.\n\nدر اثبات صوری (Formal Verification)، به جای تست گرفتن از کد، مثل یک قضیه هندسی به صورت ریاضی ثابت می‌کنیم که کد برای تمام ورودی‌های ممکن طبق قانون تعریف‌شده کار می‌کند و باگ ندارد.\n\nنقش زبان Rust: راست به خودی خود جلوی بسیاری از باگ‌های حافظه را می‌گیرد، اما نمی‌تواند بفهمد منطق تجاری برنامه (مثلاً اینکه موجودی حساب بانکی هرگز منفی نشود) درست پیاده شده یا نه.\n\nنقش Lean 4: لین یک زبان و ابزار اثبات قضیه ریاضی است. اخیراً مدل‌های هوش مصنوعی در کار با Lean 4 بسیار قوی شده‌اند و می‌توانند اثبات‌های ریاضی بنویسند.\n\nکار ابزار Anneal: این ابزار پلی بین این دو می‌سازد؛ کد شما در Rust را می‌گیرد، به زبان Lean 4 ترجمه می‌کند و به کمک آن چک می‌کند که آیا کد واقعاً به قوانین (مشخصات) پایبند است یا خیر.\n\nیک مثال ساده: تابع انتقال پول در بانک\nفرض کنید می‌خواهیم تابعی بنویسیم که مبلغی را از حساب «الف» به حساب «ب» منتقل کند.\nروش عادی (نوشتن تست):\nتست می‌نویسیم: «اگر حساب الف ۱۰۰ تومان دارد و ۲۰ تومان به ب بفرستد، در نهایت الف ۸۰ تومان دارد و ب ۲۰ تومان.»\nمشکل: اگر کسی عدد منفی وارد کند یا یک سناریوی عجیب پیش بیاید که در تست ننوشته‌اید، ممکن است سیستم پول خلق کند یا موجودی منفی شود.\n\nروش اثبات صوری (با ابزارهایی مثل Anneal):\nبه جای دادن چند عدد نمونه، یک قانون کلی (Specification) به زبان ریاضی تعریف می‌کنید:\n«مجموع پول دو حساب قبل از انتقال باید دقیقاً برابر با مجموع پول دو حساب بعد از انتقال باشد، و موجودی هیچ حسابی هرگز از صفر کمتر نشود.»\nحالا ابزار به صورت ریاضی تمام مسیرهای اجرای کد Rust را بررسی می‌کند و ثابت می‌کند که تحت هیچ شرایطی نقض این قانون ممکن نیست.\nچرا الان این موضوع داغ شده است؟\n\nقبلاً نوشتن این اثبات‌های ریاضی آن‌قدر سخت و زمان‌بر بود که فقط برای نرم‌افزارهای فضاپیما یا سیستم‌های بانکی فوق‌حساس انجام می‌شد. اما حالا که هوش مصنوعی می‌تواند کد و اثبات ریاضی تولید کند، بحث هکر نیوز این است که شغل برنامه‌نویس در آینده از «نوشتن خط‌به‌خط کد» به «نوشتن دقیقِ همین قوانین و خواسته��ها» تبدیل می‌شود؛ چون اگر هوش مصنوعی کد بنویسد، باید یک سیستم ریاضی مطمئن وجود داشته باشد که چک کند کد تولیدشده واقعاً امن و بی‌نقص است.\nلینک\n@devefun",
-    "text_html": "<b>وقتی هوش مصنوعی کد می‌نویسد، چگونه مطمئن شویم باگ ندارد؟ <i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9BA1.png')\"><b>🛡️</b></i><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9390.png')\"><b>📐</b></i></b><br/><br/>در هکر نیوز درباره ابزار Anneal (پروژه‌ای از گوگل برای اثبات صوری برنامه‌های Rust در Lean 4) بحث داغی شکل گرفته است.<br/><br/> موضوع اصلی حول یک تغییر مهم در دنیای برنامه‌نویسی و هوش مصنوعی می‌چرخد: حرکت از تست کردن کد به سمت اثبات ریاضی کد (Formal Verification)؛ آن هم در عصری که هوش مصنوعی بخش بزرگی از کدنویسی را انجام می‌دهد.<br/><br/><blockquote expandable>اصل ماجرا چیست؟<br/>در روش‌های معمول برنامه‌نویسی، ما چند تست می‌نویسیم (مثلاً ورودی ۱ و ۲ را می‌دهیم و چک می‌کنیم خروجی ۳ بشود). اما تست فقط نشان می‌دهد کد در همان چند حالت خاص درست کار می‌کند و هیچ تضمینی برای میلیون‌ها حالت دیگر نمی‌دهد.<br/><br/>در اثبات صوری (Formal Verification)، به جای تست گرفتن از کد، مثل یک قضیه هندسی به صورت ریاضی ثابت می‌کنیم که کد برای تمام ورودی‌های ممکن طبق قانون تعریف‌شده کار می‌کند و باگ ندارد.<br/><br/>نقش زبان Rust: راست به خودی خود جلوی بسیاری از باگ‌های حافظه را می‌گیرد، اما نمی‌تواند بفهمد منطق تجاری برنامه (مثلاً اینکه موجودی حساب بانکی هرگز منفی نشود) درست پیاده شده یا نه.<br/><br/>نقش Lean 4: لین یک زبان و ابزار اثبات قضیه ریاضی است. اخیراً مدل‌های هوش مصنوعی در کار با Lean 4 بسیار قوی شده‌اند و می‌توانند اثبات‌های ریاضی بنویسند.<br/><br/>کار ابزار Anneal: این ابزار پلی بین این دو می‌سازد؛ کد شما در Rust را می‌گیرد، به زبان Lean 4 ترجمه می‌کند و به کمک آن چک می‌کند که آیا کد واقعاً به قوانین (مشخصات) پایبند است یا خیر.<br/><br/>یک مثال ساده: تابع انتقال پول در بانک<br/>فرض کنید می‌خواهیم تابعی بنویسیم که مبلغی را از حساب «الف» به حساب «ب» منتقل کند.<br/>روش عادی (نوشتن تست):<br/>تست می‌نویسیم: «اگر حساب الف ۱۰۰ تومان دارد و ۲۰ تومان به ب بفرستد، در نهایت الف ۸۰ تومان دارد و ب ۲۰ تومان.»<br/>مشکل: اگر کسی عدد منفی وارد کند یا یک سناریوی عجیب پیش بیاید که در تست ننوشته‌اید، ممکن است سیستم پول خلق کند یا موجودی منفی شود.<br/><br/>روش اثبات صوری (با ابزارهایی مثل Anneal):<br/>به جای دادن چند عدد نمونه، یک قانون کلی (Specification) به زبان ریاضی تعریف می‌کنید:<br/>«مجموع پول دو حساب قبل از انتقال باید دقیقاً برابر با مجموع پول دو حساب بعد از انتقال باشد، و موجودی هیچ حسابی هرگز از صفر کمتر نشود.»<br/>حالا ابزار به صورت ریاضی تمام مسیرهای اجرای کد Rust را بررسی می‌کند و ثابت می‌کند که تحت هیچ شرایطی نقض این قانون ممکن نیست.<br/>چرا الان این موضوع داغ شده است؟<br/><br/>قبلاً نوشتن این اثبات‌های ریاضی آن‌قدر سخت و زمان‌بر بود که فقط برای نرم‌افزارهای فضاپیما یا سیستم‌های بانکی فوق‌حساس انجام می‌شد. اما حالا که هوش مصنوعی می‌تواند کد و اثبات ریاضی تولید کند، بحث هکر نیوز این است که شغل برنامه‌نویس در آینده از «نوشتن خط‌به‌خط کد» به «نوشتن دقیقِ همین قوانین و خواسته��ها» تبدیل می‌شود؛ چون اگر هوش مصنوعی کد بنویسد، باید یک سیستم ریاضی مطمئن وجود داشته باشد که چک کند کد تولیدشده واقعاً امن و بی‌نقص است.</blockquote><br/><a href=\"https://news.ycombinator.com/item?id=50818064\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm('Open this link?\\n\\n'+this.href);\">لینک</a><br/><a href=\"https://t.me/devefun\" target=\"_blank\">@devefun</a>",
+    "text": "وقتی هوش مصنوعی کد می‌نویسد، چگونه مطمئن شویم باگ ندارد؟ 🛡️📐\n\nدر هکر نیوز درباره ابزار Anneal (پروژه‌ای از گوگل برای اثبات صوری برنامه‌های Rust در Lean 4) بحث داغی شکل گرفته است.\n\n موضوع اصلی حول یک تغییر مهم در دنیای برنامه‌نویسی و هوش مصنوعی می‌چرخد: حرکت از تست کردن کد به سمت اثبات ریاضی کد (Formal Verification)؛ آن هم در عصری که هوش مصنوعی بخش بزرگی از کدنویسی را انجام می‌دهد.\n\nاصل ماجرا چیست؟\nدر روش‌های معمول برنامه‌نویسی، ما چند تست می‌نویسیم (مثلاً ورودی ۱ و ۲ را می‌دهیم و چک می‌کنیم خروجی ۳ بشود). اما تست فقط نشان می‌دهد کد در همان چند حالت خاص درست کار می‌کند و هیچ تضمینی برای میلیون‌ها حالت دیگر نمی‌دهد.\n\nدر اثبات صوری (Formal Verification)، به جای تست گرفتن از کد، مثل یک قضیه هندسی به صورت ریاضی ثابت می‌کنیم که کد برای تمام ورودی‌های ممکن طبق قانون تعریف‌شده کار می‌کند و باگ ندارد.\n\nنقش زبان Rust: راست به خودی خود جلوی بسیاری از باگ‌های حافظه را می‌گیرد، اما نمی‌تواند بفهمد منطق تجاری برنامه (مثلاً اینکه موجودی حساب بانکی هرگز منفی نشود) درست پیاده شده یا نه.\n\nنقش Lean 4: لین یک زبان و ابزار اثبات قضیه ریاضی است. اخیراً مدل‌های هوش مصنوعی در کار با Lean 4 بسیار قوی شده‌اند و می‌توانند اثبات‌های ریاضی بنویسند.\n\nکار ابزار Anneal: این ابزار پلی بین این دو می‌سازد؛ کد شما در Rust را می‌گیرد، به زبان Lean 4 ترجمه می‌کند و به کمک آن چک می‌کند که آیا کد واقعاً به قوانین (مشخصات) پایبند است یا خیر.\n\nیک مثال ساده: تابع انتقال پول در بانک\nفرض کنید می‌خواهیم تابعی بنویسیم که مبلغی را از حساب «الف» به حساب «ب» منتقل کند.\nروش عادی (نوشتن تست):\nتست می‌نویسیم: «اگر حساب الف ۱۰۰ تومان دارد و ۲۰ تومان به ب بفرستد، در نهایت الف ۸۰ تومان دارد و ب ۲۰ تومان.»\nمشکل: اگر کسی عدد منفی وارد کند یا یک سناریوی عجیب پیش بیاید که در تست ننوشته‌اید، ممکن است سیستم پول خلق کند یا موجودی منفی شود.\n\nروش اثبات صوری (با ابزارهایی مثل Anneal):\nبه جای دادن چند عدد نمونه، یک قانون کلی (Specification) به زبان ریاضی تعریف می‌کنید:\n«مجموع پول دو حساب قبل از انتقال باید دقیقاً برابر با مجموع پول دو حساب بعد از انتقال باشد، و موجودی هیچ حسابی هرگز از صفر کمتر نشود.»\nحالا ابزار به صورت ریاضی تمام مسیرهای اجرای کد Rust را بررسی می‌کند و ثابت می‌کند که تحت هیچ شرایطی نقض این قانون ممکن نیست.\nچرا الان این موضوع داغ شده است؟\n\nقبلاً نوشتن این اثبات‌های ریاضی آن‌قدر سخت و زمان‌بر بود که فقط برای نرم‌افزارهای فضاپیما یا سیستم‌های بانکی فوق‌حساس انجام می‌شد. اما حالا که هوش مصنوعی می‌تواند کد و اثبات ریاضی تولید کند، بحث هکر نیوز این است که شغل برنامه‌نویس در آینده از «نوشتن خط‌به‌خط کد» به «نوشتن دقیقِ همین قوانین و خواسته‌ها» تبدیل می‌شود؛ چون اگر هوش مصنوعی کد بنویسد، باید یک سیستم ریاضی مطمئن وجود داشته باشد که چک کند کد تولیدشده واقعاً امن و بی‌نقص است.\nلینک\n@devefun",
+    "text_html": "<b>وقتی هوش مصنوعی کد می‌نویسد، چگونه مطمئن شویم باگ ندارد؟ <i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9BA1.png')\"><b>🛡️</b></i><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9390.png')\"><b>📐</b></i></b><br/><br/>در هکر نیوز درباره ابزار Anneal (پروژه‌ای از گوگل برای اثبات صوری برنامه‌های Rust در Lean 4) بحث داغی شکل گرفته است.<br/><br/> موضوع اصلی حول یک تغییر مهم در دنیای برنامه‌نویسی و هوش مصنوعی می‌چرخد: حرکت از تست کردن کد به سمت اثبات ریاضی کد (Formal Verification)؛ آن هم در عصری که هوش مصنوعی بخش بزرگی از کدنویسی را انجام می‌دهد.<br/><br/><blockquote expandable>اصل ماجرا چیست؟<br/>در روش‌های معمول برنامه‌نویسی، ما چند تست می‌نویسیم (مثلاً ورودی ۱ و ۲ را می‌دهیم و چک می‌کنیم خروجی ۳ بشود). اما تست فقط نشان می‌دهد کد در همان چند حالت خاص درست کار می‌کند و هیچ تضمینی برای میلیون‌ها حالت دیگر نمی‌دهد.<br/><br/>در اثبات صوری (Formal Verification)، به جای تست گرفتن از کد، مثل یک قضیه هندسی به صورت ریاضی ثابت می‌کنیم که کد برای تمام ورودی‌های ممکن طبق قانون تعریف‌شده کار می‌کند و باگ ندارد.<br/><br/>نقش زبان Rust: راست به خودی خود جلوی بسیاری از باگ‌های حافظه را می‌گیرد، اما نمی‌تواند بفهمد منطق تجاری برنامه (مثلاً اینکه موجودی حساب بانکی هرگز منفی نشود) درست پیاده شده یا نه.<br/><br/>نقش Lean 4: لین یک زبان و ابزار اثبات قضیه ریاضی است. اخیراً مدل‌های هوش مصنوعی در کار با Lean 4 بسیار قوی شده‌اند و می‌توانند اثبات‌های ریاضی بنویسند.<br/><br/>کار ابزار Anneal: این ابزار پلی بین این دو می‌سازد؛ کد شما در Rust را می‌گیرد، به زبان Lean 4 ترجمه می‌کند و به کمک آن چک می‌کند که آیا کد واقعاً به قوانین (مشخصات) پایبند است یا خیر.<br/><br/>یک مثال ساده: تابع انتقال پول در بانک<br/>فرض کنید می‌خواهیم تابعی بنویسیم که مبلغی را از حساب «الف» به حساب «ب» منتقل کند.<br/>روش عادی (نوشتن تست):<br/>تست می‌نویسیم: «اگر حساب الف ۱۰۰ تومان دارد و ۲۰ تومان به ب بفرستد، در نهایت الف ۸۰ تومان دارد و ب ۲۰ تومان.»<br/>مشکل: اگر کسی عدد منفی وارد کند یا یک سناریوی عجیب پیش بیاید که در تست ننوشته‌اید، ممکن است سیستم پول خلق کند یا موجودی منفی شود.<br/><br/>روش اثبات صوری (با ابزارهایی مثل Anneal):<br/>به جای دادن چند عدد نمونه، یک قانون کلی (Specification) به زبان ریاضی تعریف می‌کنید:<br/>«مجموع پول دو حساب قبل از انتقال باید دقیقاً برابر با مجموع پول دو حساب بعد از انتقال باشد، و موجودی هیچ حسابی هرگز از صفر کمتر نشود.»<br/>حالا ابزار به صورت ریاضی تمام مسیرهای اجرای کد Rust را بررسی می‌کند و ثابت می‌کند که تحت هیچ شرایطی نقض این قانون ممکن نیست.<br/>چرا الان این موضوع داغ شده است؟<br/><br/>قبلاً نوشتن این اثبات‌های ریاضی آن‌قدر سخت و زمان‌بر بود که فقط برای نرم‌افزارهای فضاپیما یا سیستم‌های بانکی فوق‌حساس انجام می‌شد. اما حالا که هوش مصنوعی می‌تواند کد و اثبات ریاضی تولید کند، بحث هکر نیوز این است که شغل برنامه‌نویس در آینده از «نوشتن خط‌به‌خط کد» به «نوشتن دقیقِ همین قوانین و خواسته‌ها» تبدیل می‌شود؛ چون اگر هوش مصنوعی کد بنویسد، باید یک سیستم ریاضی مطمئن وجود داشته باشد که چک کند کد تولیدشده واقعاً امن و بی‌نقص است.</blockquote><br/><a href=\"https://news.ycombinator.com/item?id=50818064\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm('Open this link?\\n\\n'+this.href);\">لینک</a><br/><a href=\"https://t.me/devefun\" target=\"_blank\">@devefun</a>",
     "is_edited": false,
-    "views": 1350,
-    "views_raw": "1.35K",
+    "views": 1480,
+    "views_raw": "1.48K",
     "forward": {
       "forwarded": false,
       "from": null,
@@ -504,8 +587,8 @@
         {
           "type": "photo",
           "post_id": "devefun/4841",
-          "url": "https://cdn4.telesco.pe/file/jehd6MiJpjpZkA0611-JuYn43yA3jqpcPv5IyWy2tfwnz7baQpD47pkIAj4ZNJQCsY-T7jWRCs1MRipjtcPKsNfks1tQwvznhq2cNqfohLit8Xd-iUDRkOyYgj6JBGGPsP8DAbR4aw--RD0tnBuqMSW4m_iEQlV-eA7035sOPyqAg2Sd62yCdVL6XziCdfjSiQ6ap6cggxYqWBRPefNP48uDIJlmHDMOX2NhXqx37kwfKfkY6vg3soEjMP6eA_UNTEUnoCTXsWXSK_I32WodQNzxNfBWqq0EhwHU2DoZmpl5j9TMW9Zhxk6WEjN4x1_I0phj1Z2f7ZZTeXpw_5M8ug.jpg",
-          "full_url": "https://cdn4.telesco.pe/file/jehd6MiJpjpZkA0611-JuYn43yA3jqpcPv5IyWy2tfwnz7baQpD47pkIAj4ZNJQCsY-T7jWRCs1MRipjtcPKsNfks1tQwvznhq2cNqfohLit8Xd-iUDRkOyYgj6JBGGPsP8DAbR4aw--RD0tnBuqMSW4m_iEQlV-eA7035sOPyqAg2Sd62yCdVL6XziCdfjSiQ6ap6cggxYqWBRPefNP48uDIJlmHDMOX2NhXqx37kwfKfkY6vg3soEjMP6eA_UNTEUnoCTXsWXSK_I32WodQNzxNfBWqq0EhwHU2DoZmpl5j9TMW9Zhxk6WEjN4x1_I0phj1Z2f7ZZTeXpw_5M8ug.jpg",
+          "url": "https://cdn4.telesco.pe/file/qnO_ckAObPO9Q-cc4nBSDPZBzfQDlMIE-OJilntTfcJkHL_zvyfb_jdJaYz62rZI7gBa9-DQKEn0e9f0FUaKW7UIteVoNbOetfmK96Tz1aYFVCKjqRGEUetrvE_o6WIztW28zNfeXr02pr1pCeyKQxDf8AploOxCb71HS89vJEJIpuuX6HFoi5A2PGpb5W07nJ5BuctkObNaE66MrYrdZ1C_jkMV_SNql5NOEYiS5bG0HKcXZPvwIl_s9HG26apdHpy_5220oh__BPejGTxNVB2GZzLfDH-oMLByGJLIiU0mWFl2AGLEN0d0l2TZfzrn1cQWKf4mSRH-6nDHC2KJFA.jpg",
+          "full_url": "https://cdn4.telesco.pe/file/qnO_ckAObPO9Q-cc4nBSDPZBzfQDlMIE-OJilntTfcJkHL_zvyfb_jdJaYz62rZI7gBa9-DQKEn0e9f0FUaKW7UIteVoNbOetfmK96Tz1aYFVCKjqRGEUetrvE_o6WIztW28zNfeXr02pr1pCeyKQxDf8AploOxCb71HS89vJEJIpuuX6HFoi5A2PGpb5W07nJ5BuctkObNaE66MrYrdZ1C_jkMV_SNql5NOEYiS5bG0HKcXZPvwIl_s9HG26apdHpy_5220oh__BPejGTxNVB2GZzLfDH-oMLByGJLIiU0mWFl2AGLEN0d0l2TZfzrn1cQWKf4mSRH-6nDHC2KJFA.jpg",
           "thumbnail": null,
           "local_path": "channels/devefun/media/photo/devefun_4841_0.jpg",
           "raw_url": "https://raw.githubusercontent.com/FutureCodeSystems/telscraper/main/channels/devefun/media/photo/devefun_4841_0.jpg",
@@ -543,7 +626,7 @@
     "type": "photo"
   },
   {
-    "index": 8,
+    "index": 9,
     "post_url": "https://t.me/devefun/4840",
     "post_id": "devefun/4840",
     "date": "2026-11-29T18:01:57+00:00",
@@ -555,8 +638,8 @@
     "text": "🐧 لینوکس، فقط با باز کردن یک وب‌سایت&#33;\n\nپروژه‌ی جالب Unkernel یک کرنل لینوکس را با WebAssembly اجرا می‌کند.\n\nکافیه وارد سایت https://unkernel.dev بشین تا خیلی سریع به یک محیط Debian کامل با ترمینال، Bash، ابزارهای لینوکسی و حتی Docker دسترسی داشته باشین؛ بدون نصب هیچ نرم‌افزاری و بدون نیاز به سرور&#33;\n\n💡 کاربردهای احتمالی:\n- آموزش تعاملی Linux و Bash\n- محیط توسعه و تست تحت وب\n- اجرای اسکریپت‌ها و ابزارهای CLI\n- آزمایش دستورات لینوکس بدون VPS\n\n@devefun",
     "text_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F90A7.png')\"><b>🐧</b></i> لینوکس، فقط با باز کردن یک وب‌سایت&#33;<br/><br/>پروژه‌ی جالب Unkernel یک کرنل لینوکس را با WebAssembly اجرا می‌کند.<br/><br/>کافیه وارد سایت <a href=\"https://unkernel.dev/\" target=\"_blank\" rel=\"noopener\">https://unkernel.dev</a> بشین تا خیلی سریع به یک محیط Debian کامل با ترمینال، Bash، ابزارهای لینوکسی و حتی Docker دسترسی داشته باشین؛ بدون نصب هیچ نرم‌افزاری و بدون نیاز به سرور&#33;<br/><br/><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F92A1.png')\"><b>💡</b></i> کاربردهای احتمالی:<br/>- آموزش تعاملی Linux و Bash<br/>- محیط توسعه و تست تحت وب<br/>- اجرای اسکریپت‌ها و ابزارهای CLI<br/>- آزمایش دستورات لینوکس بدون VPS<br/><br/><a href=\"https://t.me/devefun\" target=\"_blank\">@devefun</a>",
     "is_edited": false,
-    "views": 1940,
-    "views_raw": "1.94K",
+    "views": 2010,
+    "views_raw": "2.01K",
     "forward": {
       "forwarded": false,
       "from": null,
@@ -577,8 +660,8 @@
         {
           "type": "photo",
           "post_id": "devefun/4840",
-          "url": "https://cdn4.telesco.pe/file/jehd6MiJpjpZkA0611-JuYn43yA3jqpcPv5IyWy2tfwnz7baQpD47pkIAj4ZNJQCsY-T7jWRCs1MRipjtcPKsNfks1tQwvznhq2cNqfohLit8Xd-iUDRkOyYgj6JBGGPsP8DAbR4aw--RD0tnBuqMSW4m_iEQlV-eA7035sOPyqAg2Sd62yCdVL6XziCdfjSiQ6ap6cggxYqWBRPefNP48uDIJlmHDMOX2NhXqx37kwfKfkY6vg3soEjMP6eA_UNTEUnoCTXsWXSK_I32WodQNzxNfBWqq0EhwHU2DoZmpl5j9TMW9Zhxk6WEjN4x1_I0phj1Z2f7ZZTeXpw_5M8ug.jpg",
-          "full_url": "https://cdn4.telesco.pe/file/jehd6MiJpjpZkA0611-JuYn43yA3jqpcPv5IyWy2tfwnz7baQpD47pkIAj4ZNJQCsY-T7jWRCs1MRipjtcPKsNfks1tQwvznhq2cNqfohLit8Xd-iUDRkOyYgj6JBGGPsP8DAbR4aw--RD0tnBuqMSW4m_iEQlV-eA7035sOPyqAg2Sd62yCdVL6XziCdfjSiQ6ap6cggxYqWBRPefNP48uDIJlmHDMOX2NhXqx37kwfKfkY6vg3soEjMP6eA_UNTEUnoCTXsWXSK_I32WodQNzxNfBWqq0EhwHU2DoZmpl5j9TMW9Zhxk6WEjN4x1_I0phj1Z2f7ZZTeXpw_5M8ug.jpg",
+          "url": "https://cdn4.telesco.pe/file/qnO_ckAObPO9Q-cc4nBSDPZBzfQDlMIE-OJilntTfcJkHL_zvyfb_jdJaYz62rZI7gBa9-DQKEn0e9f0FUaKW7UIteVoNbOetfmK96Tz1aYFVCKjqRGEUetrvE_o6WIztW28zNfeXr02pr1pCeyKQxDf8AploOxCb71HS89vJEJIpuuX6HFoi5A2PGpb5W07nJ5BuctkObNaE66MrYrdZ1C_jkMV_SNql5NOEYiS5bG0HKcXZPvwIl_s9HG26apdHpy_5220oh__BPejGTxNVB2GZzLfDH-oMLByGJLIiU0mWFl2AGLEN0d0l2TZfzrn1cQWKf4mSRH-6nDHC2KJFA.jpg",
+          "full_url": "https://cdn4.telesco.pe/file/qnO_ckAObPO9Q-cc4nBSDPZBzfQDlMIE-OJilntTfcJkHL_zvyfb_jdJaYz62rZI7gBa9-DQKEn0e9f0FUaKW7UIteVoNbOetfmK96Tz1aYFVCKjqRGEUetrvE_o6WIztW28zNfeXr02pr1pCeyKQxDf8AploOxCb71HS89vJEJIpuuX6HFoi5A2PGpb5W07nJ5BuctkObNaE66MrYrdZ1C_jkMV_SNql5NOEYiS5bG0HKcXZPvwIl_s9HG26apdHpy_5220oh__BPejGTxNVB2GZzLfDH-oMLByGJLIiU0mWFl2AGLEN0d0l2TZfzrn1cQWKf4mSRH-6nDHC2KJFA.jpg",
           "thumbnail": null,
           "local_path": "channels/devefun/media/photo/devefun_4840_0.jpg",
           "raw_url": "https://raw.githubusercontent.com/FutureCodeSystems/telscraper/main/channels/devefun/media/photo/devefun_4840_0.jpg",
@@ -587,8 +670,8 @@
         {
           "type": "photo",
           "post_id": "devefun/4840",
-          "url": "https://cdn4.telesco.pe/file/pG8GpsgkvmQfFuUgFKHwQ2CYLH9kPO7cW6X3s0SUdXEUoTi89gCoYV08S_5DqnYpio6jhkfM_NqjGTdx8pND9OtPh2TGv_mB_GEWc6OZvXgoNUZ6d3Upx_WIx9BmPpQVEayEdstJ53LNFbpHPqeFlkPmGGfKqtINSojLBgXCOHN-u92mgOOC3lEy28mxYStr8de2hgVRh-aUw5AgRqeb7JXSzgTVXnUqJgQKlPAhyxBD1i0y-YRhig57EYN7ktnj1VoqDPYwDIO-07sbLLLFYPAgGMIt-G8HkO41RHQZEyD-kX5eurKvN7TJQPIumtLfuIhrZiMM9N6VcWiDrF0Ncw.jpg",
-          "full_url": "https://cdn4.telesco.pe/file/pG8GpsgkvmQfFuUgFKHwQ2CYLH9kPO7cW6X3s0SUdXEUoTi89gCoYV08S_5DqnYpio6jhkfM_NqjGTdx8pND9OtPh2TGv_mB_GEWc6OZvXgoNUZ6d3Upx_WIx9BmPpQVEayEdstJ53LNFbpHPqeFlkPmGGfKqtINSojLBgXCOHN-u92mgOOC3lEy28mxYStr8de2hgVRh-aUw5AgRqeb7JXSzgTVXnUqJgQKlPAhyxBD1i0y-YRhig57EYN7ktnj1VoqDPYwDIO-07sbLLLFYPAgGMIt-G8HkO41RHQZEyD-kX5eurKvN7TJQPIumtLfuIhrZiMM9N6VcWiDrF0Ncw.jpg",
+          "url": "https://cdn4.telesco.pe/file/a03p3dqZIW_sHUDz7OBjLn8VDfiIcUU7UFdQt7TgDqlaDtzZE_76UJr8ha9wFFSRcWklfAfxnCdF1f83F8jpzdiu_D01nNkinF4SjZuPe1yhKVTJ0RtP-4zpvczO2FNIMjjUGhC1j-bnStsNznz2NBHmmMaie8F9rGXfeKPgHlf2wLEdFjM5mPHmHoNdeg01j1iI214jZEqpRDzuLaKPaPpvNaN-gvS9eIFTJs6Ar9HPuD1PVaiJMzbYr6zztmnStkI6gx0UB9EDYT6vCuj44403Endau_TICyaVV94pt-D3z9Ddm3268FXJer-1MZ2F5aoi_0gonLVMH-3X844zGQ.jpg",
+          "full_url": "https://cdn4.telesco.pe/file/a03p3dqZIW_sHUDz7OBjLn8VDfiIcUU7UFdQt7TgDqlaDtzZE_76UJr8ha9wFFSRcWklfAfxnCdF1f83F8jpzdiu_D01nNkinF4SjZuPe1yhKVTJ0RtP-4zpvczO2FNIMjjUGhC1j-bnStsNznz2NBHmmMaie8F9rGXfeKPgHlf2wLEdFjM5mPHmHoNdeg01j1iI214jZEqpRDzuLaKPaPpvNaN-gvS9eIFTJs6Ar9HPuD1PVaiJMzbYr6zztmnStkI6gx0UB9EDYT6vCuj44403Endau_TICyaVV94pt-D3z9Ddm3268FXJer-1MZ2F5aoi_0gonLVMH-3X844zGQ.jpg",
           "thumbnail": null,
           "local_path": "channels/devefun/media/photo/devefun_4840_1.jpg",
           "raw_url": "https://raw.githubusercontent.com/FutureCodeSystems/telscraper/main/channels/devefun/media/photo/devefun_4840_1.jpg",
@@ -625,7 +708,7 @@
     "type": "album"
   },
   {
-    "index": 9,
+    "index": 10,
     "post_url": "https://t.me/devefun/4839",
     "post_id": "devefun/4839",
     "date": "2026-11-25T17:54:09+00:00",
@@ -637,8 +720,8 @@
     "text": "@devefun",
     "text_html": "<a href=\"https://t.me/devefun\" target=\"_blank\">@devefun</a>",
     "is_edited": false,
-    "views": 2060,
-    "views_raw": "2.06K",
+    "views": 2120,
+    "views_raw": "2.12K",
     "forward": {
       "forwarded": false,
       "from": null,
@@ -659,8 +742,8 @@
         {
           "type": "photo",
           "post_id": "devefun/4839",
-          "url": "https://cdn4.telesco.pe/file/jehd6MiJpjpZkA0611-JuYn43yA3jqpcPv5IyWy2tfwnz7baQpD47pkIAj4ZNJQCsY-T7jWRCs1MRipjtcPKsNfks1tQwvznhq2cNqfohLit8Xd-iUDRkOyYgj6JBGGPsP8DAbR4aw--RD0tnBuqMSW4m_iEQlV-eA7035sOPyqAg2Sd62yCdVL6XziCdfjSiQ6ap6cggxYqWBRPefNP48uDIJlmHDMOX2NhXqx37kwfKfkY6vg3soEjMP6eA_UNTEUnoCTXsWXSK_I32WodQNzxNfBWqq0EhwHU2DoZmpl5j9TMW9Zhxk6WEjN4x1_I0phj1Z2f7ZZTeXpw_5M8ug.jpg",
-          "full_url": "https://cdn4.telesco.pe/file/jehd6MiJpjpZkA0611-JuYn43yA3jqpcPv5IyWy2tfwnz7baQpD47pkIAj4ZNJQCsY-T7jWRCs1MRipjtcPKsNfks1tQwvznhq2cNqfohLit8Xd-iUDRkOyYgj6JBGGPsP8DAbR4aw--RD0tnBuqMSW4m_iEQlV-eA7035sOPyqAg2Sd62yCdVL6XziCdfjSiQ6ap6cggxYqWBRPefNP48uDIJlmHDMOX2NhXqx37kwfKfkY6vg3soEjMP6eA_UNTEUnoCTXsWXSK_I32WodQNzxNfBWqq0EhwHU2DoZmpl5j9TMW9Zhxk6WEjN4x1_I0phj1Z2f7ZZTeXpw_5M8ug.jpg",
+          "url": "https://cdn4.telesco.pe/file/qnO_ckAObPO9Q-cc4nBSDPZBzfQDlMIE-OJilntTfcJkHL_zvyfb_jdJaYz62rZI7gBa9-DQKEn0e9f0FUaKW7UIteVoNbOetfmK96Tz1aYFVCKjqRGEUetrvE_o6WIztW28zNfeXr02pr1pCeyKQxDf8AploOxCb71HS89vJEJIpuuX6HFoi5A2PGpb5W07nJ5BuctkObNaE66MrYrdZ1C_jkMV_SNql5NOEYiS5bG0HKcXZPvwIl_s9HG26apdHpy_5220oh__BPejGTxNVB2GZzLfDH-oMLByGJLIiU0mWFl2AGLEN0d0l2TZfzrn1cQWKf4mSRH-6nDHC2KJFA.jpg",
+          "full_url": "https://cdn4.telesco.pe/file/qnO_ckAObPO9Q-cc4nBSDPZBzfQDlMIE-OJilntTfcJkHL_zvyfb_jdJaYz62rZI7gBa9-DQKEn0e9f0FUaKW7UIteVoNbOetfmK96Tz1aYFVCKjqRGEUetrvE_o6WIztW28zNfeXr02pr1pCeyKQxDf8AploOxCb71HS89vJEJIpuuX6HFoi5A2PGpb5W07nJ5BuctkObNaE66MrYrdZ1C_jkMV_SNql5NOEYiS5bG0HKcXZPvwIl_s9HG26apdHpy_5220oh__BPejGTxNVB2GZzLfDH-oMLByGJLIiU0mWFl2AGLEN0d0l2TZfzrn1cQWKf4mSRH-6nDHC2KJFA.jpg",
           "thumbnail": null,
           "local_path": "channels/devefun/media/photo/devefun_4839_0.jpg",
           "raw_url": "https://raw.githubusercontent.com/FutureCodeSystems/telscraper/main/channels/devefun/media/photo/devefun_4839_0.jpg",
@@ -669,8 +752,8 @@
         {
           "type": "photo",
           "post_id": "devefun/4839",
-          "url": "https://cdn4.telesco.pe/file/ZU6cREej_tpW-nR8OExlaqH2tSNOrimvkzvGi1hyQ8c2H4sY6doOTwTaNaDSNnL8I0ntVfaaOyoQZtfqYqsfCmH9WRjPjaomcbwNCJRB9ODqtYysWoutHD6UWCGmuzcU7b90wc8nUVg-XJZkoFqPIqdSIeWTtRpDRnHB1_pE0NECOWP7rgC0VUZ-c4OIQNW87mM7LZMIyLsCfe3GqAi3U4pTysJmNIZG-5yZ8fk-UgN487LXIqYP6rZ7E_a8VTDv5m0F0lP4xu6VsIMoGDark-JH0JZr5u66ZWn5XX3uUig6BgR1ZshTBxnLdimaghHjaXcXF2vMuL_zK2vkQ6Eudw.jpg",
-          "full_url": "https://cdn4.telesco.pe/file/ZU6cREej_tpW-nR8OExlaqH2tSNOrimvkzvGi1hyQ8c2H4sY6doOTwTaNaDSNnL8I0ntVfaaOyoQZtfqYqsfCmH9WRjPjaomcbwNCJRB9ODqtYysWoutHD6UWCGmuzcU7b90wc8nUVg-XJZkoFqPIqdSIeWTtRpDRnHB1_pE0NECOWP7rgC0VUZ-c4OIQNW87mM7LZMIyLsCfe3GqAi3U4pTysJmNIZG-5yZ8fk-UgN487LXIqYP6rZ7E_a8VTDv5m0F0lP4xu6VsIMoGDark-JH0JZr5u66ZWn5XX3uUig6BgR1ZshTBxnLdimaghHjaXcXF2vMuL_zK2vkQ6Eudw.jpg",
+          "url": "https://cdn4.telesco.pe/file/KU56K4Rqaw81KzD-nHLPdrZkeV7yffrxzQNYllUWCKS9d95oD4vRah4vLLxGfOis54n71k_LvzJcZeZvb3GkKs_UUnC0XTJPi1p8Wbum1GR4kwZbt_wG46cuFjF_nzQiLHXtlz2-LpuPQ--wsfjqH89xBGSm7hsvD8Xj6q14SP1wtEBQDRgzD86baabkzMYyYqXq_Ee6_mIuTgTGs2xfZnQJyeF0PQ4gZ4V8ETVzsTba436b_0Kf-G6BEq8lK9EstLKG2XzdRKD6xijid2RwaACmRR1JbmwUZswBNvj8BKfXSzb5mTOHsJfBnn_bB567Mpq4fYxwl-xCP26aTwp5AA.jpg",
+          "full_url": "https://cdn4.telesco.pe/file/KU56K4Rqaw81KzD-nHLPdrZkeV7yffrxzQNYllUWCKS9d95oD4vRah4vLLxGfOis54n71k_LvzJcZeZvb3GkKs_UUnC0XTJPi1p8Wbum1GR4kwZbt_wG46cuFjF_nzQiLHXtlz2-LpuPQ--wsfjqH89xBGSm7hsvD8Xj6q14SP1wtEBQDRgzD86baabkzMYyYqXq_Ee6_mIuTgTGs2xfZnQJyeF0PQ4gZ4V8ETVzsTba436b_0Kf-G6BEq8lK9EstLKG2XzdRKD6xijid2RwaACmRR1JbmwUZswBNvj8BKfXSzb5mTOHsJfBnn_bB567Mpq4fYxwl-xCP26aTwp5AA.jpg",
           "thumbnail": null,
           "local_path": "channels/devefun/media/photo/devefun_4839_1.jpg",
           "raw_url": "https://raw.githubusercontent.com/FutureCodeSystems/telscraper/main/channels/devefun/media/photo/devefun_4839_1.jpg",
@@ -704,7 +787,7 @@
     "type": "album"
   },
   {
-    "index": 10,
+    "index": 11,
     "post_url": "https://t.me/devefun/4838",
     "post_id": "devefun/4838",
     "date": "2026-11-24T17:46:50+00:00",
@@ -716,8 +799,8 @@
     "text": "⚠️ هشدار درباره خرید اکانت‌های هوش مصنوعی از کانال‌های تلگرامی متفرقه\n\nبا رشد ابزارهای AI، کانال‌های زیادی با تبلیغات حرفه‌ای و پست‌های تولیدشده با هوش مصنوعی، اقدام به فروش اکانت‌هایی مثل Gemini Pro می‌کنند. اما ظاهر حرفه‌ای، تضمین‌کننده اعتبار فروشنده نیست&#33;\n\nمن شخصاً از کانال تلگرامی «محمد زمانی» یک اکانت Gemini Pro با وعده ۱۸ ماه اعتبار خریدم؛ اما متأسفانه کمتر از ۲ ماه کار کرد&#33;\n\nبر اساس این تجربه، خرید از این کانال را توصیه نمی‌کنم.\n\nچند توصیه:\n- به تبلیغات و ظاهر حرفه‌ای کانال‌ها اعتماد نکنید.\n- قبل از خرید، ضمانت و شرایط پشتیبانی را بررسی کنید.\n- ترجیحاً از فروشگاه‌های معتبر با هویت مشخص و اینماد قابل استعلام خرید کنید.\n\nارزان خریدن وقتی به از دست رفتن پول و دسترسی ختم شود، صرفه‌جویی نیست.\n\nاین هشدار را منتشر می‌کنم تا دیگران تجربه مشابهی نداشته باشند.\nاگر شما هم تجربه مشابهی دارید، در کامنت ها بگید.",
     "text_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29AA0.png')\"><b>⚠️</b></i> <b>هشدار درباره خرید اکانت‌های هوش مصنوعی از کانال‌های تلگرامی متفرقه</b><br/><br/>با رشد ابزارهای AI، کانال‌های زیادی با تبلیغات حرفه‌ای و پست‌های تولیدشده با هوش مصنوعی، اقدام به فروش اکانت‌هایی مثل Gemini Pro می‌کنند. اما ظاهر حرفه‌ای، تضمین‌کننده اعتبار فروشنده نیست&#33;<br/><br/>من شخصاً از کانال تلگرامی <b>«محمد زمانی»</b> یک اکانت Gemini Pro با وعده ۱۸ ماه اعتبار خریدم؛ اما متأسفانه کمتر از ۲ ماه کار کرد&#33;<br/><br/>بر اساس این تجربه، خرید از این کانال را توصیه نمی‌کنم.<br/><br/>چند توصیه:<br/>- به تبلیغات و ظاهر حرفه‌ای کانال‌ها اعتماد نکنید.<br/>- قبل از خرید، ضمانت و شرایط پشتیبانی را بررسی کنید.<br/>- ترجیحاً از فروشگاه‌های معتبر با هویت مشخص و اینماد قابل استعلام خرید کنید.<br/><br/><b>ارزان خریدن وقتی به از دست رفتن پول و دسترسی ختم شود، صرفه‌جویی نیست.</b><br/><br/>این هشدار را منتشر می‌کنم تا دیگران تجربه مشابهی نداشته باشند.<br/>اگر شما هم تجربه مشابهی دارید، در کامنت ها بگید.",
     "is_edited": false,
-    "views": 1960,
-    "views_raw": "1.96K",
+    "views": 2010,
+    "views_raw": "2.01K",
     "forward": {
       "forwarded": false,
       "from": null,
@@ -738,8 +821,8 @@
         {
           "type": "photo",
           "post_id": "devefun/4838",
-          "url": "https://cdn4.telesco.pe/file/jehd6MiJpjpZkA0611-JuYn43yA3jqpcPv5IyWy2tfwnz7baQpD47pkIAj4ZNJQCsY-T7jWRCs1MRipjtcPKsNfks1tQwvznhq2cNqfohLit8Xd-iUDRkOyYgj6JBGGPsP8DAbR4aw--RD0tnBuqMSW4m_iEQlV-eA7035sOPyqAg2Sd62yCdVL6XziCdfjSiQ6ap6cggxYqWBRPefNP48uDIJlmHDMOX2NhXqx37kwfKfkY6vg3soEjMP6eA_UNTEUnoCTXsWXSK_I32WodQNzxNfBWqq0EhwHU2DoZmpl5j9TMW9Zhxk6WEjN4x1_I0phj1Z2f7ZZTeXpw_5M8ug.jpg",
-          "full_url": "https://cdn4.telesco.pe/file/jehd6MiJpjpZkA0611-JuYn43yA3jqpcPv5IyWy2tfwnz7baQpD47pkIAj4ZNJQCsY-T7jWRCs1MRipjtcPKsNfks1tQwvznhq2cNqfohLit8Xd-iUDRkOyYgj6JBGGPsP8DAbR4aw--RD0tnBuqMSW4m_iEQlV-eA7035sOPyqAg2Sd62yCdVL6XziCdfjSiQ6ap6cggxYqWBRPefNP48uDIJlmHDMOX2NhXqx37kwfKfkY6vg3soEjMP6eA_UNTEUnoCTXsWXSK_I32WodQNzxNfBWqq0EhwHU2DoZmpl5j9TMW9Zhxk6WEjN4x1_I0phj1Z2f7ZZTeXpw_5M8ug.jpg",
+          "url": "https://cdn4.telesco.pe/file/qnO_ckAObPO9Q-cc4nBSDPZBzfQDlMIE-OJilntTfcJkHL_zvyfb_jdJaYz62rZI7gBa9-DQKEn0e9f0FUaKW7UIteVoNbOetfmK96Tz1aYFVCKjqRGEUetrvE_o6WIztW28zNfeXr02pr1pCeyKQxDf8AploOxCb71HS89vJEJIpuuX6HFoi5A2PGpb5W07nJ5BuctkObNaE66MrYrdZ1C_jkMV_SNql5NOEYiS5bG0HKcXZPvwIl_s9HG26apdHpy_5220oh__BPejGTxNVB2GZzLfDH-oMLByGJLIiU0mWFl2AGLEN0d0l2TZfzrn1cQWKf4mSRH-6nDHC2KJFA.jpg",
+          "full_url": "https://cdn4.telesco.pe/file/qnO_ckAObPO9Q-cc4nBSDPZBzfQDlMIE-OJilntTfcJkHL_zvyfb_jdJaYz62rZI7gBa9-DQKEn0e9f0FUaKW7UIteVoNbOetfmK96Tz1aYFVCKjqRGEUetrvE_o6WIztW28zNfeXr02pr1pCeyKQxDf8AploOxCb71HS89vJEJIpuuX6HFoi5A2PGpb5W07nJ5BuctkObNaE66MrYrdZ1C_jkMV_SNql5NOEYiS5bG0HKcXZPvwIl_s9HG26apdHpy_5220oh__BPejGTxNVB2GZzLfDH-oMLByGJLIiU0mWFl2AGLEN0d0l2TZfzrn1cQWKf4mSRH-6nDHC2KJFA.jpg",
           "thumbnail": null,
           "local_path": "channels/devefun/media/photo/devefun_4838_0.jpg",
           "raw_url": "https://raw.githubusercontent.com/FutureCodeSystems/telscraper/main/channels/devefun/media/photo/devefun_4838_0.jpg",
@@ -771,7 +854,7 @@
     "type": "photo"
   },
   {
-    "index": 11,
+    "index": 12,
     "post_url": "https://t.me/devefun/4837",
     "post_id": "devefun/4837",
     "date": "2026-11-23T12:45:09+00:00",
@@ -783,8 +866,8 @@
     "text": "🎬 مستند «C++»؛ زبانی که هنوز قصد بازنشستگی ندارد&#33;\n\nزبان برنامه‌نویسی C++ یکی از تأثیرگذارترین زبان‌های برنامه‌نویسی دنیاست؛ زبانی که همیشه موافقان و مخالفان خودش را داشته، بارها صحبت از جایگزینی‌اش شده، اما همچنان سرسختانه به حیاتش ادامه می‌دهد.\n\nمستند «C++: The Documentary» داستان این زبان را از روزهای ابتدایی شکل‌گیری آن در آزمایشگاه‌های Bell Labs تا جامعه جهانی توسعه‌دهندگانی روایت می‌کند که امروز مسیر آینده‌اش را می‌سازند.\n\nاین فقط داستان یک زبان برنامه‌نویسی نیست؛ داستان چند دهه مهندسی نرم‌افزار، تصمیم‌های فنی و زبانی است که با وجود تمام رقبا، هنوز هم نمی‌توان به‌سادگی جایگزینش کرد.\n\nدر اینجا این مستند را به همراه زیرنویس فارسی چسبیده می توانید مشاهده کنید.\n\n@devefun",
     "text_html": "<b><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F8EAC.png')\"><b>🎬</b></i> مستند «C++»؛ زبانی که هنوز قصد بازنشستگی ندارد&#33;</b><br/><br/>زبان برنامه‌نویسی C++ یکی از تأثیرگذارترین زبان‌های برنامه‌نویسی دنیاست؛ زبانی که همیشه موافقان و مخالفان خودش را داشته، بارها صحبت از جایگزینی‌اش شده، اما همچنان سرسختانه به حیاتش ادامه می‌دهد.<br/><br/>مستند «C++: The Documentary» داستان این زبان را از روزهای ابتدایی شکل‌گیری آن در آزمایشگاه‌های Bell Labs تا جامعه جهانی توسعه‌دهندگانی روایت می‌کند که امروز مسیر آینده‌اش را می‌سازند.<br/><br/>این فقط داستان یک زبان برنامه‌نویسی نیست؛ داستان چند دهه مهندسی نرم‌افزار، تصمیم‌های فنی و زبانی است که با وجود تمام رقبا، هنوز هم نمی‌توان به‌سادگی جایگزینش کرد.<br/><br/>در اینجا این مستند را به همراه <b>زیرنویس فارسی چسبیده</b> می توانید مشاهده کنید.<br/><br/><a href=\"https://t.me/devefun\" target=\"_blank\">@devefun</a>",
     "is_edited": false,
-    "views": 1700,
-    "views_raw": "1.7K",
+    "views": 1740,
+    "views_raw": "1.74K",
     "forward": {
       "forwarded": false,
       "from": null,
@@ -805,8 +888,8 @@
         {
           "type": "photo",
           "post_id": "devefun/4837",
-          "url": "https://cdn4.telesco.pe/file/jehd6MiJpjpZkA0611-JuYn43yA3jqpcPv5IyWy2tfwnz7baQpD47pkIAj4ZNJQCsY-T7jWRCs1MRipjtcPKsNfks1tQwvznhq2cNqfohLit8Xd-iUDRkOyYgj6JBGGPsP8DAbR4aw--RD0tnBuqMSW4m_iEQlV-eA7035sOPyqAg2Sd62yCdVL6XziCdfjSiQ6ap6cggxYqWBRPefNP48uDIJlmHDMOX2NhXqx37kwfKfkY6vg3soEjMP6eA_UNTEUnoCTXsWXSK_I32WodQNzxNfBWqq0EhwHU2DoZmpl5j9TMW9Zhxk6WEjN4x1_I0phj1Z2f7ZZTeXpw_5M8ug.jpg",
-          "full_url": "https://cdn4.telesco.pe/file/jehd6MiJpjpZkA0611-JuYn43yA3jqpcPv5IyWy2tfwnz7baQpD47pkIAj4ZNJQCsY-T7jWRCs1MRipjtcPKsNfks1tQwvznhq2cNqfohLit8Xd-iUDRkOyYgj6JBGGPsP8DAbR4aw--RD0tnBuqMSW4m_iEQlV-eA7035sOPyqAg2Sd62yCdVL6XziCdfjSiQ6ap6cggxYqWBRPefNP48uDIJlmHDMOX2NhXqx37kwfKfkY6vg3soEjMP6eA_UNTEUnoCTXsWXSK_I32WodQNzxNfBWqq0EhwHU2DoZmpl5j9TMW9Zhxk6WEjN4x1_I0phj1Z2f7ZZTeXpw_5M8ug.jpg",
+          "url": "https://cdn4.telesco.pe/file/qnO_ckAObPO9Q-cc4nBSDPZBzfQDlMIE-OJilntTfcJkHL_zvyfb_jdJaYz62rZI7gBa9-DQKEn0e9f0FUaKW7UIteVoNbOetfmK96Tz1aYFVCKjqRGEUetrvE_o6WIztW28zNfeXr02pr1pCeyKQxDf8AploOxCb71HS89vJEJIpuuX6HFoi5A2PGpb5W07nJ5BuctkObNaE66MrYrdZ1C_jkMV_SNql5NOEYiS5bG0HKcXZPvwIl_s9HG26apdHpy_5220oh__BPejGTxNVB2GZzLfDH-oMLByGJLIiU0mWFl2AGLEN0d0l2TZfzrn1cQWKf4mSRH-6nDHC2KJFA.jpg",
+          "full_url": "https://cdn4.telesco.pe/file/qnO_ckAObPO9Q-cc4nBSDPZBzfQDlMIE-OJilntTfcJkHL_zvyfb_jdJaYz62rZI7gBa9-DQKEn0e9f0FUaKW7UIteVoNbOetfmK96Tz1aYFVCKjqRGEUetrvE_o6WIztW28zNfeXr02pr1pCeyKQxDf8AploOxCb71HS89vJEJIpuuX6HFoi5A2PGpb5W07nJ5BuctkObNaE66MrYrdZ1C_jkMV_SNql5NOEYiS5bG0HKcXZPvwIl_s9HG26apdHpy_5220oh__BPejGTxNVB2GZzLfDH-oMLByGJLIiU0mWFl2AGLEN0d0l2TZfzrn1cQWKf4mSRH-6nDHC2KJFA.jpg",
           "thumbnail": null,
           "local_path": "channels/devefun/media/photo/devefun_4837_0.jpg",
           "raw_url": "https://raw.githubusercontent.com/FutureCodeSystems/telscraper/main/channels/devefun/media/photo/devefun_4837_0.jpg",
@@ -840,7 +923,7 @@
     "type": "photo"
   },
   {
-    "index": 12,
+    "index": 13,
     "post_url": "https://t.me/devefun/4836",
     "post_id": "devefun/4836",
     "date": "2026-11-22T10:37:53+00:00",
@@ -852,8 +935,8 @@
     "text": "🧠 کنترل GTA VI با تراشه مغزی Neuralink\n\nشرکت Neuralink ویدیویی منتشر کرده که در آن یکی از شرکت‌کنندگان آزمایش‌های بالینی این شرکت، بازی GTA VI را بدون استفاده از کنترلر و تنها از طریق رابط مغز و کامپیوتر (BCI) کنترل می‌کند.\n⚙️ این فناوری با رمزگشایی سیگنال‌های عصبی و تبدیل آن‌ها به فرمان‌های دیجیتال، امکان تعامل مستقیم با محیط بازی را فراهم می‌کند.\n🔬 نورالینک پیش‌تر قابلیت مشابهی را در بازی‌هایی مانند Mario Kart و Civilization VI نیز به نمایش گذاشته بود.\n\n🔎 neuralink\n\n\n📥Channel : @devefun\n📤Group : @WeAreXstack",
     "text_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09FA7A0.png')\"><b>🧠</b></i> <b>کنترل GTA VI با تراشه مغزی Neuralink</b><br/><br/>شرکت Neuralink ویدیویی منتشر کرده که در آن یکی از شرکت‌کنندگان آزمایش‌های بالینی این شرکت، بازی GTA VI را بدون استفاده از کنترلر و تنها از طریق رابط مغز و کامپیوتر (BCI) کنترل می‌کند.<br/><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29A99.png')\"><b>⚙️</b></i> این فناوری با رمزگشایی سیگنال‌های عصبی و تبدیل آن‌ها به فرمان‌های دیجیتال، امکان تعامل مستقیم با محیط بازی را فراهم می‌کند.<br/><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94AC.png')\"><b>🔬</b></i> نورالینک پیش‌تر قابلیت مشابهی را در بازی‌هایی مانند Mario Kart و Civilization VI نیز به نمایش گذاشته بود.<br/><br/><a href=\"https://x.com/neuralink\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm('Open this link?\\n\\n'+this.href);\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F948E.png')\"><b>🔎</b></i> neuralink</a><br/><br/><br/><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F93A5.png')\"><b>📥</b></i>Channel : <a href=\"https://t.me/devefun\" target=\"_blank\">@devefun</a><br/><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F93A4.png')\"><b>📤</b></i>Group : <a href=\"https://t.me/WeAreXstack\" target=\"_blank\">@WeAreXstack</a>",
     "is_edited": false,
-    "views": 1480,
-    "views_raw": "1.48K",
+    "views": 1630,
+    "views_raw": "1.63K",
     "forward": {
       "forwarded": false,
       "from": null,
@@ -874,8 +957,8 @@
         {
           "type": "photo",
           "post_id": "devefun/4836",
-          "url": "https://cdn4.telesco.pe/file/jehd6MiJpjpZkA0611-JuYn43yA3jqpcPv5IyWy2tfwnz7baQpD47pkIAj4ZNJQCsY-T7jWRCs1MRipjtcPKsNfks1tQwvznhq2cNqfohLit8Xd-iUDRkOyYgj6JBGGPsP8DAbR4aw--RD0tnBuqMSW4m_iEQlV-eA7035sOPyqAg2Sd62yCdVL6XziCdfjSiQ6ap6cggxYqWBRPefNP48uDIJlmHDMOX2NhXqx37kwfKfkY6vg3soEjMP6eA_UNTEUnoCTXsWXSK_I32WodQNzxNfBWqq0EhwHU2DoZmpl5j9TMW9Zhxk6WEjN4x1_I0phj1Z2f7ZZTeXpw_5M8ug.jpg",
-          "full_url": "https://cdn4.telesco.pe/file/jehd6MiJpjpZkA0611-JuYn43yA3jqpcPv5IyWy2tfwnz7baQpD47pkIAj4ZNJQCsY-T7jWRCs1MRipjtcPKsNfks1tQwvznhq2cNqfohLit8Xd-iUDRkOyYgj6JBGGPsP8DAbR4aw--RD0tnBuqMSW4m_iEQlV-eA7035sOPyqAg2Sd62yCdVL6XziCdfjSiQ6ap6cggxYqWBRPefNP48uDIJlmHDMOX2NhXqx37kwfKfkY6vg3soEjMP6eA_UNTEUnoCTXsWXSK_I32WodQNzxNfBWqq0EhwHU2DoZmpl5j9TMW9Zhxk6WEjN4x1_I0phj1Z2f7ZZTeXpw_5M8ug.jpg",
+          "url": "https://cdn4.telesco.pe/file/qnO_ckAObPO9Q-cc4nBSDPZBzfQDlMIE-OJilntTfcJkHL_zvyfb_jdJaYz62rZI7gBa9-DQKEn0e9f0FUaKW7UIteVoNbOetfmK96Tz1aYFVCKjqRGEUetrvE_o6WIztW28zNfeXr02pr1pCeyKQxDf8AploOxCb71HS89vJEJIpuuX6HFoi5A2PGpb5W07nJ5BuctkObNaE66MrYrdZ1C_jkMV_SNql5NOEYiS5bG0HKcXZPvwIl_s9HG26apdHpy_5220oh__BPejGTxNVB2GZzLfDH-oMLByGJLIiU0mWFl2AGLEN0d0l2TZfzrn1cQWKf4mSRH-6nDHC2KJFA.jpg",
+          "full_url": "https://cdn4.telesco.pe/file/qnO_ckAObPO9Q-cc4nBSDPZBzfQDlMIE-OJilntTfcJkHL_zvyfb_jdJaYz62rZI7gBa9-DQKEn0e9f0FUaKW7UIteVoNbOetfmK96Tz1aYFVCKjqRGEUetrvE_o6WIztW28zNfeXr02pr1pCeyKQxDf8AploOxCb71HS89vJEJIpuuX6HFoi5A2PGpb5W07nJ5BuctkObNaE66MrYrdZ1C_jkMV_SNql5NOEYiS5bG0HKcXZPvwIl_s9HG26apdHpy_5220oh__BPejGTxNVB2GZzLfDH-oMLByGJLIiU0mWFl2AGLEN0d0l2TZfzrn1cQWKf4mSRH-6nDHC2KJFA.jpg",
           "thumbnail": null,
           "local_path": "channels/devefun/media/photo/devefun_4836_0.jpg",
           "raw_url": "https://raw.githubusercontent.com/FutureCodeSystems/telscraper/main/channels/devefun/media/photo/devefun_4836_0.jpg",
@@ -884,8 +967,8 @@
         {
           "type": "photo",
           "post_id": "devefun/4836",
-          "url": "https://cdn4.telesco.pe/file/TcVzZSpEGb7Y4JfVYwiM7jkCdXZajzJrXRpgDVPeU7XzZNW0VvUuXUhpmr0xuxu_KTHzn1HKW0RaY4MCIjEaJsA3kHAcxE9ILZFnyD_9HJdkpGn875QW_Mnb4cHvCQ1Y7wCt1GTYa-oX1dCM37g9FjVAeHhizTRmpCIB3u7ixZlCb6Bc7cDQy6LXVkgqmby8Ujgm669DEyyoZBVJyiYptPp2Ay2pbUJ_Dm_9MdcL8U9WpoQNKoXzbGigucttGiWKPTlan-QDPE4Kn3lfHo1KU5OBUy92K_3KFcjB-5kDcg3trzheoyeRMwCKv-EpQgb0F8JZZL-mz5Dw7jCm1UNXSA",
-          "full_url": "https://cdn4.telesco.pe/file/TcVzZSpEGb7Y4JfVYwiM7jkCdXZajzJrXRpgDVPeU7XzZNW0VvUuXUhpmr0xuxu_KTHzn1HKW0RaY4MCIjEaJsA3kHAcxE9ILZFnyD_9HJdkpGn875QW_Mnb4cHvCQ1Y7wCt1GTYa-oX1dCM37g9FjVAeHhizTRmpCIB3u7ixZlCb6Bc7cDQy6LXVkgqmby8Ujgm669DEyyoZBVJyiYptPp2Ay2pbUJ_Dm_9MdcL8U9WpoQNKoXzbGigucttGiWKPTlan-QDPE4Kn3lfHo1KU5OBUy92K_3KFcjB-5kDcg3trzheoyeRMwCKv-EpQgb0F8JZZL-mz5Dw7jCm1UNXSA",
+          "url": "https://cdn4.telesco.pe/file/UrEDxkrtZd-Sdx5Kjnv7RBaw4whyy5HV-sRgzqpHg6iCRz8LIb1jcG-NamHyKosVl6TG0WZefRkt_1xFFltxkuXU4kLzLMmjOKn9zM5hMllhhw0ExQVbQRVQ9kZ9u9tzdcGyukhpq-LvCJvqxDu9SePzi2V17WXDuB3zMzbqkD_f_P1N7Nu7SpNO9cmpKBDIvTbTwrZ4Cs6-uXS_pdK5zdxEA9ees6abQee8MPPSb0uTAA_UZm6W1L7dJnnmalAauSIgjfdHnZVgaRPzFEdGv86mp6bxMorxl2qshLpeB1q_6AkBfuikrDVwLfxe4SE_G_rg4No5A6yJeTDwrAFABQ",
+          "full_url": "https://cdn4.telesco.pe/file/UrEDxkrtZd-Sdx5Kjnv7RBaw4whyy5HV-sRgzqpHg6iCRz8LIb1jcG-NamHyKosVl6TG0WZefRkt_1xFFltxkuXU4kLzLMmjOKn9zM5hMllhhw0ExQVbQRVQ9kZ9u9tzdcGyukhpq-LvCJvqxDu9SePzi2V17WXDuB3zMzbqkD_f_P1N7Nu7SpNO9cmpKBDIvTbTwrZ4Cs6-uXS_pdK5zdxEA9ees6abQee8MPPSb0uTAA_UZm6W1L7dJnnmalAauSIgjfdHnZVgaRPzFEdGv86mp6bxMorxl2qshLpeB1q_6AkBfuikrDVwLfxe4SE_G_rg4No5A6yJeTDwrAFABQ",
           "thumbnail": null,
           "local_path": "channels/devefun/media/photo/devefun_4836_1.jpg",
           "raw_url": "https://raw.githubusercontent.com/FutureCodeSystems/telscraper/main/channels/devefun/media/photo/devefun_4836_1.jpg",
@@ -926,7 +1009,7 @@
     "type": "album"
   },
   {
-    "index": 13,
+    "index": 14,
     "post_url": "https://t.me/devefun/4835",
     "post_id": "devefun/4835",
     "date": "2026-11-20T19:12:07+00:00",
@@ -938,8 +1021,8 @@
     "text": "🔝 پست حمایتی\n\nWindroida 🚀\nپیام‌رسان خصوصی و خودمیزبان، روی سرور خودت\nچت، شبکه‌ی اجتماعی و فضای ابری، همه روی کامپیوتر یا سرور خودت. بدون سرویس ابری، بدون واسطه، و داده‌ها پیش خودت می‌مونه.\nویژگی ها 💡\n💬 ویندروید\nچت، گروه، کانال، تماس و بازی\n🖼 قاب\n پست، ریلز و استوری، شبیه اینستاگرام\n☁️ فضای ابری\n فایل و پوشه، شبیه گوگل‌درایو\n💬 پیام‌رسان\n• چت خصوصی، گروه، کانال و پیام‌های ذخیره‌شده\n• ری‌اکشن، ریپلای، ویرایش، حذف برای همه، فوروارد، سنجاق و جستجو\n• پیام صوتی با نمودار موج\n• تماس صوتی و تصویری، فردی و گروهی\n• اتاق تماشا و گوش‌دادن مشترک (ویدیو، موزیک، میکروفون)\n• بازی شطرنج، مافیا و منچ داخل چت یا اتاق\n• نظرسنجی، استیکر، ایموجی متحرک و تم روشن و تیره\n• آپلود ادامه‌دار با نوار پیشرفت، تا ۲۰۰ مگابایت برای هر فایل\n🌐 مستقل از اینترنت بین‌الملل\nتماس‌ها و اتاق‌ها از خود سرور رد می‌شن و STUN/TURN یا سایت بیرونی لازم نیست. نصب آفلاین هم ممکنه، با پوشه‌ی کتابخونه‌ها (wheels) روی سیستم دیگه.\n🔒 حریم خصوصی\n• رمزها با scrypt هش می‌شن\n• اتصال HTTPS با گواهی خودکار، و اپ اندروید فقط به گواهی تأییدشده‌ی تو اعتماد می‌کنه\n• هر کاربر تعیین می‌کنه چه کسی می‌تونه مستقیم اضافه‌اش کنه (همه / مخاطبین / هیچ‌کس) و آخرین بازدید و تیک خوانده‌شدن رو کنترل کنه\n• قفل حساب بعد از چند ورود اشتباه و محدودیت نرخ درخواست\n• اسکریپت‌های تست نفوذ داخل پروژه هست\n📱 پلتفرم‌ها\nاپ اندروید بومی (Kotlin) با اعلان و پخش‌کننده‌ی داخلی · وب‌اپ PWA برای مرورگر و آیفون · سرور روی ویندوز، لینوکس و مک\n🛠 مدیریت\nدیتاشیت: برنامه‌ی دسکتاپ مخصوص صاحب سرور برای کاربران، چت‌ها، فایل‌ها، گزارش‌ها، بکاپ و ریست رمز موقت\n💠 لینک پروژه لطفا یه ⭐️مهمون کنید:\n\nhttps://github.com/windroida8vi-art/windroida-messenger\n\nپ.ن: پست‌های حمایتی صرفا حمایت از سایر برنامه‌نویسان هستش. مسئولیت بررسی با خودتون رفقا.\n@devefun ✌️",
     "text_html": "<tg-emoji emoji-id=\"5415655814079723871\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F949D.png')\"><b>🔝</b></i></tg-emoji> پست حمایتی<br/><br/><b>Windroida <i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9A80.png')\"><b>🚀</b></i></b><br/>پیام‌رسان خصوصی و خودمیزبان، روی سرور خودت<br/>چت، شبکه‌ی اجتماعی و فضای ابری، همه روی کامپیوتر یا سرور خودت. بدون سرویس ابری، بدون واسطه، و داده‌ها پیش خودت می‌مونه.<br/><blockquote><b>ویژگی ها <i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F92A1.png')\"><b>💡</b></i></b><br/><b><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F92AC.png')\"><b>💬</b></i> ویندروید</b><br/>چت، گروه، کانال، تماس و بازی<br/><b><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F96BC.png')\"><b>🖼</b></i> قاب</b><br/> پست، ریلز و استوری، شبیه اینستاگرام<br/><b><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29881.png')\"><b>☁️</b></i> فضای ابری</b><br/> فایل و پوشه، شبیه گوگل‌درایو<br/><b><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F92AC.png')\"><b>💬</b></i> پیام‌رسان</b><br/>• چت خصوصی، گروه، کانال و پیام‌های ذخیره‌شده<br/>• ری‌اکشن، ریپلای، ویرایش، حذف برای همه، فوروارد، سنجاق و جستجو<br/>• پیام صوتی با نمودار موج<br/>• تماس صوتی و تصویری، فردی و گروهی<br/>• اتاق تماشا و گوش‌دادن مشترک (ویدیو، موزیک، میکروفون)<br/>• بازی شطرنج، مافیا و منچ داخل چت یا اتاق<br/>• نظرسنجی، استیکر، ایموجی متحرک و تم روشن و تیره<br/>• آپلود ادامه‌دار با نوار پیشرفت، تا ۲۰۰ مگابایت برای هر فایل<br/><b><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F8C90.png')\"><b>🌐</b></i> مستقل از اینترنت بین‌الملل</b><br/>تماس‌ها و اتاق‌ها از خود سرور رد می‌شن و STUN/TURN یا سایت بیرونی لازم نیست. نصب آفلاین هم ممکنه، با پوشه‌ی کتابخونه‌ها (wheels) روی سیستم دیگه.<br/><b><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9492.png')\"><b>🔒</b></i> حریم خصوصی</b><br/>• رمزها با scrypt هش می‌شن<br/>• اتصال HTTPS با گواهی خودکار، و اپ اندروید فقط به گواهی تأییدشده‌ی تو اعتماد می‌کنه<br/>• هر کاربر تعیین می‌کنه چه کسی می‌تونه مستقیم اضافه‌اش کنه (همه / مخاطبین / هیچ‌کس) و آخرین بازدید و تیک خوانده‌شدن رو کنترل کنه<br/>• قفل حساب بعد از چند ورود اشتباه و محدودیت نرخ درخواست<br/>• اسکریپت‌های تست نفوذ داخل پروژه هست<br/><b><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F93B1.png')\"><b>📱</b></i> پلتفرم‌ها</b><br/>اپ اندروید بومی (Kotlin) با اعلان و پخش‌کننده‌ی داخلی · وب‌اپ PWA برای مرورگر و آیفون · سرور روی ویندوز، لینوکس و مک<br/><b><i><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9BA0.png')\"><b>🛠</b></i> مدیریت</i></b><br/>دیتاشیت: برنامه‌ی دسکتاپ مخصوص صاحب سرور برای کاربران، چت‌ها، فایل‌ها، گزارش‌ها، بکاپ و ریست رمز موقت</blockquote><br/><tg-emoji emoji-id=\"5328089410963513796\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F92A0.png')\"><b>💠</b></i></tg-emoji> لینک پروژه لطفا یه <tg-emoji emoji-id=\"5438496463044752972\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E2AD90.png')\"><b>⭐️</b></i></tg-emoji>مهمون کنید:<br/><br/><a href=\"https://github.com/windroida8vi-art/windroida-messenger\" target=\"_blank\" rel=\"noopener\">https://github.com/windroida8vi-art/windroida-messenger</a><br/><br/>پ.ن: پست‌های حمایتی صرفا حمایت از سایر برنامه‌نویسان هستش. مسئولیت بررسی با خودتون رفقا.<br/><a href=\"https://t.me/devefun\" target=\"_blank\">@devefun</a> <tg-emoji emoji-id=\"5364310669761976922\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29C8C.png')\"><b>✌️</b></i></tg-emoji>",
     "is_edited": false,
-    "views": 1680,
-    "views_raw": "1.68K",
+    "views": 1720,
+    "views_raw": "1.72K",
     "forward": {
       "forwarded": false,
       "from": null,
@@ -960,8 +1043,8 @@
         {
           "type": "photo",
           "post_id": "devefun/4835",
-          "url": "https://cdn4.telesco.pe/file/jehd6MiJpjpZkA0611-JuYn43yA3jqpcPv5IyWy2tfwnz7baQpD47pkIAj4ZNJQCsY-T7jWRCs1MRipjtcPKsNfks1tQwvznhq2cNqfohLit8Xd-iUDRkOyYgj6JBGGPsP8DAbR4aw--RD0tnBuqMSW4m_iEQlV-eA7035sOPyqAg2Sd62yCdVL6XziCdfjSiQ6ap6cggxYqWBRPefNP48uDIJlmHDMOX2NhXqx37kwfKfkY6vg3soEjMP6eA_UNTEUnoCTXsWXSK_I32WodQNzxNfBWqq0EhwHU2DoZmpl5j9TMW9Zhxk6WEjN4x1_I0phj1Z2f7ZZTeXpw_5M8ug.jpg",
-          "full_url": "https://cdn4.telesco.pe/file/jehd6MiJpjpZkA0611-JuYn43yA3jqpcPv5IyWy2tfwnz7baQpD47pkIAj4ZNJQCsY-T7jWRCs1MRipjtcPKsNfks1tQwvznhq2cNqfohLit8Xd-iUDRkOyYgj6JBGGPsP8DAbR4aw--RD0tnBuqMSW4m_iEQlV-eA7035sOPyqAg2Sd62yCdVL6XziCdfjSiQ6ap6cggxYqWBRPefNP48uDIJlmHDMOX2NhXqx37kwfKfkY6vg3soEjMP6eA_UNTEUnoCTXsWXSK_I32WodQNzxNfBWqq0EhwHU2DoZmpl5j9TMW9Zhxk6WEjN4x1_I0phj1Z2f7ZZTeXpw_5M8ug.jpg",
+          "url": "https://cdn4.telesco.pe/file/qnO_ckAObPO9Q-cc4nBSDPZBzfQDlMIE-OJilntTfcJkHL_zvyfb_jdJaYz62rZI7gBa9-DQKEn0e9f0FUaKW7UIteVoNbOetfmK96Tz1aYFVCKjqRGEUetrvE_o6WIztW28zNfeXr02pr1pCeyKQxDf8AploOxCb71HS89vJEJIpuuX6HFoi5A2PGpb5W07nJ5BuctkObNaE66MrYrdZ1C_jkMV_SNql5NOEYiS5bG0HKcXZPvwIl_s9HG26apdHpy_5220oh__BPejGTxNVB2GZzLfDH-oMLByGJLIiU0mWFl2AGLEN0d0l2TZfzrn1cQWKf4mSRH-6nDHC2KJFA.jpg",
+          "full_url": "https://cdn4.telesco.pe/file/qnO_ckAObPO9Q-cc4nBSDPZBzfQDlMIE-OJilntTfcJkHL_zvyfb_jdJaYz62rZI7gBa9-DQKEn0e9f0FUaKW7UIteVoNbOetfmK96Tz1aYFVCKjqRGEUetrvE_o6WIztW28zNfeXr02pr1pCeyKQxDf8AploOxCb71HS89vJEJIpuuX6HFoi5A2PGpb5W07nJ5BuctkObNaE66MrYrdZ1C_jkMV_SNql5NOEYiS5bG0HKcXZPvwIl_s9HG26apdHpy_5220oh__BPejGTxNVB2GZzLfDH-oMLByGJLIiU0mWFl2AGLEN0d0l2TZfzrn1cQWKf4mSRH-6nDHC2KJFA.jpg",
           "thumbnail": null,
           "local_path": "channels/devefun/media/photo/devefun_4835_0.jpg",
           "raw_url": "https://raw.githubusercontent.com/FutureCodeSystems/telscraper/main/channels/devefun/media/photo/devefun_4835_0.jpg",
@@ -970,8 +1053,8 @@
         {
           "type": "photo",
           "post_id": "devefun/4835",
-          "url": "https://cdn4.telesco.pe/file/j7iAE9Q7OlNUE50rMGGho8luPohdJmXeqWz_vcVREhiONVo3XVgGrvOznLuHWHcgZgdZWlaLLLVkFFhyD5vpm8NjLOTepGRmz6iC3cuR3E9YpRAKj_vGHjaW7C7v8-1VxlcgwSU-CFGuvlF8qPDkzVqZvOyksYXCd6Iv2j41guv9qrDyfSJVAks0K0ZfXFjh2KPRM2eU7yqgDEOgsdk-or-DCecwSS92o8NfzH9st7q64KIRs0XSVFZpA9UCnPNMDdTYwkza5zZiLyxt4iatR0JPG7TMNpXU9P7zlwkPmkZjFJ323uUxOZYyFowcW228L7Kfd-RK0SAggfwdENlLHg.jpg",
-          "full_url": "https://cdn4.telesco.pe/file/j7iAE9Q7OlNUE50rMGGho8luPohdJmXeqWz_vcVREhiONVo3XVgGrvOznLuHWHcgZgdZWlaLLLVkFFhyD5vpm8NjLOTepGRmz6iC3cuR3E9YpRAKj_vGHjaW7C7v8-1VxlcgwSU-CFGuvlF8qPDkzVqZvOyksYXCd6Iv2j41guv9qrDyfSJVAks0K0ZfXFjh2KPRM2eU7yqgDEOgsdk-or-DCecwSS92o8NfzH9st7q64KIRs0XSVFZpA9UCnPNMDdTYwkza5zZiLyxt4iatR0JPG7TMNpXU9P7zlwkPmkZjFJ323uUxOZYyFowcW228L7Kfd-RK0SAggfwdENlLHg.jpg",
+          "url": "https://cdn4.telesco.pe/file/M52FVXM2e3V0EQYc-uDMaNvInYRJQ4qogTL8mEz-Ular4jIrWZW2ycnmZWdOVAq57gqLqUmSJ6EVzsQruXgB0a-fkFsN7txxzRQt0E-tHlwV4bF3o-0kgwhO2wGpbyj0GTh1N8iicdT-Dzk099iXPwhitndGV1zniliVyfpwvxZdf1ckmmdbPzv8nPkG5wmb8kr9eIL2BUZp0ZxLs1wiNWk8u69oh8WdxdYOTZtdnA7KZIwQ2NLgeYz1zW7nLXmSVtniZNJ54hd5oknQr2LnPg4ua7C-rTXSMpUlSiu33CpJHtGm5ISgegAGfXunjnosD2zdbtobvTIqN4Og3B-kEg.jpg",
+          "full_url": "https://cdn4.telesco.pe/file/M52FVXM2e3V0EQYc-uDMaNvInYRJQ4qogTL8mEz-Ular4jIrWZW2ycnmZWdOVAq57gqLqUmSJ6EVzsQruXgB0a-fkFsN7txxzRQt0E-tHlwV4bF3o-0kgwhO2wGpbyj0GTh1N8iicdT-Dzk099iXPwhitndGV1zniliVyfpwvxZdf1ckmmdbPzv8nPkG5wmb8kr9eIL2BUZp0ZxLs1wiNWk8u69oh8WdxdYOTZtdnA7KZIwQ2NLgeYz1zW7nLXmSVtniZNJ54hd5oknQr2LnPg4ua7C-rTXSMpUlSiu33CpJHtGm5ISgegAGfXunjnosD2zdbtobvTIqN4Og3B-kEg.jpg",
           "thumbnail": null,
           "local_path": "channels/devefun/media/photo/devefun_4835_1.jpg",
           "raw_url": "https://raw.githubusercontent.com/FutureCodeSystems/telscraper/main/channels/devefun/media/photo/devefun_4835_1.jpg",
@@ -1014,7 +1097,7 @@
     "type": "album"
   },
   {
-    "index": 14,
+    "index": 15,
     "post_url": "https://t.me/devefun/4834",
     "post_id": "devefun/4834",
     "date": "2026-11-19T17:59:08+00:00",
@@ -1026,8 +1109,8 @@
     "text": "۸۶۰۰ دلار هزینه برای بازنویسیِ curl با هوش مصنوعی؛ چرا خالقش اصلاً هیجان‌زده نشد؟\n\nیکی ۸۶۰۰ دلار خرج کرده تا هوش مصنوعی کل پروژه‌ی curl رو از زبان C به Rust بازنویسی کنه. کل ماجرا کمی بیشتر از سه هفته طول کشیده و ۱۸۵ هزار خط کد C شده ۳۴۰ هزار خط کد Rust.\n\nدر نگاه اول واقعاً چشمگیر به نظر میاد، نه؟ اما دانیل استنبرگ، خالق curl، بعد از بررسی کدها عددهای دیگه‌ای رو گذاشت روی میز:\n\n• تو همون سه هفته و خورده‌ای که هوش مصنوعی مشغول بازنویسی بود، نسخه‌ی اصلیِ curl بیش از ۳۰۰ کامیت جدید مرج کرد و بالای ۲۰۰ باگ رو برطرف کرد؛ و هیچ‌کدوم از این اصلاحات تو نسخه‌ی Rust نیست.\n• از ۸۱ آسیب‌پذیری امنیتیِ تاییدشده در curl طی سال ۲۰۲۶، احتمالاً فقط ۱۴ موردش با مهاجرت به Rust قابل پیشگیری بود.\n\nاین روزها نوشتن یک پروژه از صفر یا بازنویسی کدهای قدیمی با هوش مصنوعی دیگه کار سختی نیست. اما زیرساخت تست، سازگاری با سیستم‌های مختلف، رفع باگ‌ها و توسعه‌ی مداومِ یک پروژه‌ی متن‌بازِ بالغ که طی دهه‌ها شکل گرفته، به این سادگی‌ها کپی نمی‌شه؛ مخصوصاً برای ابزاری مثل curl که هر روز آپدیت می‌گیره.\n\nفرض کن امروز بعد از سه هفته بازنویسی رو تموم کردی؛ فردا چی؟ پس‌فردا چی؟\n\nبازنویسی یه کارِ یک‌باره‌ست، اما نگهداری کاریه که ده‌ها سال ادامه داره.\n\n@devefun",
     "text_html": "<b>۸۶۰۰ دلار هزینه برای بازنویسیِ curl با هوش مصنوعی؛ چرا خالقش اصلاً هیجان‌زده نشد؟</b><br/><br/>یکی ۸۶۰۰ دلار خرج کرده تا هوش مصنوعی کل پروژه‌ی curl رو از زبان C به Rust بازنویسی کنه. کل ماجرا کمی بیشتر از سه هفته طول کشیده و ۱۸۵ هزار خط کد C شده ۳۴۰ هزار خط کد Rust.<br/><br/>در نگاه اول واقعاً چشمگیر به نظر میاد، نه؟ اما دانیل استنبرگ، خالق curl، بعد از بررسی کدها عددهای دیگه‌ای رو گذاشت روی میز:<br/><br/>• تو همون سه هفته و خورده‌ای که هوش مصنوعی مشغول بازنویسی بود، نسخه‌ی اصلیِ curl بیش از <b>۳۰۰ کامیت جدید</b> مرج کرد و <b>بالای ۲۰۰ باگ</b> رو برطرف کرد؛ و هیچ‌کدوم از این اصلاحات تو نسخه‌ی Rust نیست.<br/>• از <b>۸۱ آسیب‌پذیری امنیتیِ</b> تاییدشده در curl طی سال ۲۰۲۶، احتمالاً فقط <b>۱۴ موردش</b> با مهاجرت به Rust قابل پیشگیری بود.<br/><br/>این روزها نوشتن یک پروژه از صفر یا بازنویسی کدهای قدیمی با هوش مصنوعی دیگه کار سختی نیست. اما زیرساخت تست، سازگاری با سیستم‌های مختلف، رفع باگ‌ها و توسعه‌ی مداومِ یک پروژه‌ی متن‌بازِ بالغ که طی دهه‌ها شکل گرفته، به این سادگی‌ها کپی نمی‌شه؛ مخصوصاً برای ابزاری مثل curl که هر روز آپدیت می‌گیره.<br/><br/>فرض کن امروز بعد از سه هفته بازنویسی رو تموم کردی؛ فردا چی؟ پس‌فردا چی؟<br/><br/><b>بازنویسی یه کارِ یک‌باره‌ست، اما نگهداری کاریه که ده‌ها سال ادامه داره.</b><br/><br/><a href=\"https://t.me/devefun\" target=\"_blank\">@devefun</a>",
     "is_edited": false,
-    "views": 1530,
-    "views_raw": "1.53K",
+    "views": 1550,
+    "views_raw": "1.55K",
     "forward": {
       "forwarded": false,
       "from": null,
@@ -1048,8 +1131,8 @@
         {
           "type": "photo",
           "post_id": "devefun/4834",
-          "url": "https://cdn4.telesco.pe/file/jehd6MiJpjpZkA0611-JuYn43yA3jqpcPv5IyWy2tfwnz7baQpD47pkIAj4ZNJQCsY-T7jWRCs1MRipjtcPKsNfks1tQwvznhq2cNqfohLit8Xd-iUDRkOyYgj6JBGGPsP8DAbR4aw--RD0tnBuqMSW4m_iEQlV-eA7035sOPyqAg2Sd62yCdVL6XziCdfjSiQ6ap6cggxYqWBRPefNP48uDIJlmHDMOX2NhXqx37kwfKfkY6vg3soEjMP6eA_UNTEUnoCTXsWXSK_I32WodQNzxNfBWqq0EhwHU2DoZmpl5j9TMW9Zhxk6WEjN4x1_I0phj1Z2f7ZZTeXpw_5M8ug.jpg",
-          "full_url": "https://cdn4.telesco.pe/file/jehd6MiJpjpZkA0611-JuYn43yA3jqpcPv5IyWy2tfwnz7baQpD47pkIAj4ZNJQCsY-T7jWRCs1MRipjtcPKsNfks1tQwvznhq2cNqfohLit8Xd-iUDRkOyYgj6JBGGPsP8DAbR4aw--RD0tnBuqMSW4m_iEQlV-eA7035sOPyqAg2Sd62yCdVL6XziCdfjSiQ6ap6cggxYqWBRPefNP48uDIJlmHDMOX2NhXqx37kwfKfkY6vg3soEjMP6eA_UNTEUnoCTXsWXSK_I32WodQNzxNfBWqq0EhwHU2DoZmpl5j9TMW9Zhxk6WEjN4x1_I0phj1Z2f7ZZTeXpw_5M8ug.jpg",
+          "url": "https://cdn4.telesco.pe/file/qnO_ckAObPO9Q-cc4nBSDPZBzfQDlMIE-OJilntTfcJkHL_zvyfb_jdJaYz62rZI7gBa9-DQKEn0e9f0FUaKW7UIteVoNbOetfmK96Tz1aYFVCKjqRGEUetrvE_o6WIztW28zNfeXr02pr1pCeyKQxDf8AploOxCb71HS89vJEJIpuuX6HFoi5A2PGpb5W07nJ5BuctkObNaE66MrYrdZ1C_jkMV_SNql5NOEYiS5bG0HKcXZPvwIl_s9HG26apdHpy_5220oh__BPejGTxNVB2GZzLfDH-oMLByGJLIiU0mWFl2AGLEN0d0l2TZfzrn1cQWKf4mSRH-6nDHC2KJFA.jpg",
+          "full_url": "https://cdn4.telesco.pe/file/qnO_ckAObPO9Q-cc4nBSDPZBzfQDlMIE-OJilntTfcJkHL_zvyfb_jdJaYz62rZI7gBa9-DQKEn0e9f0FUaKW7UIteVoNbOetfmK96Tz1aYFVCKjqRGEUetrvE_o6WIztW28zNfeXr02pr1pCeyKQxDf8AploOxCb71HS89vJEJIpuuX6HFoi5A2PGpb5W07nJ5BuctkObNaE66MrYrdZ1C_jkMV_SNql5NOEYiS5bG0HKcXZPvwIl_s9HG26apdHpy_5220oh__BPejGTxNVB2GZzLfDH-oMLByGJLIiU0mWFl2AGLEN0d0l2TZfzrn1cQWKf4mSRH-6nDHC2KJFA.jpg",
           "thumbnail": null,
           "local_path": "channels/devefun/media/photo/devefun_4834_0.jpg",
           "raw_url": "https://raw.githubusercontent.com/FutureCodeSystems/telscraper/main/channels/devefun/media/photo/devefun_4834_0.jpg",
@@ -1082,7 +1165,7 @@
     "type": "photo"
   },
   {
-    "index": 15,
+    "index": 16,
     "post_url": "https://t.me/devefun/4833",
     "post_id": "devefun/4833",
     "date": "2026-11-17T11:39:23+00:00",
@@ -1094,8 +1177,8 @@
     "text": "وقتی نوشتن کد ارزان می‌شود، کار واقعی برنامه‌نویس چیست؟\n\nساتیا نادلا، مدیرعامل مایکروسافت، در گفت‌وگویی تازه با پادکست The Pragmatic Engineer درباره آینده برنامه‌نویسی در عصر هوش مصنوعی صحبت کرده و چند نکته کلیدی را برای برنامه‌نویس‌ها توضیح داده است:\n\n🔹 ۱. کدنویسی تمام نشده، جایش عوض شده است\nتا دیروز کد چیزی بود که ما می‌نوشتیم، اما حالا کد به «خروجی» تبدیل شده است. نادلا می‌گوید در دنیایی که تولید کد با هوش مصنوعی ارزان و سریع شده، کار سخت و اصلی برنامه‌نویس بررسی درستی کد، طراحی دقیق و تست کردن خروجی‌ها است.\n\n🔹 ۲. تغییر ابزارهای همیشگی برنامه‌نویس‌ها\nبا آمدن ابزارهای هوشمندی که وظایف کامل را انجام می‌دهند، دیگر مثل قبل ساعت‌ها در محیط‌های کدنویسی سنتی وقت نمی‌گذرانیم. نقش برنامه‌نویس بیشتر شبیه مدیریت یک «کارخانه تولید نرم‌افزار» شده که باید هدف را دقیق مشخص کند و روی کار دستیارهای هوشمند نظارت داشته باشد.\n\n🔹 ۳. استقلال از یک مدل خاص\nبه گفته نادلا، شرکت‌های موفق تمام اطلاعات و حافظه کاری خود را به یک مدل هوش مصنوعی خاص گره نمی‌زنند؛ بلکه سیستم را طوری می‌سازند که هر زمان مدل بهتری آمد، بتوانند به‌راحتی آن را جایگزین کنند.\n\n🔹 ۴. اجرای مدل‌های هوشمند روی لپ‌تاپ شخصی\nقدرت سخت‌افزارها طوری جلو می‌رود که مدل‌های قدرتمند سال گذشته، امروز روی لپ‌تاپ‌های معمولی اجرا می‌شوند. به این ترتیب می‌توان کارهای سبک را بدون هزینه روی سیستم شخصی انجام داد و فقط برای کارهای سنگین سراغ سرورهای ابری رفت.\n\n💡 توصیه نهایی نادلا به برنامه‌نویس‌ها:\nبه‌جای اینکه فقط اخبار و هیجانات شبکه‌های اجتماعی را دنبال کنید، خودتان دست‌به‌کار شوید، با ابزارهای جدید پروژه بسازید و همیشه در «حالت یادگیری» بمانید.\n\n🎥 تماشای کامل مصاحبه در یوتیوب:\nhttp://www.youtube.com/watch?v=0NE89Nzfk20\n\n@devefun",
     "text_html": "<b>وقتی نوشتن کد ارزان می‌شود، کار واقعی برنامه‌نویس چیست؟</b><br/><br/>ساتیا نادلا، مدیرعامل مایکروسافت، در گفت‌وگویی تازه با پادکست The Pragmatic Engineer درباره آینده برنامه‌نویسی در عصر هوش مصنوعی صحبت کرده و چند نکته کلیدی را برای برنامه‌نویس‌ها توضیح داده است:<br/><br/><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94B9.png')\"><b>🔹</b></i> <b>۱. کدنویسی تمام نشده، جایش عوض شده است</b><br/>تا دیروز کد چیزی بود که ما می‌نوشتیم، اما حالا کد به «خروجی» تبدیل شده است. نادلا می‌گوید در دنیایی که تولید کد با هوش مصنوعی ارزان و سریع شده، کار سخت و اصلی برنامه‌نویس <b>بررسی درستی کد، طراحی دقیق و تست کردن خروجی‌ها</b> است.<br/><br/><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94B9.png')\"><b>🔹</b></i> <b>۲. تغییر ابزارهای همیشگی برنامه‌نویس‌ها</b><br/>با آمدن ابزارهای هوشمندی که وظایف کامل را انجام می‌دهند، دیگر مثل قبل ساعت‌ها در محیط‌های کدنویسی سنتی وقت نمی‌گذرانیم. نقش برنامه‌نویس بیشتر شبیه مدیریت یک «کارخانه تولید نرم‌افزار» شده که باید هدف را دقیق مشخص کند و روی کار دستیارهای هوشمند نظارت داشته باشد.<br/><br/><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94B9.png')\"><b>🔹</b></i> <b>۳. استقلال از یک مدل خاص</b><br/>به گفته نادلا، شرکت‌های موفق تمام اطلاعات و حافظه کاری خود را به یک مدل هوش مصنوعی خاص گره نمی‌زنند؛ بلکه سیستم را طوری می‌سازند که هر زمان مدل بهتری آمد، بتوانند به‌راحتی آن را جایگزین کنند.<br/><br/><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94B9.png')\"><b>🔹</b></i> <b>۴. اجرای مدل‌های هوشمند روی لپ‌تاپ شخصی</b><br/>قدرت سخت‌افزارها طوری جلو می‌رود که مدل‌های قدرتمند سال گذشته، امروز روی لپ‌تاپ‌های معمولی اجرا می‌شوند. به این ترتیب می‌توان کارهای سبک را بدون هزینه روی سیستم شخصی انجام داد و فقط برای کارهای سنگین سراغ سرورهای ابری رفت.<br/><br/><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F92A1.png')\"><b>💡</b></i> <b>توصیه نهایی نادلا به برنامه‌نویس‌ها:</b><br/>به‌جای اینکه فقط اخبار و هیجانات شبکه‌های اجتماعی را دنبال کنید، خودتان دست‌به‌کار شوید، با ابزارهای جدید پروژه بسازید و همیشه در «حالت یادگیری» بمانید.<br/><br/><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F8EA5.png')\"><b>🎥</b></i> تماشای کامل مصاحبه در یوتیوب:<br/><a href=\"http://www.youtube.com/watch?v=0NE89Nzfk20\" target=\"_blank\" rel=\"noopener\">http://www.youtube.com/watch?v=0NE89Nzfk20</a><br/><br/><a href=\"https://t.me/devefun\" target=\"_blank\">@devefun</a>",
     "is_edited": false,
-    "views": 1740,
-    "views_raw": "1.74K",
+    "views": 1760,
+    "views_raw": "1.76K",
     "forward": {
       "forwarded": false,
       "from": null,
@@ -1116,8 +1199,8 @@
         {
           "type": "photo",
           "post_id": "devefun/4833",
-          "url": "https://cdn4.telesco.pe/file/jehd6MiJpjpZkA0611-JuYn43yA3jqpcPv5IyWy2tfwnz7baQpD47pkIAj4ZNJQCsY-T7jWRCs1MRipjtcPKsNfks1tQwvznhq2cNqfohLit8Xd-iUDRkOyYgj6JBGGPsP8DAbR4aw--RD0tnBuqMSW4m_iEQlV-eA7035sOPyqAg2Sd62yCdVL6XziCdfjSiQ6ap6cggxYqWBRPefNP48uDIJlmHDMOX2NhXqx37kwfKfkY6vg3soEjMP6eA_UNTEUnoCTXsWXSK_I32WodQNzxNfBWqq0EhwHU2DoZmpl5j9TMW9Zhxk6WEjN4x1_I0phj1Z2f7ZZTeXpw_5M8ug.jpg",
-          "full_url": "https://cdn4.telesco.pe/file/jehd6MiJpjpZkA0611-JuYn43yA3jqpcPv5IyWy2tfwnz7baQpD47pkIAj4ZNJQCsY-T7jWRCs1MRipjtcPKsNfks1tQwvznhq2cNqfohLit8Xd-iUDRkOyYgj6JBGGPsP8DAbR4aw--RD0tnBuqMSW4m_iEQlV-eA7035sOPyqAg2Sd62yCdVL6XziCdfjSiQ6ap6cggxYqWBRPefNP48uDIJlmHDMOX2NhXqx37kwfKfkY6vg3soEjMP6eA_UNTEUnoCTXsWXSK_I32WodQNzxNfBWqq0EhwHU2DoZmpl5j9TMW9Zhxk6WEjN4x1_I0phj1Z2f7ZZTeXpw_5M8ug.jpg",
+          "url": "https://cdn4.telesco.pe/file/qnO_ckAObPO9Q-cc4nBSDPZBzfQDlMIE-OJilntTfcJkHL_zvyfb_jdJaYz62rZI7gBa9-DQKEn0e9f0FUaKW7UIteVoNbOetfmK96Tz1aYFVCKjqRGEUetrvE_o6WIztW28zNfeXr02pr1pCeyKQxDf8AploOxCb71HS89vJEJIpuuX6HFoi5A2PGpb5W07nJ5BuctkObNaE66MrYrdZ1C_jkMV_SNql5NOEYiS5bG0HKcXZPvwIl_s9HG26apdHpy_5220oh__BPejGTxNVB2GZzLfDH-oMLByGJLIiU0mWFl2AGLEN0d0l2TZfzrn1cQWKf4mSRH-6nDHC2KJFA.jpg",
+          "full_url": "https://cdn4.telesco.pe/file/qnO_ckAObPO9Q-cc4nBSDPZBzfQDlMIE-OJilntTfcJkHL_zvyfb_jdJaYz62rZI7gBa9-DQKEn0e9f0FUaKW7UIteVoNbOetfmK96Tz1aYFVCKjqRGEUetrvE_o6WIztW28zNfeXr02pr1pCeyKQxDf8AploOxCb71HS89vJEJIpuuX6HFoi5A2PGpb5W07nJ5BuctkObNaE66MrYrdZ1C_jkMV_SNql5NOEYiS5bG0HKcXZPvwIl_s9HG26apdHpy_5220oh__BPejGTxNVB2GZzLfDH-oMLByGJLIiU0mWFl2AGLEN0d0l2TZfzrn1cQWKf4mSRH-6nDHC2KJFA.jpg",
           "thumbnail": null,
           "local_path": "channels/devefun/media/photo/devefun_4833_0.jpg",
           "raw_url": "https://raw.githubusercontent.com/FutureCodeSystems/telscraper/main/channels/devefun/media/photo/devefun_4833_0.jpg",
@@ -1126,8 +1209,8 @@
         {
           "type": "photo",
           "post_id": "devefun/4833",
-          "url": "https://cdn4.telesco.pe/file/i9SRNPb9u816kqiOXnfGZAiIIsRxPhmoGU0b-JqsQB2XVQz_klJtvi94drKz3Pm057eBRRZhMVF9HA4u7JHbzb7NP4ERNFlL-WcNFcSSUQogSKqd0mzOapYWLmZwpSwIr_K10EdffrndtIls54nwL94GJCoFi6YHPb3fZQSoh2IpaTVOP-bmfoK7h10ZkCn7y9TqNZkw80SnR_fWISeNfwT1IajD5Dtqq8t_furYKrdgJMSPYrsURFWqyQLYTXI9A3fsM6IO9-8-z0MI8Tvrt-7a3Q0--58TpKzQNgzxVt8O69VQdN0Koea58b_-DsQj80pgSxSOVHvE2iINVP5I4g.jpg",
-          "full_url": "https://cdn4.telesco.pe/file/i9SRNPb9u816kqiOXnfGZAiIIsRxPhmoGU0b-JqsQB2XVQz_klJtvi94drKz3Pm057eBRRZhMVF9HA4u7JHbzb7NP4ERNFlL-WcNFcSSUQogSKqd0mzOapYWLmZwpSwIr_K10EdffrndtIls54nwL94GJCoFi6YHPb3fZQSoh2IpaTVOP-bmfoK7h10ZkCn7y9TqNZkw80SnR_fWISeNfwT1IajD5Dtqq8t_furYKrdgJMSPYrsURFWqyQLYTXI9A3fsM6IO9-8-z0MI8Tvrt-7a3Q0--58TpKzQNgzxVt8O69VQdN0Koea58b_-DsQj80pgSxSOVHvE2iINVP5I4g.jpg",
+          "url": "https://cdn4.telesco.pe/file/Af2Pm4FKwvmp54q3-yCAlyKsVmLrNrwY6nOvvQ6JShlQysqkBnbmFKu2qOTcIp_8nlrwaPEe_ug7jdXbwpUas9qMMahayvnLFZaE02SZpJfdUuDGct5SW6VtGFrqWgqkNUHhX-5V59NNgi9a0H9N3qlPKTD_nKbwcoXVgzvuU3cB1THXXTJvbrLfRO7fBtao4bpZr_twt70273m77wVnmtFW-a6N6Gyg1CFo6WTL5UFjFxdcGh4ecWZ7BigX5-E9b2J5RlwWG2DIwbtINcjrI_sDU4qz0HsZ4QfiN1AVuePVmqWt2HASpgHJBG7u-_ZG-O9MAz3LuzTVH194RhN4MA.jpg",
+          "full_url": "https://cdn4.telesco.pe/file/Af2Pm4FKwvmp54q3-yCAlyKsVmLrNrwY6nOvvQ6JShlQysqkBnbmFKu2qOTcIp_8nlrwaPEe_ug7jdXbwpUas9qMMahayvnLFZaE02SZpJfdUuDGct5SW6VtGFrqWgqkNUHhX-5V59NNgi9a0H9N3qlPKTD_nKbwcoXVgzvuU3cB1THXXTJvbrLfRO7fBtao4bpZr_twt70273m77wVnmtFW-a6N6Gyg1CFo6WTL5UFjFxdcGh4ecWZ7BigX5-E9b2J5RlwWG2DIwbtINcjrI_sDU4qz0HsZ4QfiN1AVuePVmqWt2HASpgHJBG7u-_ZG-O9MAz3LuzTVH194RhN4MA.jpg",
           "thumbnail": null,
           "local_path": "channels/devefun/media/photo/devefun_4833_1.jpg",
           "raw_url": "https://raw.githubusercontent.com/FutureCodeSystems/telscraper/main/channels/devefun/media/photo/devefun_4833_1.jpg",
@@ -1165,7 +1248,7 @@
     "type": "album"
   },
   {
-    "index": 16,
+    "index": 17,
     "post_url": "https://t.me/devefun/4832",
     "post_id": "devefun/4832",
     "date": "2026-11-14T10:25:52+00:00",
@@ -1177,8 +1260,8 @@
     "text": "⚠️رفقا، گاهی مرورگر شما باعث دردسر میشه برای AI و حریم خصوصی شما\n🫆پیشنهاد می‌کنم چند دقیقه وقت بذارین اینو بخونید، پنجره جدیدی براتون باز میشه:\n\nردپایی که هر بار با باز کردن یک سایت به جا می‌ذاری&#33;\n\n✈️Channel : @devefun\n❌Group : @WeAreXstack",
     "text_html": "<tg-emoji emoji-id=\"5447644880824181073\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29AA0.png')\"><b>⚠️</b></i></tg-emoji>رفقا، گاهی مرورگر شما باعث دردسر میشه برای AI و حریم خصوصی شما<br/><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09FAB86.png')\"><b>🫆</b></i>پیشنهاد می‌کنم چند دقیقه وقت بذارین اینو بخونید، پنجره جدیدی براتون باز میشه:<br/><br/><a href=\"https://4xmen.com/%da%86%db%8c%d8%b2%db%8c-%d8%a8%d9%87-%d9%86%d8%a7%d9%85-%d8%a7%d8%ab%d8%b1-%d8%a7%d9%86%da%af%d8%b4%d8%aa-%d8%af%db%8c%d8%ac%d8%aa%d8%a7%d9%84/\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm('Open this link?\\n\\n'+this.href);\">ردپایی که هر بار با باز کردن یک سایت به جا می‌ذاری&#33;</a><br/><br/><tg-emoji emoji-id=\"5350291836378307462\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29C88.png')\"><b>✈️</b></i></tg-emoji>Channel : <a href=\"https://t.me/devefun\" target=\"_blank\">@devefun</a><br/><tg-emoji emoji-id=\"6017131761585098788\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29D8C.png')\"><b>❌</b></i></tg-emoji>Group : <a href=\"https://t.me/WeAreXstack\" target=\"_blank\">@WeAreXstack</a>",
     "is_edited": false,
-    "views": 1920,
-    "views_raw": "1.92K",
+    "views": 1940,
+    "views_raw": "1.94K",
     "forward": {
       "forwarded": false,
       "from": null,
@@ -1199,8 +1282,8 @@
         {
           "type": "photo",
           "post_id": "devefun/4832",
-          "url": "https://cdn4.telesco.pe/file/jehd6MiJpjpZkA0611-JuYn43yA3jqpcPv5IyWy2tfwnz7baQpD47pkIAj4ZNJQCsY-T7jWRCs1MRipjtcPKsNfks1tQwvznhq2cNqfohLit8Xd-iUDRkOyYgj6JBGGPsP8DAbR4aw--RD0tnBuqMSW4m_iEQlV-eA7035sOPyqAg2Sd62yCdVL6XziCdfjSiQ6ap6cggxYqWBRPefNP48uDIJlmHDMOX2NhXqx37kwfKfkY6vg3soEjMP6eA_UNTEUnoCTXsWXSK_I32WodQNzxNfBWqq0EhwHU2DoZmpl5j9TMW9Zhxk6WEjN4x1_I0phj1Z2f7ZZTeXpw_5M8ug.jpg",
-          "full_url": "https://cdn4.telesco.pe/file/jehd6MiJpjpZkA0611-JuYn43yA3jqpcPv5IyWy2tfwnz7baQpD47pkIAj4ZNJQCsY-T7jWRCs1MRipjtcPKsNfks1tQwvznhq2cNqfohLit8Xd-iUDRkOyYgj6JBGGPsP8DAbR4aw--RD0tnBuqMSW4m_iEQlV-eA7035sOPyqAg2Sd62yCdVL6XziCdfjSiQ6ap6cggxYqWBRPefNP48uDIJlmHDMOX2NhXqx37kwfKfkY6vg3soEjMP6eA_UNTEUnoCTXsWXSK_I32WodQNzxNfBWqq0EhwHU2DoZmpl5j9TMW9Zhxk6WEjN4x1_I0phj1Z2f7ZZTeXpw_5M8ug.jpg",
+          "url": "https://cdn4.telesco.pe/file/qnO_ckAObPO9Q-cc4nBSDPZBzfQDlMIE-OJilntTfcJkHL_zvyfb_jdJaYz62rZI7gBa9-DQKEn0e9f0FUaKW7UIteVoNbOetfmK96Tz1aYFVCKjqRGEUetrvE_o6WIztW28zNfeXr02pr1pCeyKQxDf8AploOxCb71HS89vJEJIpuuX6HFoi5A2PGpb5W07nJ5BuctkObNaE66MrYrdZ1C_jkMV_SNql5NOEYiS5bG0HKcXZPvwIl_s9HG26apdHpy_5220oh__BPejGTxNVB2GZzLfDH-oMLByGJLIiU0mWFl2AGLEN0d0l2TZfzrn1cQWKf4mSRH-6nDHC2KJFA.jpg",
+          "full_url": "https://cdn4.telesco.pe/file/qnO_ckAObPO9Q-cc4nBSDPZBzfQDlMIE-OJilntTfcJkHL_zvyfb_jdJaYz62rZI7gBa9-DQKEn0e9f0FUaKW7UIteVoNbOetfmK96Tz1aYFVCKjqRGEUetrvE_o6WIztW28zNfeXr02pr1pCeyKQxDf8AploOxCb71HS89vJEJIpuuX6HFoi5A2PGpb5W07nJ5BuctkObNaE66MrYrdZ1C_jkMV_SNql5NOEYiS5bG0HKcXZPvwIl_s9HG26apdHpy_5220oh__BPejGTxNVB2GZzLfDH-oMLByGJLIiU0mWFl2AGLEN0d0l2TZfzrn1cQWKf4mSRH-6nDHC2KJFA.jpg",
           "thumbnail": null,
           "local_path": "channels/devefun/media/photo/devefun_4832_0.jpg",
           "raw_url": "https://raw.githubusercontent.com/FutureCodeSystems/telscraper/main/channels/devefun/media/photo/devefun_4832_0.jpg",
@@ -1209,8 +1292,8 @@
         {
           "type": "photo",
           "post_id": "devefun/4832",
-          "url": "https://cdn4.telesco.pe/file/vFvQevtZt_RDY10DL4v07N7PX27XkvUOLmUw7uZVrgCYRk_Hmz03QypAi31vlxMuna_VK84MEJgjVzM4Y4UL-a8Acj5f4ns1MoNqPXLcRcJZd3YxC6-vX5ge1JMCfuk5qjDMbGhlgIWTVWK_0tx5XLZm1bPSmzg4d7ewP1J7zEzaDbk5Sa7NzrC-x4x5JCuDz6CCeOB7kA-Gi76t0P6DPCkwUK98ycGJPOPpnY_0GXnuZQTxiOFMA3hEi0iEeizpjAkMqy719251LhYw7JnFCnBAitOqpAqZXK1NoMXm19NCQi29hFkP8ChHueOs-mqOfqEo0Ssm9ceM55AP3DxtuQ.jpg",
-          "full_url": "https://cdn4.telesco.pe/file/vFvQevtZt_RDY10DL4v07N7PX27XkvUOLmUw7uZVrgCYRk_Hmz03QypAi31vlxMuna_VK84MEJgjVzM4Y4UL-a8Acj5f4ns1MoNqPXLcRcJZd3YxC6-vX5ge1JMCfuk5qjDMbGhlgIWTVWK_0tx5XLZm1bPSmzg4d7ewP1J7zEzaDbk5Sa7NzrC-x4x5JCuDz6CCeOB7kA-Gi76t0P6DPCkwUK98ycGJPOPpnY_0GXnuZQTxiOFMA3hEi0iEeizpjAkMqy719251LhYw7JnFCnBAitOqpAqZXK1NoMXm19NCQi29hFkP8ChHueOs-mqOfqEo0Ssm9ceM55AP3DxtuQ.jpg",
+          "url": "https://cdn4.telesco.pe/file/aXNqLqGlZ_wsTZkflfdaobOGfWaPHzS0TzFdLlhmGtGHQkCPmLV7VI02a5JZl_6TrCv9azCGB3r6vhYq-tLN-tlG-sZNxCoB64RZteNHk7YXr2IduOJsHcRWHBYPXSQ3h3U98TqYgCKduN7hRrPEfjK53dhHK22bWd2M6_nq1d40JGWTZKq36SauDV1x4nTz_-QQPwDYuZP5EEYnugCymOiHikqtj_tYVefwTGQk8c7pBxz-HkeQ5ZxO48kioWRv3Q3GS_m9rW9Kk4oDkZG47QqDtrxEguYMPtlz-S5CHrterSHLDnUhNkLxqhOWd-mFlDMj9m6PIMNlXXtmhIL4jA.jpg",
+          "full_url": "https://cdn4.telesco.pe/file/aXNqLqGlZ_wsTZkflfdaobOGfWaPHzS0TzFdLlhmGtGHQkCPmLV7VI02a5JZl_6TrCv9azCGB3r6vhYq-tLN-tlG-sZNxCoB64RZteNHk7YXr2IduOJsHcRWHBYPXSQ3h3U98TqYgCKduN7hRrPEfjK53dhHK22bWd2M6_nq1d40JGWTZKq36SauDV1x4nTz_-QQPwDYuZP5EEYnugCymOiHikqtj_tYVefwTGQk8c7pBxz-HkeQ5ZxO48kioWRv3Q3GS_m9rW9Kk4oDkZG47QqDtrxEguYMPtlz-S5CHrterSHLDnUhNkLxqhOWd-mFlDMj9m6PIMNlXXtmhIL4jA.jpg",
           "thumbnail": null,
           "local_path": "channels/devefun/media/photo/devefun_4832_1.jpg",
           "raw_url": "https://raw.githubusercontent.com/FutureCodeSystems/telscraper/main/channels/devefun/media/photo/devefun_4832_1.jpg",
@@ -1251,7 +1334,7 @@
     "type": "album"
   },
   {
-    "index": 17,
+    "index": 18,
     "post_url": "https://t.me/devefun/4831",
     "post_id": "devefun/4831",
     "date": "2026-11-12T15:16:39+00:00",
@@ -1263,8 +1346,8 @@
     "text": "@devefun",
     "text_html": "<a href=\"https://t.me/devefun\" target=\"_blank\">@devefun</a>",
     "is_edited": false,
-    "views": 2180,
-    "views_raw": "2.18K",
+    "views": 2210,
+    "views_raw": "2.21K",
     "forward": {
       "forwarded": false,
       "from": null,
@@ -1285,8 +1368,8 @@
         {
           "type": "photo",
           "post_id": "devefun/4831",
-          "url": "https://cdn4.telesco.pe/file/jehd6MiJpjpZkA0611-JuYn43yA3jqpcPv5IyWy2tfwnz7baQpD47pkIAj4ZNJQCsY-T7jWRCs1MRipjtcPKsNfks1tQwvznhq2cNqfohLit8Xd-iUDRkOyYgj6JBGGPsP8DAbR4aw--RD0tnBuqMSW4m_iEQlV-eA7035sOPyqAg2Sd62yCdVL6XziCdfjSiQ6ap6cggxYqWBRPefNP48uDIJlmHDMOX2NhXqx37kwfKfkY6vg3soEjMP6eA_UNTEUnoCTXsWXSK_I32WodQNzxNfBWqq0EhwHU2DoZmpl5j9TMW9Zhxk6WEjN4x1_I0phj1Z2f7ZZTeXpw_5M8ug.jpg",
-          "full_url": "https://cdn4.telesco.pe/file/jehd6MiJpjpZkA0611-JuYn43yA3jqpcPv5IyWy2tfwnz7baQpD47pkIAj4ZNJQCsY-T7jWRCs1MRipjtcPKsNfks1tQwvznhq2cNqfohLit8Xd-iUDRkOyYgj6JBGGPsP8DAbR4aw--RD0tnBuqMSW4m_iEQlV-eA7035sOPyqAg2Sd62yCdVL6XziCdfjSiQ6ap6cggxYqWBRPefNP48uDIJlmHDMOX2NhXqx37kwfKfkY6vg3soEjMP6eA_UNTEUnoCTXsWXSK_I32WodQNzxNfBWqq0EhwHU2DoZmpl5j9TMW9Zhxk6WEjN4x1_I0phj1Z2f7ZZTeXpw_5M8ug.jpg",
+          "url": "https://cdn4.telesco.pe/file/qnO_ckAObPO9Q-cc4nBSDPZBzfQDlMIE-OJilntTfcJkHL_zvyfb_jdJaYz62rZI7gBa9-DQKEn0e9f0FUaKW7UIteVoNbOetfmK96Tz1aYFVCKjqRGEUetrvE_o6WIztW28zNfeXr02pr1pCeyKQxDf8AploOxCb71HS89vJEJIpuuX6HFoi5A2PGpb5W07nJ5BuctkObNaE66MrYrdZ1C_jkMV_SNql5NOEYiS5bG0HKcXZPvwIl_s9HG26apdHpy_5220oh__BPejGTxNVB2GZzLfDH-oMLByGJLIiU0mWFl2AGLEN0d0l2TZfzrn1cQWKf4mSRH-6nDHC2KJFA.jpg",
+          "full_url": "https://cdn4.telesco.pe/file/qnO_ckAObPO9Q-cc4nBSDPZBzfQDlMIE-OJilntTfcJkHL_zvyfb_jdJaYz62rZI7gBa9-DQKEn0e9f0FUaKW7UIteVoNbOetfmK96Tz1aYFVCKjqRGEUetrvE_o6WIztW28zNfeXr02pr1pCeyKQxDf8AploOxCb71HS89vJEJIpuuX6HFoi5A2PGpb5W07nJ5BuctkObNaE66MrYrdZ1C_jkMV_SNql5NOEYiS5bG0HKcXZPvwIl_s9HG26apdHpy_5220oh__BPejGTxNVB2GZzLfDH-oMLByGJLIiU0mWFl2AGLEN0d0l2TZfzrn1cQWKf4mSRH-6nDHC2KJFA.jpg",
           "thumbnail": null,
           "local_path": "channels/devefun/media/photo/devefun_4831_0.jpg",
           "raw_url": "https://raw.githubusercontent.com/FutureCodeSystems/telscraper/main/channels/devefun/media/photo/devefun_4831_0.jpg",
@@ -1295,8 +1378,8 @@
         {
           "type": "photo",
           "post_id": "devefun/4831",
-          "url": "https://cdn4.telesco.pe/file/KCMeudkSVZqQWD7YAJt6xDx8RfX8cTXxbQoYMs9pBeWw82sIgSmFPXpu69jdwGAEZYtnsMHnyKM-Xkd0cegAk_VnHmdZCXa3v7v7wRF8R8fYKKj62JHKnBlInNHIlr_DatZWydSCoYxSop15u4BT7wNNNgbZ0ifeZIwEIJBaCeC0ysX2jpyn1vvUVO7T8GQbyOaE9hEscTX8G6W7OnNPT9JVIeluTxhcJsNMDeW-upcRklSIZsv9dIHctRFztV_cNHd0XVnGPALoACF_LHTtU64VuntqfLoSEVzn5a8_p1_j-S8DRXhBw6eTgg6MjH4GDKHWerStTEr8DcYl9NkZlg.jpg",
-          "full_url": "https://cdn4.telesco.pe/file/KCMeudkSVZqQWD7YAJt6xDx8RfX8cTXxbQoYMs9pBeWw82sIgSmFPXpu69jdwGAEZYtnsMHnyKM-Xkd0cegAk_VnHmdZCXa3v7v7wRF8R8fYKKj62JHKnBlInNHIlr_DatZWydSCoYxSop15u4BT7wNNNgbZ0ifeZIwEIJBaCeC0ysX2jpyn1vvUVO7T8GQbyOaE9hEscTX8G6W7OnNPT9JVIeluTxhcJsNMDeW-upcRklSIZsv9dIHctRFztV_cNHd0XVnGPALoACF_LHTtU64VuntqfLoSEVzn5a8_p1_j-S8DRXhBw6eTgg6MjH4GDKHWerStTEr8DcYl9NkZlg.jpg",
+          "url": "https://cdn4.telesco.pe/file/c30t2FDjIh8ww8iPxSou68R4jgKFsjzQnRd7ff-_x0Y7t7aJGeDhMtBUqyH7-2xwQV6gsRO2wxYxoWRul6BykDl7LsePqgbuKIXZSo1tS2kzr550E9zSt4vE9Ojsrol69W795XpJlmWVBcvIyklqGg3Fdx1qHxxHm29ebKiGMtZBetspcYOO0tPYoCPdA-IQjGAWY0fK9BGqKqEZ9EYqRO_OkznQ70ndM80nRd81abL5XPgZAU8vvuCYxvWpZz36QrBk5GCxVlLiwG2oIt775fVYr33YNCruKGLe2IPRDw1cjcvSVTHxAiBNkIUyUoIG4ITeMjWj875eBmVgp_4dJQ.jpg",
+          "full_url": "https://cdn4.telesco.pe/file/c30t2FDjIh8ww8iPxSou68R4jgKFsjzQnRd7ff-_x0Y7t7aJGeDhMtBUqyH7-2xwQV6gsRO2wxYxoWRul6BykDl7LsePqgbuKIXZSo1tS2kzr550E9zSt4vE9Ojsrol69W795XpJlmWVBcvIyklqGg3Fdx1qHxxHm29ebKiGMtZBetspcYOO0tPYoCPdA-IQjGAWY0fK9BGqKqEZ9EYqRO_OkznQ70ndM80nRd81abL5XPgZAU8vvuCYxvWpZz36QrBk5GCxVlLiwG2oIt775fVYr33YNCruKGLe2IPRDw1cjcvSVTHxAiBNkIUyUoIG4ITeMjWj875eBmVgp_4dJQ.jpg",
           "thumbnail": null,
           "local_path": "channels/devefun/media/photo/devefun_4831_1.jpg",
           "raw_url": "https://raw.githubusercontent.com/FutureCodeSystems/telscraper/main/channels/devefun/media/photo/devefun_4831_1.jpg",
@@ -1330,7 +1413,7 @@
     "type": "album"
   },
   {
-    "index": 18,
+    "index": 19,
     "post_url": "https://t.me/devefun/4830",
     "post_id": "devefun/4830",
     "date": "2026-11-10T15:47:29+00:00",
@@ -1342,8 +1425,8 @@
     "text": "شناخت کامل و دقیق از انویدیا توسط لینوس توروالدز بزرگ 😁\n\nChannel: @devefun 😃\nGroup: @WeAreXstack 😎",
     "text_html": "شناخت کامل و دقیق از انویدیا توسط لینوس توروالدز بزرگ <i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9881.png')\"><b>😁</b></i><br/><br/>Channel: <a href=\"https://t.me/devefun\" target=\"_blank\">@devefun</a> <i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9883.png')\"><b>😃</b></i><br/>Group: <a href=\"https://t.me/WeAreXstack\" target=\"_blank\">@WeAreXstack</a> <i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F988E.png')\"><b>😎</b></i>",
     "is_edited": false,
-    "views": 2340,
-    "views_raw": "2.34K",
+    "views": 2370,
+    "views_raw": "2.37K",
     "forward": {
       "forwarded": false,
       "from": null,
@@ -1364,8 +1447,8 @@
         {
           "type": "photo",
           "post_id": "devefun/4830",
-          "url": "https://cdn4.telesco.pe/file/jehd6MiJpjpZkA0611-JuYn43yA3jqpcPv5IyWy2tfwnz7baQpD47pkIAj4ZNJQCsY-T7jWRCs1MRipjtcPKsNfks1tQwvznhq2cNqfohLit8Xd-iUDRkOyYgj6JBGGPsP8DAbR4aw--RD0tnBuqMSW4m_iEQlV-eA7035sOPyqAg2Sd62yCdVL6XziCdfjSiQ6ap6cggxYqWBRPefNP48uDIJlmHDMOX2NhXqx37kwfKfkY6vg3soEjMP6eA_UNTEUnoCTXsWXSK_I32WodQNzxNfBWqq0EhwHU2DoZmpl5j9TMW9Zhxk6WEjN4x1_I0phj1Z2f7ZZTeXpw_5M8ug.jpg",
-          "full_url": "https://cdn4.telesco.pe/file/jehd6MiJpjpZkA0611-JuYn43yA3jqpcPv5IyWy2tfwnz7baQpD47pkIAj4ZNJQCsY-T7jWRCs1MRipjtcPKsNfks1tQwvznhq2cNqfohLit8Xd-iUDRkOyYgj6JBGGPsP8DAbR4aw--RD0tnBuqMSW4m_iEQlV-eA7035sOPyqAg2Sd62yCdVL6XziCdfjSiQ6ap6cggxYqWBRPefNP48uDIJlmHDMOX2NhXqx37kwfKfkY6vg3soEjMP6eA_UNTEUnoCTXsWXSK_I32WodQNzxNfBWqq0EhwHU2DoZmpl5j9TMW9Zhxk6WEjN4x1_I0phj1Z2f7ZZTeXpw_5M8ug.jpg",
+          "url": "https://cdn4.telesco.pe/file/qnO_ckAObPO9Q-cc4nBSDPZBzfQDlMIE-OJilntTfcJkHL_zvyfb_jdJaYz62rZI7gBa9-DQKEn0e9f0FUaKW7UIteVoNbOetfmK96Tz1aYFVCKjqRGEUetrvE_o6WIztW28zNfeXr02pr1pCeyKQxDf8AploOxCb71HS89vJEJIpuuX6HFoi5A2PGpb5W07nJ5BuctkObNaE66MrYrdZ1C_jkMV_SNql5NOEYiS5bG0HKcXZPvwIl_s9HG26apdHpy_5220oh__BPejGTxNVB2GZzLfDH-oMLByGJLIiU0mWFl2AGLEN0d0l2TZfzrn1cQWKf4mSRH-6nDHC2KJFA.jpg",
+          "full_url": "https://cdn4.telesco.pe/file/qnO_ckAObPO9Q-cc4nBSDPZBzfQDlMIE-OJilntTfcJkHL_zvyfb_jdJaYz62rZI7gBa9-DQKEn0e9f0FUaKW7UIteVoNbOetfmK96Tz1aYFVCKjqRGEUetrvE_o6WIztW28zNfeXr02pr1pCeyKQxDf8AploOxCb71HS89vJEJIpuuX6HFoi5A2PGpb5W07nJ5BuctkObNaE66MrYrdZ1C_jkMV_SNql5NOEYiS5bG0HKcXZPvwIl_s9HG26apdHpy_5220oh__BPejGTxNVB2GZzLfDH-oMLByGJLIiU0mWFl2AGLEN0d0l2TZfzrn1cQWKf4mSRH-6nDHC2KJFA.jpg",
           "thumbnail": null,
           "local_path": "channels/devefun/media/photo/devefun_4830_0.jpg",
           "raw_url": "https://raw.githubusercontent.com/FutureCodeSystems/telscraper/main/channels/devefun/media/photo/devefun_4830_0.jpg",
@@ -1374,8 +1457,8 @@
         {
           "type": "photo",
           "post_id": "devefun/4830",
-          "url": "https://cdn4.telesco.pe/file/ILCU9-y8VS4YD7TjcGWqMTqe1VWch6-ORom1znIdHfYMXCSk_8S5byKetgwEO1jA_rRB6iSxs3XJIvyAthXUE6txKaM8aPuVZ44xfpLXHLgwPm8GIQjsxw2fOhpgra4E1-AIrzrvUhPu0LWZzP2ksmuYEwaHDd0ooLwTBWf9cDAeB7Csb5ZeEc3yhr1OE80mWmw8q3x5OSYJDIZrykmGzfgbWKSntp_NSbRyO1sQgThYsxhMc6V41R9ZNCwonZTe86HZdZyW3xOi8AUPPH2VGKKDF5U41E2fmvuEtgGgew2xtovuMo-mvvQ-Q72NsdqeCryILkRb5FigJB4h1v5tFQ",
-          "full_url": "https://cdn4.telesco.pe/file/ILCU9-y8VS4YD7TjcGWqMTqe1VWch6-ORom1znIdHfYMXCSk_8S5byKetgwEO1jA_rRB6iSxs3XJIvyAthXUE6txKaM8aPuVZ44xfpLXHLgwPm8GIQjsxw2fOhpgra4E1-AIrzrvUhPu0LWZzP2ksmuYEwaHDd0ooLwTBWf9cDAeB7Csb5ZeEc3yhr1OE80mWmw8q3x5OSYJDIZrykmGzfgbWKSntp_NSbRyO1sQgThYsxhMc6V41R9ZNCwonZTe86HZdZyW3xOi8AUPPH2VGKKDF5U41E2fmvuEtgGgew2xtovuMo-mvvQ-Q72NsdqeCryILkRb5FigJB4h1v5tFQ",
+          "url": "https://cdn4.telesco.pe/file/oWNq3uYmtsK11yxcz8_YAjrdnyUa7VG1zA_RdX_tbalNVVlv3BljiWOv6EoJQQWvboj1OLExVT9RWQaQ0z6DZVL6EFJfsov1CnZq1j4jjxlXOPIZRnATixU6ENWhqUNdSCCfMcgOm6X308f2QfuRh0Jv8Fco7T2r6NBDo6jy730TC16BpqGfLS-4S-xcMfcPx61q8V7cPG9GdZOIWF_r5HA0PwGX4vnkbd7kVv2R2fsDPMu3Umb9GTuu1Av6PyWj5gkbLm0rKcMcY_647h6BnF0H8fhGIRcc_mwV_QqG8DHsJ-a1eSvwp79jbH58ftftBGMpgocBN9G5xBc6QlaObg",
+          "full_url": "https://cdn4.telesco.pe/file/oWNq3uYmtsK11yxcz8_YAjrdnyUa7VG1zA_RdX_tbalNVVlv3BljiWOv6EoJQQWvboj1OLExVT9RWQaQ0z6DZVL6EFJfsov1CnZq1j4jjxlXOPIZRnATixU6ENWhqUNdSCCfMcgOm6X308f2QfuRh0Jv8Fco7T2r6NBDo6jy730TC16BpqGfLS-4S-xcMfcPx61q8V7cPG9GdZOIWF_r5HA0PwGX4vnkbd7kVv2R2fsDPMu3Umb9GTuu1Av6PyWj5gkbLm0rKcMcY_647h6BnF0H8fhGIRcc_mwV_QqG8DHsJ-a1eSvwp79jbH58ftftBGMpgocBN9G5xBc6QlaObg",
           "thumbnail": null,
           "local_path": "channels/devefun/media/photo/devefun_4830_1.jpg",
           "raw_url": "https://raw.githubusercontent.com/FutureCodeSystems/telscraper/main/channels/devefun/media/photo/devefun_4830_1.jpg",
@@ -1384,8 +1467,8 @@
         {
           "type": "video",
           "post_id": "devefun/4830",
-          "url": "https://cdn4.telesco.pe/file/34a35dd04f.mp4?token=oMNz3-0EBG6BMxjN47i3B26nGe8SE0grZTozrF5ZSSLp5vYCEOWJW8G-3Ypdp-ojRspbTUSBten6hF6LQICmr-PTRSAfI9ugKHJjGRR8CP53FWyVR4os2S2HfFXRiGmu5AC6iziOjZNvlPUg8TIAfwpoYvyHtZnbxvaf3bFykEgNVfDeUUFd8nanbJORkk_cC_I7SUmnpWwhQs--QS5qaJqEPEkBuj9YHMStJpBOH3xis7MUGrq65j-eN1pVdfDygsOd_fr21mHTZdw029uVQD-fXdBlQDE6mBYZ58aGI0DjDqaIfF-90XXQhJe8CSfOmaQ_a80cFfZcA4xnVOMtjg",
-          "full_url": "https://cdn4.telesco.pe/file/34a35dd04f.mp4?token=oMNz3-0EBG6BMxjN47i3B26nGe8SE0grZTozrF5ZSSLp5vYCEOWJW8G-3Ypdp-ojRspbTUSBten6hF6LQICmr-PTRSAfI9ugKHJjGRR8CP53FWyVR4os2S2HfFXRiGmu5AC6iziOjZNvlPUg8TIAfwpoYvyHtZnbxvaf3bFykEgNVfDeUUFd8nanbJORkk_cC_I7SUmnpWwhQs--QS5qaJqEPEkBuj9YHMStJpBOH3xis7MUGrq65j-eN1pVdfDygsOd_fr21mHTZdw029uVQD-fXdBlQDE6mBYZ58aGI0DjDqaIfF-90XXQhJe8CSfOmaQ_a80cFfZcA4xnVOMtjg",
+          "url": "https://cdn4.telesco.pe/file/34a35dd04f.mp4?token=Z8H_dpYTNU7AhZgyQAA7MUM-MabL17P6F7rnqjOx1YNW_uT1pNqUZDbSjhEPJ-joGc6emyTbmoiEorUKiaaHl9qPfwY48ZZ8kl6ugmhmxgSn-LIJQu8aQ28K_v4zDA4jfl1iSExWBgB96vRzkWRvS54JJMjH7X7XbMtE8qeKeRsjpaWMLi2h8Le0YIeQ821ap-axZQHCaYvi1HqvYK6j96t6NZlffonEv7u-RluRwSg1tOBaPOmPPvr6cXW-_H5I929hOL6xADHkGeYD-Q1Ab6fja8XIJTe6AV7xnljKggQbQRnNJeVGo70Hq4k0IpisibAAOdrgZvI4QR91BmTiCg",
+          "full_url": "https://cdn4.telesco.pe/file/34a35dd04f.mp4?token=Z8H_dpYTNU7AhZgyQAA7MUM-MabL17P6F7rnqjOx1YNW_uT1pNqUZDbSjhEPJ-joGc6emyTbmoiEorUKiaaHl9qPfwY48ZZ8kl6ugmhmxgSn-LIJQu8aQ28K_v4zDA4jfl1iSExWBgB96vRzkWRvS54JJMjH7X7XbMtE8qeKeRsjpaWMLi2h8Le0YIeQ821ap-axZQHCaYvi1HqvYK6j96t6NZlffonEv7u-RluRwSg1tOBaPOmPPvr6cXW-_H5I929hOL6xADHkGeYD-Q1Ab6fja8XIJTe6AV7xnljKggQbQRnNJeVGo70Hq4k0IpisibAAOdrgZvI4QR91BmTiCg",
           "thumbnail": null,
           "local_path": "channels/devefun/media/video/devefun_4830_2.mp4",
           "raw_url": "https://raw.githubusercontent.com/FutureCodeSystems/telscraper/main/channels/devefun/media/video/devefun_4830_2.mp4",
@@ -1422,7 +1505,7 @@
     "type": "text"
   },
   {
-    "index": 19,
+    "index": 20,
     "post_url": "https://t.me/devefun/4829",
     "post_id": "devefun/4829",
     "date": "2026-11-08T16:15:46+00:00",
@@ -1434,8 +1517,8 @@
     "text": "🎙 گزیده‌ای از دورهمی و سخنرانی اخیر لینوس توروالدز (خالق لینوکس و گیت)\nدر اواخر این گفتگوی جذاب، لینوس توروالدز نظرات بسیار جالب و واقع‌بینانه‌ای درباره هوش مصنوعی (AI) و تاثیر آن روی دنیای برنامه‌نویسی مطرح می‌کند. در ادامه، چکیده‌ای از مهم‌ترین صحبت‌های او را می‌خوانید:\n\n🤖 هوش مصنوعی در هسته لینوکس (Kernel)\n\nتوسعه‌دهندگان لینوکس در حال حاضر از ابزارهای هوش مصنوعی (مثل بات Sashiko) برای بررسی و بازبینی کدها (Patch Review) استفاده می‌کنند.\nاین ابزارها با پیدا کردن خطاهایی مثل نشت حافظه (Memory leak) و استفاده نادرست از APIها، به شدت به بهبود کیفیت کدها کمک کرده‌اند.\nلینوس تاکید می‌کند که هوش مصنوعی قرار نیست جایگزین برنامه‌نویسان ارشد (Maintainers) شود، بلکه ابزاری است که در صورت استفاده درست، کار آن‌ها را بسیار راحت‌تر می‌کند.\n🚪 هوش مصنوعی به عنوان \"دروازه ورود\" به برنامه‌نویسی&#33;\n\nلینوس معتقد است در گذشته یادگیری برنامه‌نویسی لذت‌بخش‌تر بود چون استانداردها پایین بود. اما امروز با وجود اپلیکیشن‌ها و رابط‌های کاربری به شدت حرفه‌ای، برنامه‌نویسان تازه‌کار وقتی خروجی‌های ساده‌ی خودشان را می‌بینند، ناامید می‌شوند.\nاز نظر او، هوش مصنوعی یک معجزه برای تازه‌کارهاست&#33; AI مثل یک \"دروازه ورود\" (Gateway Drug) عمل می‌کند و باعث می‌شود برنامه‌نویسان جدید بتوانند کارهای جذابی بسازند، از مسیر یادگیری لذت ببرند و احساس مفید بودن کنند.\n\n🎸 تجربه شخصی لینوس: \"من کارهای مردانه می‌کنم، UI بلد نیستم&#33;\"\n\nتوروالدز برای یکی از پروژه‌های تفریحی خودش (ساخت پدال گیتار) به یک رابط کاربری مدرن نیاز داشت.\nاو با خنده می‌گوید: \"من جاوااسکریپت و کارهای ظریف UI بلد نیستم؛ من کارهای مردانه می‌کنم&#33; من به زبان C و سطح پایین (Low-level) کد می‌زنم&#33;\" 😅\nبه همین دلیل، او برای طراحی رابط کاربری سراغ هوش مصنوعی رفت. پرامپت‌های اولیه‌اش خروجی‌های افتضاحی داشتند، اما وقتی کدهای دقیق و مهندسی‌شده‌ی زبان C خودش را به AI داد و از او خواست فقط یک ظاهر زیبا برای آن بسازد، از نتیجه نهایی شگفت‌زده شد.\n\n🎯 حرف آخر لینوس توروالدز:\n«هوش مصنوعی یک ابزار فوق‌العاده و یک اسباب‌بازی عالی برای ورود به دنیای برنامه‌نویسی است. اما اگر می‌خواهید کدهای واقعا خوب و حرفه‌ای بنویسید، در نهایت باید خودتان منطق کد را عمیقاً درک کنید و از AI صرفاً به عنوان یک \"ابزار\" در کنار دانش خودتان استفاده کنید.»\n🔗 مشاهده ویدیو در یوتیوب\n\n@devefun",
     "text_html": "<b><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F8E99.png')\"><b>🎙</b></i> گزیده‌ای از دورهمی و سخنرانی اخیر لینوس توروالدز (خالق لینوکس و گیت)</b><br/>در اواخر این گفتگوی جذاب، لینوس توروالدز نظرات بسیار جالب و واقع‌بینانه‌ای درباره هوش مصنوعی (AI) و تاثیر آن روی دنیای برنامه‌نویسی مطرح می‌کند. در ادامه، چکیده‌ای از مهم‌ترین صحبت‌های او را می‌خوانید:<br/><br/><blockquote expandable><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09FA496.png')\"><b>🤖</b></i> هوش مصنوعی در هسته لینوکس (Kernel)<br/><br/>توسعه‌دهندگان لینوکس در حال حاضر از ابزارهای هوش مصنوعی (مثل بات Sashiko) برای بررسی و بازبینی کدها (Patch Review) استفاده می‌کنند.<br/>این ابزارها با پیدا کردن خطاهایی مثل نشت حافظه (Memory leak) و استفاده نادرست از APIها، به شدت به بهبود کیفیت کدها کمک کرده‌اند.<br/>لینوس تاکید می‌کند که هوش مصنوعی قرار نیست جایگزین برنامه‌نویسان ارشد (Maintainers) شود، بلکه ابزاری است که در صورت استفاده درست، کار آن‌ها را بسیار راحت‌تر می‌کند.<br/><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9AAA.png')\"><b>🚪</b></i> هوش مصنوعی به عنوان &quot;دروازه ورود&quot; به برنامه‌نویسی&#33;<br/><br/>لینوس معتقد است در گذشته یادگیری برنامه‌نویسی لذت‌بخش‌تر بود چون استانداردها پایین بود. اما امروز با وجود اپلیکیشن‌ها و رابط‌های کاربری به شدت حرفه‌ای، برنامه‌نویسان تازه‌کار وقتی خروجی‌های ساده‌ی خودشان را می‌بینند، ناامید می‌شوند.<br/>از نظر او، هوش مصنوعی یک معجزه برای تازه‌کارهاست&#33; AI مثل یک &quot;دروازه ورود&quot; (Gateway Drug) عمل می‌کند و باعث می‌شود برنامه‌نویسان جدید بتوانند کارهای جذابی بسازند، از مسیر یادگیری لذت ببرند و احساس مفید بودن کنند.<br/><br/><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F8EB8.png')\"><b>🎸</b></i> تجربه شخصی لینوس: &quot;من کارهای مردانه می‌کنم، UI بلد نیستم&#33;&quot;<br/><br/>توروالدز برای یکی از پروژه‌های تفریحی خودش (ساخت پدال گیتار) به یک رابط کاربری مدرن نیاز داشت.<br/>او با خنده می‌گوید: &quot;من جاوااسکریپت و کارهای ظریف UI بلد نیستم؛ من کارهای مردانه می‌کنم&#33; من به زبان C و سطح پایین (Low-level) کد می‌زنم&#33;&quot; <i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9885.png')\"><b>😅</b></i><br/>به همین دلیل، او برای طراحی رابط کاربری سراغ هوش مصنوعی رفت. پرامپت‌های اولیه‌اش خروجی‌های افتضاحی داشتند، اما وقتی کدهای دقیق و مهندسی‌شده‌ی زبان C خودش را به AI داد و از او خواست فقط یک ظاهر زیبا برای آن بسازد، از نتیجه نهایی شگفت‌زده شد.<br/><br/><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F8EAF.png')\"><b>🎯</b></i> حرف آخر لینوس توروالدز:<br/>«هوش مصنوعی یک ابزار فوق‌العاده و یک اسباب‌بازی عالی برای ورود به دنیای برنامه‌نویسی است. اما اگر می‌خواهید کدهای واقعا خوب و حرفه‌ای بنویسید، در نهایت باید خودتان منطق کد را عمیقاً درک کنید و از AI صرفاً به عنوان یک &quot;ابزار&quot; در کنار دانش خودتان استفاده کنید.»<br/></blockquote><a href=\"https://www.youtube.com/watch?v=0PSA2LFFlvk\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm('Open this link?\\n\\n'+this.href);\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9497.png')\"><b>🔗</b></i> مشاهده ویدیو در یوتیوب</a><br/><br/><a href=\"https://t.me/devefun\" target=\"_blank\">@devefun</a>",
     "is_edited": false,
-    "views": 3290,
-    "views_raw": "3.29K",
+    "views": 3300,
+    "views_raw": "3.3K",
     "forward": {
       "forwarded": false,
       "from": null,
@@ -1456,8 +1539,8 @@
         {
           "type": "photo",
           "post_id": "devefun/4829",
-          "url": "https://cdn4.telesco.pe/file/jehd6MiJpjpZkA0611-JuYn43yA3jqpcPv5IyWy2tfwnz7baQpD47pkIAj4ZNJQCsY-T7jWRCs1MRipjtcPKsNfks1tQwvznhq2cNqfohLit8Xd-iUDRkOyYgj6JBGGPsP8DAbR4aw--RD0tnBuqMSW4m_iEQlV-eA7035sOPyqAg2Sd62yCdVL6XziCdfjSiQ6ap6cggxYqWBRPefNP48uDIJlmHDMOX2NhXqx37kwfKfkY6vg3soEjMP6eA_UNTEUnoCTXsWXSK_I32WodQNzxNfBWqq0EhwHU2DoZmpl5j9TMW9Zhxk6WEjN4x1_I0phj1Z2f7ZZTeXpw_5M8ug.jpg",
-          "full_url": "https://cdn4.telesco.pe/file/jehd6MiJpjpZkA0611-JuYn43yA3jqpcPv5IyWy2tfwnz7baQpD47pkIAj4ZNJQCsY-T7jWRCs1MRipjtcPKsNfks1tQwvznhq2cNqfohLit8Xd-iUDRkOyYgj6JBGGPsP8DAbR4aw--RD0tnBuqMSW4m_iEQlV-eA7035sOPyqAg2Sd62yCdVL6XziCdfjSiQ6ap6cggxYqWBRPefNP48uDIJlmHDMOX2NhXqx37kwfKfkY6vg3soEjMP6eA_UNTEUnoCTXsWXSK_I32WodQNzxNfBWqq0EhwHU2DoZmpl5j9TMW9Zhxk6WEjN4x1_I0phj1Z2f7ZZTeXpw_5M8ug.jpg",
+          "url": "https://cdn4.telesco.pe/file/qnO_ckAObPO9Q-cc4nBSDPZBzfQDlMIE-OJilntTfcJkHL_zvyfb_jdJaYz62rZI7gBa9-DQKEn0e9f0FUaKW7UIteVoNbOetfmK96Tz1aYFVCKjqRGEUetrvE_o6WIztW28zNfeXr02pr1pCeyKQxDf8AploOxCb71HS89vJEJIpuuX6HFoi5A2PGpb5W07nJ5BuctkObNaE66MrYrdZ1C_jkMV_SNql5NOEYiS5bG0HKcXZPvwIl_s9HG26apdHpy_5220oh__BPejGTxNVB2GZzLfDH-oMLByGJLIiU0mWFl2AGLEN0d0l2TZfzrn1cQWKf4mSRH-6nDHC2KJFA.jpg",
+          "full_url": "https://cdn4.telesco.pe/file/qnO_ckAObPO9Q-cc4nBSDPZBzfQDlMIE-OJilntTfcJkHL_zvyfb_jdJaYz62rZI7gBa9-DQKEn0e9f0FUaKW7UIteVoNbOetfmK96Tz1aYFVCKjqRGEUetrvE_o6WIztW28zNfeXr02pr1pCeyKQxDf8AploOxCb71HS89vJEJIpuuX6HFoi5A2PGpb5W07nJ5BuctkObNaE66MrYrdZ1C_jkMV_SNql5NOEYiS5bG0HKcXZPvwIl_s9HG26apdHpy_5220oh__BPejGTxNVB2GZzLfDH-oMLByGJLIiU0mWFl2AGLEN0d0l2TZfzrn1cQWKf4mSRH-6nDHC2KJFA.jpg",
           "thumbnail": null,
           "local_path": "channels/devefun/media/photo/devefun_4829_0.jpg",
           "raw_url": "https://raw.githubusercontent.com/FutureCodeSystems/telscraper/main/channels/devefun/media/photo/devefun_4829_0.jpg",
@@ -1494,84 +1577,6 @@
       "🔗",
       "👌",
       "🙏"
-    ],
-    "reactions": [],
-    "type": "photo"
-  },
-  {
-    "index": 20,
-    "post_url": "https://t.me/devefun/4828",
-    "post_id": "devefun/4828",
-    "date": "2026-11-06T13:31:13+00:00",
-    "date_unix": 1793971873,
-    "edit_date": null,
-    "edit_date_unix": null,
-    "author": null,
-    "author_url": null,
-    "text": "🤖 آیا در دوران هوش مصنوعی، «کیفیت کد» هنوز هم مهم است؟\n\nبا آمدن ابزارهای کدنویسی هوش مصنوعی، این سوال پیش آمده که آیا دیگر نیازی به نوشتن کدهای تمیز و اصولی داریم؟ مکس کانـات-الکساندر در این سخنرانی جذاب، جواب بسیار دقیقی به این بحث می‌دهد: بستگی دارد چه نوع نرم‌افزاری می‌سازید&#33;\n\n🔍 اصلاً چرا کیفیت کد مهم است؟\nتمام ابزارها و قوانین کیفیت کد، فقط برای دو هدف به وجود آمده‌اند:\n۱. بفهمیم سیستم واقعاً چطور کار می‌کند.\n۲. بتوانیم بدون خرابکاری و دردسر، در آینده آن را تغییر دهیم.\n\nهر بار که کدی را به شکلی نامفهوم تغییر می‌دهیم، کار را برای تغییرات بعدی سخت‌تر می‌کنیم؛ چرخه‌ای که در نهایت سیستم‌های بزرگ را قفل می‌کند. اما هوش مصنوعی در حال تغییر بازی و ایجاد یک دسته‌بندی جدید است:\n\n🗑️ ۱. نرم‌افزارهای یک‌بارمصرف (Disposable Software)\nهوش مصنوعی باعث شده ساختن نرم‌افزارهای کوچک و موقتی هزاران برابر بیشتر شود. نرم‌افزارهایی که:\n🔹 فقط چند نفر محدود از آن‌ها استفاده می‌کنند (مثل یک برنامه شخصی برای برنامه‌ریزی یک مهمانی).\n🔹 اگر خراب شوند، فاجعه‌ای رخ نمی‌دهد.\n🔹 جایگزین کردن و از نو ساختن آن‌ها با هوش مصنوعی فقط چند ساعت طول می‌کشد.\n👈 نتیجه: در این نرم‌افزارها، کیفیت کد هیچ اهمیتی ندارد&#33; کد را بزنید، کارتان که راه افتاد، دورش بیندازید.\n\n🏰 ۲. نرم‌افزارهای ماندگار (Durable Software)\nسیستم‌های بزرگی که سال‌ها قرار است کار کنند، میلیون‌ها کاربر به آن‌ها وابسته‌اند و خرابی آن‌ها فاجعه‌بار است.\n👈 نتیجه: این نرم‌افزارها از بین نمی‌روند (بلکه با کمک هوش مصنوعی بیشتر هم می‌شوند) و در آن‌ها کیفیت کد و ساختار درست، حیاتی‌تر از همیشه است.\n\n💡 راهکار طلایی برای تیم‌های فنی:\nبه جای بحث‌های بی‌پایان درباره کیفیت کد، دو کار انجام دهید:\n1️⃣ بخش‌های یک‌بارمصرف را ایزوله کنید: محیط‌های جداگانه‌ای بسازید که به داده‌های حساس وصل نیستند تا افراد بتوانند بدون نگرانی، ابزارهای موقتی و سریع خودشان را با هوش مصنوعی بسازند.\n2️⃣ هزینه باکیفیت نوشتن را کم کنید: با استانداردسازی ابزارها، خودکار کردن تست‌ها و گذاشتن قوانین سخت‌گیرانه و خودکار از روز اول، کاری کنید که رعایت کیفیت کد برای برنامه‌نویس‌ها سریع، ارزان و بی‌دردسر شود.\n\n⚖️ جمع‌بندی در یک خط:\nبرای نرم‌افزارهای موقتی و یک‌بارمصرف، کیفیت کد اصلاً مهم نیست؛ برای سیستم‌های ماندگار، به شدت حیاتی است؛ و با ابزارهای درست، داشتن کیفیت بالا دیگر نیازی نیست گران و زمان‌بر باشد&#33;\n﻿\n📺 تماشای ویدیوی کامل در یوتیوب:\nHttps://youtu.be/bU5gDVyu_28\n\n@devefun",
-    "text_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09FA496.png')\"><b>🤖</b></i> <b>آیا در دوران هوش مصنوعی، «کیفیت کد» هنوز هم مهم است؟</b><br/><br/>با آمدن ابزارهای کدنویسی هوش مصنوعی، این سوال پیش آمده که آیا دیگر نیازی به نوشتن کدهای تمیز و اصولی داریم؟ <b>مکس کانـات-الکساندر</b> در این سخنرانی جذاب، جواب بسیار دقیقی به این بحث می‌دهد: <b>بستگی دارد چه نوع نرم‌افزاری می‌سازید&#33;</b><br/><br/><blockquote expandable><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F948D.png')\"><b>🔍</b></i> <b>اصلاً چرا کیفیت کد مهم است؟</b><br/>تمام ابزارها و قوانین کیفیت کد، فقط برای دو هدف به وجود آمده‌اند:<br/>۱. بفهمیم سیستم واقعاً چطور کار می‌کند.<br/>۲. بتوانیم بدون خرابکاری و دردسر، در آینده آن را تغییر دهیم.<br/><br/>هر بار که کدی را به شکلی نامفهوم تغییر می‌دهیم، کار را برای تغییرات بعدی سخت‌تر می‌کنیم؛ چرخه‌ای که در نهایت سیستم‌های بزرگ را قفل می‌کند. اما هوش مصنوعی در حال تغییر بازی و ایجاد یک دسته‌بندی جدید است:<br/><br/><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9791.png')\"><b>🗑️</b></i> <b>۱. نرم‌افزارهای یک‌بارمصرف (Disposable Software)</b><br/>هوش مصنوعی باعث شده ساختن نرم‌افزارهای کوچک و موقتی هزاران برابر بیشتر شود. نرم‌افزارهایی که:<br/><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94B9.png')\"><b>🔹</b></i> فقط چند نفر محدود از آن‌ها استفاده می‌کنند (مثل یک برنامه شخصی برای برنامه‌ریزی یک مهمانی).<br/><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94B9.png')\"><b>🔹</b></i> اگر خراب شوند، فاجعه‌ای رخ نمی‌دهد.<br/><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94B9.png')\"><b>🔹</b></i> جایگزین کردن و از نو ساختن آن‌ها با هوش مصنوعی فقط چند ساعت طول می‌کشد.<br/><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9188.png')\"><b>👈</b></i> <b>نتیجه:</b> در این نرم‌افزارها، <b>کیفیت کد هیچ اهمیتی ندارد&#33;</b> کد را بزنید، کارتان که راه افتاد، دورش بیندازید.<br/><br/><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F8FB0.png')\"><b>🏰</b></i> <b>۲. نرم‌افزارهای ماندگار (Durable Software)</b><br/>سیستم‌های بزرگی که سال‌ها قرار است کار کنند، میلیون‌ها کاربر به آن‌ها وابسته‌اند و خرابی آن‌ها فاجعه‌بار است.<br/><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9188.png')\"><b>👈</b></i> <b>نتیجه:</b> این نرم‌افزارها از بین نمی‌روند (بلکه با کمک هوش مصنوعی بیشتر هم می‌شوند) و در آن‌ها <b>کیفیت کد و ساختار درست، حیاتی‌تر از همیشه است.</b><br/><br/><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F92A1.png')\"><b>💡</b></i> <b>راهکار طلایی برای تیم‌های فنی:</b><br/>به جای بحث‌های بی‌پایان درباره کیفیت کد، دو کار انجام دهید:<br/><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/31E283A3.png')\"><b>1️⃣</b></i> <b>بخش‌های یک‌بارمصرف را ایزوله کنید:</b> محیط‌های جداگانه‌ای بسازید که به داده‌های حساس وصل نیستند تا افراد بتوانند بدون نگرانی، ابزارهای موقتی و سریع خودشان را با هوش مصنوعی بسازند.<br/><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/32E283A3.png')\"><b>2️⃣</b></i> <b>هزینه باکیفیت نوشتن را کم کنید:</b> با استانداردسازی ابزارها، خودکار کردن تست‌ها و گذاشتن قوانین سخت‌گیرانه و خودکار از روز اول، کاری کنید که رعایت کیفیت کد برای برنامه‌نویس‌ها سریع، ارزان و بی‌دردسر شود.<br/><br/><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29A96.png')\"><b>⚖️</b></i> <b>جمع‌بندی در یک خط:</b><br/>برای نرم‌افزارهای موقتی و یک‌بارمصرف، کیفیت کد اصلاً مهم نیست؛ برای سیستم‌های ماندگار، به شدت حیاتی است؛ و با ابزارهای درست، داشتن کیفیت بالا دیگر نیازی نیست گران و زمان‌بر باشد&#33;<br/>﻿</blockquote><br/><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F93BA.png')\"><b>📺</b></i> تماشای ویدیوی کامل در یوتیوب:<br/><a href=\"https://youtu.be/bU5gDVyu_28\" target=\"_blank\" rel=\"noopener\">Https://youtu.be/bU5gDVyu_28</a><br/><br/><a href=\"https://t.me/devefun\" target=\"_blank\">@devefun</a>",
-    "is_edited": false,
-    "views": 2510,
-    "views_raw": "2.51K",
-    "forward": {
-      "forwarded": false,
-      "from": null,
-      "from_url": null,
-      "date": null,
-      "date_unix": null
-    },
-    "reply": {
-      "is_reply": false,
-      "to_url": null,
-      "to_text": null
-    },
-    "pinned": false,
-    "media": {
-      "has_media": true,
-      "type": "photo",
-      "items": [
-        {
-          "type": "photo",
-          "post_id": "devefun/4828",
-          "url": "https://cdn4.telesco.pe/file/jehd6MiJpjpZkA0611-JuYn43yA3jqpcPv5IyWy2tfwnz7baQpD47pkIAj4ZNJQCsY-T7jWRCs1MRipjtcPKsNfks1tQwvznhq2cNqfohLit8Xd-iUDRkOyYgj6JBGGPsP8DAbR4aw--RD0tnBuqMSW4m_iEQlV-eA7035sOPyqAg2Sd62yCdVL6XziCdfjSiQ6ap6cggxYqWBRPefNP48uDIJlmHDMOX2NhXqx37kwfKfkY6vg3soEjMP6eA_UNTEUnoCTXsWXSK_I32WodQNzxNfBWqq0EhwHU2DoZmpl5j9TMW9Zhxk6WEjN4x1_I0phj1Z2f7ZZTeXpw_5M8ug.jpg",
-          "full_url": "https://cdn4.telesco.pe/file/jehd6MiJpjpZkA0611-JuYn43yA3jqpcPv5IyWy2tfwnz7baQpD47pkIAj4ZNJQCsY-T7jWRCs1MRipjtcPKsNfks1tQwvznhq2cNqfohLit8Xd-iUDRkOyYgj6JBGGPsP8DAbR4aw--RD0tnBuqMSW4m_iEQlV-eA7035sOPyqAg2Sd62yCdVL6XziCdfjSiQ6ap6cggxYqWBRPefNP48uDIJlmHDMOX2NhXqx37kwfKfkY6vg3soEjMP6eA_UNTEUnoCTXsWXSK_I32WodQNzxNfBWqq0EhwHU2DoZmpl5j9TMW9Zhxk6WEjN4x1_I0phj1Z2f7ZZTeXpw_5M8ug.jpg",
-          "thumbnail": null,
-          "local_path": "channels/devefun/media/photo/devefun_4828_0.jpg",
-          "raw_url": "https://raw.githubusercontent.com/FutureCodeSystems/telscraper/main/channels/devefun/media/photo/devefun_4828_0.jpg",
-          "size_bytes": 11549
-        }
-      ]
-    },
-    "poll": {
-      "has_poll": false,
-      "question": null,
-      "options": [],
-      "total_votes": null,
-      "is_anonymous": null,
-      "is_closed": false
-    },
-    "buttons": [],
-    "hashtags": [
-      "ffffff",
-      "d7e3ec",
-      "33"
-    ],
-    "mentions": [
-      "devefun"
-    ],
-    "links": [
-      "https://youtu.be/bU5gDVyu_28"
-    ],
-    "emoji": [
-      "🤖",
-      "🔍",
-      "️",
-      "🔹",
-      "👈",
-      "🏰",
-      "💡",
-      "📺",
-      "👍"
     ],
     "reactions": [],
     "type": "photo"
