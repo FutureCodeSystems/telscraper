@@ -1,6 +1,507 @@
 [
   {
     "index": 1,
+    "post_url": "https://t.me/netblocks/1592",
+    "post_id": "netblocks/1592",
+    "date": "2026-12-15T21:39:57+00:00",
+    "date_unix": 1797370797,
+    "edit_date": null,
+    "edit_date_unix": null,
+    "author": null,
+    "author_url": null,
+    "text": "⚠️ Confirmed: Metrics show a major disruption to internet connectivity on Tigo (formerly Movistar) in #Colombia, with connectivity falling to 15% of ordinary levels. The incident is the second major outage to affect the network this month.",
+    "text_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29AA0.png')\"><b>⚠️</b></i> Confirmed: Metrics show a major disruption to internet connectivity on Tigo (formerly Movistar) in <a href=\"?q=%23Colombia\">#Colombia</a>, with connectivity falling to 15% of ordinary levels. The incident is the second major outage to affect the network this month.",
+    "is_edited": false,
+    "views": 11000,
+    "views_raw": "11K",
+    "forward": {
+      "forwarded": false,
+      "from": null,
+      "from_url": null,
+      "date": null,
+      "date_unix": null
+    },
+    "reply": {
+      "is_reply": false,
+      "to_url": null,
+      "to_text": null
+    },
+    "pinned": false,
+    "media": {
+      "has_media": true,
+      "type": "album",
+      "items": [
+        {
+          "type": "photo",
+          "post_id": "netblocks/1592",
+          "url": "https://cdn4.telesco.pe/file/JkbiaXvRRPPmgOSEOGbe9AK8t8ZxSe5srdZyOkuSe8gCLHnjAgxG3kVojGsz9d57QuZeN9y9wj8SKhqoowDmDOEs9D1XqUS67RnbHSGxzeQR5jJr0wLeVTWb98dNJ35Mh8ypP0VEVv27PywMsiVvb1WJSm7SkC4mVVNkk_uSPSN41asGuwtBmmnfu_2lOtmwAWitq8QDV4cTvtPpmuK98dnmZWYBwjly8bvDz9YeQNoFwv5BIVNrruff4DGaYC2y3nKOxW6N51i39ZCKhWalh_AuvC-3T9z6MG6pBq3bPM6amZJus6gSmrkVI0iCzTONPJ0kqqWlmOvj_h48-697xQ.jpg",
+          "full_url": "https://cdn4.telesco.pe/file/JkbiaXvRRPPmgOSEOGbe9AK8t8ZxSe5srdZyOkuSe8gCLHnjAgxG3kVojGsz9d57QuZeN9y9wj8SKhqoowDmDOEs9D1XqUS67RnbHSGxzeQR5jJr0wLeVTWb98dNJ35Mh8ypP0VEVv27PywMsiVvb1WJSm7SkC4mVVNkk_uSPSN41asGuwtBmmnfu_2lOtmwAWitq8QDV4cTvtPpmuK98dnmZWYBwjly8bvDz9YeQNoFwv5BIVNrruff4DGaYC2y3nKOxW6N51i39ZCKhWalh_AuvC-3T9z6MG6pBq3bPM6amZJus6gSmrkVI0iCzTONPJ0kqqWlmOvj_h48-697xQ.jpg",
+          "thumbnail": null,
+          "local_path": "channels/netblocks/media/photo/netblocks_1592_0.jpg",
+          "raw_url": "https://raw.githubusercontent.com/FutureCodeSystems/telscraper/main/channels/netblocks/media/photo/netblocks_1592_0.jpg",
+          "size_bytes": 4605
+        },
+        {
+          "type": "photo",
+          "post_id": "netblocks/1592",
+          "url": "https://cdn4.telesco.pe/file/WULG_W4wSMph3haIQGW7G2Y2npUgQ7Cpodo9UGw6AzEvOgV6z6pgPcPN-lri-qydA6Fz8iB6JsK_GPhpNq_WMOtxdT9o02R6RnV2lGCqds7gFSDsXeQNKVh_9PW15NjD59R6FfVjUNrQLuuQTTKy9iMMTNQEEtRfXIxZNMHUab9OLHbatm-pMdHhTTl88aKZW4tPVfqHX-mRCBLEYllMuM1hXkMwaxcIEiwoOC4vbju40fVShuNDrZKJuMwMHvm9cuph8p0Z_HBOvCUBab17q6MmgHEpAXB9_nuMlJ-I9RLMdNWnj-51CqWFgxPoGF7BaFOXmDfRRqOphzRUD0zE7A.jpg",
+          "full_url": "https://cdn4.telesco.pe/file/WULG_W4wSMph3haIQGW7G2Y2npUgQ7Cpodo9UGw6AzEvOgV6z6pgPcPN-lri-qydA6Fz8iB6JsK_GPhpNq_WMOtxdT9o02R6RnV2lGCqds7gFSDsXeQNKVh_9PW15NjD59R6FfVjUNrQLuuQTTKy9iMMTNQEEtRfXIxZNMHUab9OLHbatm-pMdHhTTl88aKZW4tPVfqHX-mRCBLEYllMuM1hXkMwaxcIEiwoOC4vbju40fVShuNDrZKJuMwMHvm9cuph8p0Z_HBOvCUBab17q6MmgHEpAXB9_nuMlJ-I9RLMdNWnj-51CqWFgxPoGF7BaFOXmDfRRqOphzRUD0zE7A.jpg",
+          "thumbnail": null,
+          "local_path": "channels/netblocks/media/photo/netblocks_1592_1.jpg",
+          "raw_url": "https://raw.githubusercontent.com/FutureCodeSystems/telscraper/main/channels/netblocks/media/photo/netblocks_1592_1.jpg",
+          "size_bytes": 36190
+        }
+      ]
+    },
+    "poll": {
+      "has_poll": false,
+      "question": null,
+      "options": [],
+      "total_votes": null,
+      "is_anonymous": null,
+      "is_closed": false
+    },
+    "buttons": [],
+    "hashtags": [
+      "ffffff",
+      "d7e3ec",
+      "Colombia"
+    ],
+    "mentions": [],
+    "links": [],
+    "emoji": [
+      "️",
+      "🤔",
+      "🤬",
+      "😁",
+      "😢",
+      "👍",
+      "🎉",
+      "🔥",
+      "🤯"
+    ],
+    "reactions": [],
+    "type": "album"
+  },
+  {
+    "index": 2,
+    "post_url": "https://t.me/netblocks/1591",
+    "post_id": "netblocks/1591",
+    "date": "2026-12-12T22:54:53+00:00",
+    "date_unix": 1797116093,
+    "edit_date": null,
+    "edit_date_unix": null,
+    "author": null,
+    "author_url": null,
+    "text": "ℹ️ ICYMI: Internet connectivity was disrupted in #Kazakhstan&#39;s Pavlodar region earlier today after a burst heating pipe flooded Kazakhtelecom&#39;s server room per the operator, damaging infrastructure and sending thousands offline",
+    "text_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E284B9.png')\"><b>ℹ️</b></i> ICYMI: Internet connectivity was disrupted in <a href=\"?q=%23Kazakhstan\">#Kazakhstan</a>&#39;s Pavlodar region earlier today after a burst heating pipe flooded Kazakhtelecom&#39;s server room per the operator, damaging infrastructure and sending thousands offline",
+    "is_edited": false,
+    "views": 12600,
+    "views_raw": "12.6K",
+    "forward": {
+      "forwarded": false,
+      "from": null,
+      "from_url": null,
+      "date": null,
+      "date_unix": null
+    },
+    "reply": {
+      "is_reply": false,
+      "to_url": null,
+      "to_text": null
+    },
+    "pinned": false,
+    "media": {
+      "has_media": true,
+      "type": "album",
+      "items": [
+        {
+          "type": "photo",
+          "post_id": "netblocks/1591",
+          "url": "https://cdn4.telesco.pe/file/JkbiaXvRRPPmgOSEOGbe9AK8t8ZxSe5srdZyOkuSe8gCLHnjAgxG3kVojGsz9d57QuZeN9y9wj8SKhqoowDmDOEs9D1XqUS67RnbHSGxzeQR5jJr0wLeVTWb98dNJ35Mh8ypP0VEVv27PywMsiVvb1WJSm7SkC4mVVNkk_uSPSN41asGuwtBmmnfu_2lOtmwAWitq8QDV4cTvtPpmuK98dnmZWYBwjly8bvDz9YeQNoFwv5BIVNrruff4DGaYC2y3nKOxW6N51i39ZCKhWalh_AuvC-3T9z6MG6pBq3bPM6amZJus6gSmrkVI0iCzTONPJ0kqqWlmOvj_h48-697xQ.jpg",
+          "full_url": "https://cdn4.telesco.pe/file/JkbiaXvRRPPmgOSEOGbe9AK8t8ZxSe5srdZyOkuSe8gCLHnjAgxG3kVojGsz9d57QuZeN9y9wj8SKhqoowDmDOEs9D1XqUS67RnbHSGxzeQR5jJr0wLeVTWb98dNJ35Mh8ypP0VEVv27PywMsiVvb1WJSm7SkC4mVVNkk_uSPSN41asGuwtBmmnfu_2lOtmwAWitq8QDV4cTvtPpmuK98dnmZWYBwjly8bvDz9YeQNoFwv5BIVNrruff4DGaYC2y3nKOxW6N51i39ZCKhWalh_AuvC-3T9z6MG6pBq3bPM6amZJus6gSmrkVI0iCzTONPJ0kqqWlmOvj_h48-697xQ.jpg",
+          "thumbnail": null,
+          "local_path": "channels/netblocks/media/photo/netblocks_1591_0.jpg",
+          "raw_url": "https://raw.githubusercontent.com/FutureCodeSystems/telscraper/main/channels/netblocks/media/photo/netblocks_1591_0.jpg",
+          "size_bytes": 4605
+        },
+        {
+          "type": "photo",
+          "post_id": "netblocks/1591",
+          "url": "https://cdn4.telesco.pe/file/SWUtLKYNwHKCOb11dSpYPqdM9wudfIHVR2g9QijJfZ8Li50Db47bRVsLEV0kGZUobGz5EtxrxfNKyiL-ZDsQGed5dZXYYXSsUYKC-tYPsRW9yIopdigjIDVxhbHdiZBSgCU6yToJnts7Qp2ls0Ew79e31CJa-eJy5_2R5rAIfkYbKJ8OJJlOzsLMpjOn8iyU2w0XWmqSsjq1K3lORe9bW92zvCNoafjEuDzVZfPsoObziLWCG5pCa6xtOuCOdI0k7oIjq55roNVHW7IhBm112zjw5s5ybuj0wAFH1sUq3ROaPmz0m9Z6aovpEcCQE6hnxYcHB8Jiix140UoLK1aixQ.jpg",
+          "full_url": "https://cdn4.telesco.pe/file/SWUtLKYNwHKCOb11dSpYPqdM9wudfIHVR2g9QijJfZ8Li50Db47bRVsLEV0kGZUobGz5EtxrxfNKyiL-ZDsQGed5dZXYYXSsUYKC-tYPsRW9yIopdigjIDVxhbHdiZBSgCU6yToJnts7Qp2ls0Ew79e31CJa-eJy5_2R5rAIfkYbKJ8OJJlOzsLMpjOn8iyU2w0XWmqSsjq1K3lORe9bW92zvCNoafjEuDzVZfPsoObziLWCG5pCa6xtOuCOdI0k7oIjq55roNVHW7IhBm112zjw5s5ybuj0wAFH1sUq3ROaPmz0m9Z6aovpEcCQE6hnxYcHB8Jiix140UoLK1aixQ.jpg",
+          "thumbnail": null,
+          "local_path": "channels/netblocks/media/photo/netblocks_1591_1.jpg",
+          "raw_url": "https://raw.githubusercontent.com/FutureCodeSystems/telscraper/main/channels/netblocks/media/photo/netblocks_1591_1.jpg",
+          "size_bytes": 33995
+        }
+      ]
+    },
+    "poll": {
+      "has_poll": false,
+      "question": null,
+      "options": [],
+      "total_votes": null,
+      "is_anonymous": null,
+      "is_closed": false
+    },
+    "buttons": [],
+    "hashtags": [
+      "ffffff",
+      "d7e3ec",
+      "Kazakhstan",
+      "39"
+    ],
+    "mentions": [],
+    "links": [],
+    "emoji": [
+      "️",
+      "😁",
+      "🤔",
+      "😢",
+      "🤯",
+      "👎",
+      "🔥",
+      "🤬"
+    ],
+    "reactions": [],
+    "type": "album"
+  },
+  {
+    "index": 3,
+    "post_url": "https://t.me/netblocks/1590",
+    "post_id": "netblocks/1590",
+    "date": "2026-12-09T12:43:16+00:00",
+    "date_unix": 1796820196,
+    "edit_date": null,
+    "edit_date_unix": null,
+    "author": null,
+    "author_url": null,
+    "text": "⚠️ Confirmed: Metrics show a major disruption to internet connectivity in #Paraguay falling to 13% of ordinary levels amid power outages during severe storms, with capital Asunción heavily affected; incident ongoing despite partial recovery.",
+    "text_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29AA0.png')\"><b>⚠️</b></i> Confirmed: Metrics show a major disruption to internet connectivity in <a href=\"?q=%23Paraguay\">#Paraguay</a> falling to 13% of ordinary levels amid power outages during severe storms, with capital Asunción heavily affected; incident ongoing despite partial recovery.",
+    "is_edited": false,
+    "views": 15800,
+    "views_raw": "15.8K",
+    "forward": {
+      "forwarded": false,
+      "from": null,
+      "from_url": null,
+      "date": null,
+      "date_unix": null
+    },
+    "reply": {
+      "is_reply": false,
+      "to_url": null,
+      "to_text": null
+    },
+    "pinned": false,
+    "media": {
+      "has_media": true,
+      "type": "album",
+      "items": [
+        {
+          "type": "photo",
+          "post_id": "netblocks/1590",
+          "url": "https://cdn4.telesco.pe/file/JkbiaXvRRPPmgOSEOGbe9AK8t8ZxSe5srdZyOkuSe8gCLHnjAgxG3kVojGsz9d57QuZeN9y9wj8SKhqoowDmDOEs9D1XqUS67RnbHSGxzeQR5jJr0wLeVTWb98dNJ35Mh8ypP0VEVv27PywMsiVvb1WJSm7SkC4mVVNkk_uSPSN41asGuwtBmmnfu_2lOtmwAWitq8QDV4cTvtPpmuK98dnmZWYBwjly8bvDz9YeQNoFwv5BIVNrruff4DGaYC2y3nKOxW6N51i39ZCKhWalh_AuvC-3T9z6MG6pBq3bPM6amZJus6gSmrkVI0iCzTONPJ0kqqWlmOvj_h48-697xQ.jpg",
+          "full_url": "https://cdn4.telesco.pe/file/JkbiaXvRRPPmgOSEOGbe9AK8t8ZxSe5srdZyOkuSe8gCLHnjAgxG3kVojGsz9d57QuZeN9y9wj8SKhqoowDmDOEs9D1XqUS67RnbHSGxzeQR5jJr0wLeVTWb98dNJ35Mh8ypP0VEVv27PywMsiVvb1WJSm7SkC4mVVNkk_uSPSN41asGuwtBmmnfu_2lOtmwAWitq8QDV4cTvtPpmuK98dnmZWYBwjly8bvDz9YeQNoFwv5BIVNrruff4DGaYC2y3nKOxW6N51i39ZCKhWalh_AuvC-3T9z6MG6pBq3bPM6amZJus6gSmrkVI0iCzTONPJ0kqqWlmOvj_h48-697xQ.jpg",
+          "thumbnail": null,
+          "local_path": "channels/netblocks/media/photo/netblocks_1590_0.jpg",
+          "raw_url": "https://raw.githubusercontent.com/FutureCodeSystems/telscraper/main/channels/netblocks/media/photo/netblocks_1590_0.jpg",
+          "size_bytes": 4605
+        },
+        {
+          "type": "photo",
+          "post_id": "netblocks/1590",
+          "url": "https://cdn4.telesco.pe/file/DWcPw6eCFHIbRUPWu3EPzPuxOnlesiynutF6kBpahrjOKzRHrr9Kod1GY4U95l1Rf27Nfm8e-SnK9MrTdZRDnOlv-iovI1HfbLZtjar9cX1DH3PDX6h_EPRp3cLC_i78bzS5N284fcyAYlWnrYisNPGgrLe4a0cKz0S5b4IwEn1LfJq82CDOfhkR5UzfvphtX-aZW0LTkrWvLQnO7iILmVh0IfRKw31Umeycf8yIWOJ7x4Mt2j4TeEot3eJLZc-2tyDuaV4tsLLgl3_7Ky-zCfQQ4ZZ8gybWQNubY-xPBwff-k1jzf_eNKih8okX1Q9EhjWYUEzw54o5p3pBeNnDpw.jpg",
+          "full_url": "https://cdn4.telesco.pe/file/DWcPw6eCFHIbRUPWu3EPzPuxOnlesiynutF6kBpahrjOKzRHrr9Kod1GY4U95l1Rf27Nfm8e-SnK9MrTdZRDnOlv-iovI1HfbLZtjar9cX1DH3PDX6h_EPRp3cLC_i78bzS5N284fcyAYlWnrYisNPGgrLe4a0cKz0S5b4IwEn1LfJq82CDOfhkR5UzfvphtX-aZW0LTkrWvLQnO7iILmVh0IfRKw31Umeycf8yIWOJ7x4Mt2j4TeEot3eJLZc-2tyDuaV4tsLLgl3_7Ky-zCfQQ4ZZ8gybWQNubY-xPBwff-k1jzf_eNKih8okX1Q9EhjWYUEzw54o5p3pBeNnDpw.jpg",
+          "thumbnail": null,
+          "local_path": "channels/netblocks/media/photo/netblocks_1590_1.jpg",
+          "raw_url": "https://raw.githubusercontent.com/FutureCodeSystems/telscraper/main/channels/netblocks/media/photo/netblocks_1590_1.jpg",
+          "size_bytes": 32215
+        }
+      ]
+    },
+    "poll": {
+      "has_poll": false,
+      "question": null,
+      "options": [],
+      "total_votes": null,
+      "is_anonymous": null,
+      "is_closed": false
+    },
+    "buttons": [],
+    "hashtags": [
+      "ffffff",
+      "d7e3ec",
+      "Paraguay"
+    ],
+    "mentions": [],
+    "links": [],
+    "emoji": [
+      "️",
+      "😱",
+      "😢",
+      "🔥",
+      "🤯",
+      "👍",
+      "🤬",
+      "🎉"
+    ],
+    "reactions": [],
+    "type": "album"
+  },
+  {
+    "index": 4,
+    "post_url": "https://t.me/netblocks/1589",
+    "post_id": "netblocks/1589",
+    "date": "2026-11-23T18:32:25+00:00",
+    "date_unix": 1795458745,
+    "edit_date": null,
+    "edit_date_unix": null,
+    "author": null,
+    "author_url": null,
+    "text": "⚠️ Confirmed: Metrics show a significant decline in internet connectivity in Côte d&#39;Ivoire with high impact to Abidjan, corresponding to power outages after an incident on the power grid per the Ivorian Electricity Company (CIE)",
+    "text_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29AA0.png')\"><b>⚠️</b></i> Confirmed: Metrics show a significant decline in internet connectivity in Côte d&#39;Ivoire with high impact to Abidjan, corresponding to power outages after an incident on the power grid per the Ivorian Electricity Company (CIE)",
+    "is_edited": false,
+    "views": 19700,
+    "views_raw": "19.7K",
+    "forward": {
+      "forwarded": false,
+      "from": null,
+      "from_url": null,
+      "date": null,
+      "date_unix": null
+    },
+    "reply": {
+      "is_reply": false,
+      "to_url": null,
+      "to_text": null
+    },
+    "pinned": false,
+    "media": {
+      "has_media": true,
+      "type": "album",
+      "items": [
+        {
+          "type": "photo",
+          "post_id": "netblocks/1589",
+          "url": "https://cdn4.telesco.pe/file/JkbiaXvRRPPmgOSEOGbe9AK8t8ZxSe5srdZyOkuSe8gCLHnjAgxG3kVojGsz9d57QuZeN9y9wj8SKhqoowDmDOEs9D1XqUS67RnbHSGxzeQR5jJr0wLeVTWb98dNJ35Mh8ypP0VEVv27PywMsiVvb1WJSm7SkC4mVVNkk_uSPSN41asGuwtBmmnfu_2lOtmwAWitq8QDV4cTvtPpmuK98dnmZWYBwjly8bvDz9YeQNoFwv5BIVNrruff4DGaYC2y3nKOxW6N51i39ZCKhWalh_AuvC-3T9z6MG6pBq3bPM6amZJus6gSmrkVI0iCzTONPJ0kqqWlmOvj_h48-697xQ.jpg",
+          "full_url": "https://cdn4.telesco.pe/file/JkbiaXvRRPPmgOSEOGbe9AK8t8ZxSe5srdZyOkuSe8gCLHnjAgxG3kVojGsz9d57QuZeN9y9wj8SKhqoowDmDOEs9D1XqUS67RnbHSGxzeQR5jJr0wLeVTWb98dNJ35Mh8ypP0VEVv27PywMsiVvb1WJSm7SkC4mVVNkk_uSPSN41asGuwtBmmnfu_2lOtmwAWitq8QDV4cTvtPpmuK98dnmZWYBwjly8bvDz9YeQNoFwv5BIVNrruff4DGaYC2y3nKOxW6N51i39ZCKhWalh_AuvC-3T9z6MG6pBq3bPM6amZJus6gSmrkVI0iCzTONPJ0kqqWlmOvj_h48-697xQ.jpg",
+          "thumbnail": null,
+          "local_path": "channels/netblocks/media/photo/netblocks_1589_0.jpg",
+          "raw_url": "https://raw.githubusercontent.com/FutureCodeSystems/telscraper/main/channels/netblocks/media/photo/netblocks_1589_0.jpg",
+          "size_bytes": 4605
+        },
+        {
+          "type": "photo",
+          "post_id": "netblocks/1589",
+          "url": "https://cdn4.telesco.pe/file/XKt_iAw-Qy_4HDZqECt5XgOrtmKHiINz46H9HunXlvpFt_Ivdbjh5RZyLU1nSSU_LO9U-f_-BeKeHvQnpc40qJoWyxNBWt1gJTZ4WddFZIbImu0ZEtEH3rj68oNeJTbwMiHWqBwTjDmd1pqj0KG8E6yIuE9EhR_Xo2e8nCe6N7YUc52dD9LfkqCkgYSwQyvztaqJ6NQSbFyl386ScstPNOmSJ9m7d49FxdHJWz5yCF7TJPZa7P7vU9X80L4d81e8mJNnDlaPLirKQLQyJZnG7FYG8JExmnRQ3iFjApYc3sXKm2S0Sil_9Q2tkC8L7l2JbyHNNT7bhHDiBMrTD3u9BQ.jpg",
+          "full_url": "https://cdn4.telesco.pe/file/XKt_iAw-Qy_4HDZqECt5XgOrtmKHiINz46H9HunXlvpFt_Ivdbjh5RZyLU1nSSU_LO9U-f_-BeKeHvQnpc40qJoWyxNBWt1gJTZ4WddFZIbImu0ZEtEH3rj68oNeJTbwMiHWqBwTjDmd1pqj0KG8E6yIuE9EhR_Xo2e8nCe6N7YUc52dD9LfkqCkgYSwQyvztaqJ6NQSbFyl386ScstPNOmSJ9m7d49FxdHJWz5yCF7TJPZa7P7vU9X80L4d81e8mJNnDlaPLirKQLQyJZnG7FYG8JExmnRQ3iFjApYc3sXKm2S0Sil_9Q2tkC8L7l2JbyHNNT7bhHDiBMrTD3u9BQ.jpg",
+          "thumbnail": null,
+          "local_path": "channels/netblocks/media/photo/netblocks_1589_1.jpg",
+          "raw_url": "https://raw.githubusercontent.com/FutureCodeSystems/telscraper/main/channels/netblocks/media/photo/netblocks_1589_1.jpg",
+          "size_bytes": 35022
+        }
+      ]
+    },
+    "poll": {
+      "has_poll": false,
+      "question": null,
+      "options": [],
+      "total_votes": null,
+      "is_anonymous": null,
+      "is_closed": false
+    },
+    "buttons": [],
+    "hashtags": [
+      "ffffff",
+      "d7e3ec",
+      "39"
+    ],
+    "mentions": [],
+    "links": [],
+    "emoji": [
+      "️",
+      "😢",
+      "😁",
+      "🤯",
+      "🤬",
+      "👏",
+      "🤔",
+      "😱",
+      "🔥"
+    ],
+    "reactions": [],
+    "type": "album"
+  },
+  {
+    "index": 5,
+    "post_url": "https://t.me/netblocks/1588",
+    "post_id": "netblocks/1588",
+    "date": "2026-11-21T18:16:56+00:00",
+    "date_unix": 1795285016,
+    "edit_date": null,
+    "edit_date_unix": null,
+    "author": null,
+    "author_url": null,
+    "text": "⚠️ Confirmed: Metrics show a loss of connectivity at free speech hosting provider 1984 in #Iceland, known for hosting independent media and activists. The incident comes as the company shuts down its services amid what it describes as a \"sophisticated and severe cyberattack\".",
+    "text_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29AA0.png')\"><b>⚠️</b></i> Confirmed: Metrics show a loss of connectivity at free speech hosting provider 1984 in <a href=\"?q=%23Iceland\">#Iceland</a>, known for hosting independent media and activists. The incident comes as the company shuts down its services amid what it describes as a &quot;sophisticated and severe cyberattack&quot;.",
+    "is_edited": false,
+    "views": 20100,
+    "views_raw": "20.1K",
+    "forward": {
+      "forwarded": false,
+      "from": null,
+      "from_url": null,
+      "date": null,
+      "date_unix": null
+    },
+    "reply": {
+      "is_reply": false,
+      "to_url": null,
+      "to_text": null
+    },
+    "pinned": false,
+    "media": {
+      "has_media": true,
+      "type": "album",
+      "items": [
+        {
+          "type": "photo",
+          "post_id": "netblocks/1588",
+          "url": "https://cdn4.telesco.pe/file/JkbiaXvRRPPmgOSEOGbe9AK8t8ZxSe5srdZyOkuSe8gCLHnjAgxG3kVojGsz9d57QuZeN9y9wj8SKhqoowDmDOEs9D1XqUS67RnbHSGxzeQR5jJr0wLeVTWb98dNJ35Mh8ypP0VEVv27PywMsiVvb1WJSm7SkC4mVVNkk_uSPSN41asGuwtBmmnfu_2lOtmwAWitq8QDV4cTvtPpmuK98dnmZWYBwjly8bvDz9YeQNoFwv5BIVNrruff4DGaYC2y3nKOxW6N51i39ZCKhWalh_AuvC-3T9z6MG6pBq3bPM6amZJus6gSmrkVI0iCzTONPJ0kqqWlmOvj_h48-697xQ.jpg",
+          "full_url": "https://cdn4.telesco.pe/file/JkbiaXvRRPPmgOSEOGbe9AK8t8ZxSe5srdZyOkuSe8gCLHnjAgxG3kVojGsz9d57QuZeN9y9wj8SKhqoowDmDOEs9D1XqUS67RnbHSGxzeQR5jJr0wLeVTWb98dNJ35Mh8ypP0VEVv27PywMsiVvb1WJSm7SkC4mVVNkk_uSPSN41asGuwtBmmnfu_2lOtmwAWitq8QDV4cTvtPpmuK98dnmZWYBwjly8bvDz9YeQNoFwv5BIVNrruff4DGaYC2y3nKOxW6N51i39ZCKhWalh_AuvC-3T9z6MG6pBq3bPM6amZJus6gSmrkVI0iCzTONPJ0kqqWlmOvj_h48-697xQ.jpg",
+          "thumbnail": null,
+          "local_path": "channels/netblocks/media/photo/netblocks_1588_0.jpg",
+          "raw_url": "https://raw.githubusercontent.com/FutureCodeSystems/telscraper/main/channels/netblocks/media/photo/netblocks_1588_0.jpg",
+          "size_bytes": 4605
+        },
+        {
+          "type": "photo",
+          "post_id": "netblocks/1588",
+          "url": "https://cdn4.telesco.pe/file/seKen5LJc32LBzqRrA8Ftx1v-5gyCaV0MLUFOLmxvsDtYiZOlfQOLznarIWWG73QIVI8P7z6oE4BnYQoJ-wVS94S5ToJ6umT6KYcnuFjw-pc_LgrLA2WVtWEMcnhhHHYBhS8pQJuDEH9ad0inzNBqwU4SoimMO1Ll0Cq7aGV_5xhxsLo2-WKX1zXM5UDDXoFnmRC21shl1tU4tlkNeCSotDy6ehNl_yEh0vKlAiRcp5qwHMsVxdgy3-5-NMlkmOH5w-c2bu9r2RhnuUWKJOrq0T1EgBcP0mKDnMLjY9mFiROkalo-ku9LecQ9s5D_cuoGzAOlKf6BuZaGLg6THn_dg.jpg",
+          "full_url": "https://cdn4.telesco.pe/file/seKen5LJc32LBzqRrA8Ftx1v-5gyCaV0MLUFOLmxvsDtYiZOlfQOLznarIWWG73QIVI8P7z6oE4BnYQoJ-wVS94S5ToJ6umT6KYcnuFjw-pc_LgrLA2WVtWEMcnhhHHYBhS8pQJuDEH9ad0inzNBqwU4SoimMO1Ll0Cq7aGV_5xhxsLo2-WKX1zXM5UDDXoFnmRC21shl1tU4tlkNeCSotDy6ehNl_yEh0vKlAiRcp5qwHMsVxdgy3-5-NMlkmOH5w-c2bu9r2RhnuUWKJOrq0T1EgBcP0mKDnMLjY9mFiROkalo-ku9LecQ9s5D_cuoGzAOlKf6BuZaGLg6THn_dg.jpg",
+          "thumbnail": null,
+          "local_path": "channels/netblocks/media/photo/netblocks_1588_1.jpg",
+          "raw_url": "https://raw.githubusercontent.com/FutureCodeSystems/telscraper/main/channels/netblocks/media/photo/netblocks_1588_1.jpg",
+          "size_bytes": 33630
+        }
+      ]
+    },
+    "poll": {
+      "has_poll": false,
+      "question": null,
+      "options": [],
+      "total_votes": null,
+      "is_anonymous": null,
+      "is_closed": false
+    },
+    "buttons": [],
+    "hashtags": [
+      "ffffff",
+      "d7e3ec",
+      "Iceland"
+    ],
+    "mentions": [],
+    "links": [],
+    "emoji": [
+      "️",
+      "😁",
+      "😢",
+      "🤔",
+      "🤬",
+      "👍",
+      "😱",
+      "🔥"
+    ],
+    "reactions": [],
+    "type": "album"
+  },
+  {
+    "index": 6,
+    "post_url": "https://t.me/netblocks/1587",
+    "post_id": "netblocks/1587",
+    "date": "2026-11-20T11:37:43+00:00",
+    "date_unix": 1795174663,
+    "edit_date": null,
+    "edit_date_unix": null,
+    "author": null,
+    "author_url": null,
+    "text": "⚠️ Confirmed: Metrics show declines in internet connectivity across much of #Ukraine. The disruptions correspond to power outages amid a wave of deadly Russian drone and missile strikes this morning, described by witnesses as one of the most powerful such attacks in recent memory",
+    "text_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29AA0.png')\"><b>⚠️</b></i> Confirmed: Metrics show declines in internet connectivity across much of <a href=\"?q=%23Ukraine\">#Ukraine</a>. The disruptions correspond to power outages amid a wave of deadly Russian drone and missile strikes this morning, described by witnesses as one of the most powerful such attacks in recent memory",
+    "is_edited": false,
+    "views": 17100,
+    "views_raw": "17.1K",
+    "forward": {
+      "forwarded": false,
+      "from": null,
+      "from_url": null,
+      "date": null,
+      "date_unix": null
+    },
+    "reply": {
+      "is_reply": false,
+      "to_url": null,
+      "to_text": null
+    },
+    "pinned": false,
+    "media": {
+      "has_media": true,
+      "type": "album",
+      "items": [
+        {
+          "type": "photo",
+          "post_id": "netblocks/1587",
+          "url": "https://cdn4.telesco.pe/file/JkbiaXvRRPPmgOSEOGbe9AK8t8ZxSe5srdZyOkuSe8gCLHnjAgxG3kVojGsz9d57QuZeN9y9wj8SKhqoowDmDOEs9D1XqUS67RnbHSGxzeQR5jJr0wLeVTWb98dNJ35Mh8ypP0VEVv27PywMsiVvb1WJSm7SkC4mVVNkk_uSPSN41asGuwtBmmnfu_2lOtmwAWitq8QDV4cTvtPpmuK98dnmZWYBwjly8bvDz9YeQNoFwv5BIVNrruff4DGaYC2y3nKOxW6N51i39ZCKhWalh_AuvC-3T9z6MG6pBq3bPM6amZJus6gSmrkVI0iCzTONPJ0kqqWlmOvj_h48-697xQ.jpg",
+          "full_url": "https://cdn4.telesco.pe/file/JkbiaXvRRPPmgOSEOGbe9AK8t8ZxSe5srdZyOkuSe8gCLHnjAgxG3kVojGsz9d57QuZeN9y9wj8SKhqoowDmDOEs9D1XqUS67RnbHSGxzeQR5jJr0wLeVTWb98dNJ35Mh8ypP0VEVv27PywMsiVvb1WJSm7SkC4mVVNkk_uSPSN41asGuwtBmmnfu_2lOtmwAWitq8QDV4cTvtPpmuK98dnmZWYBwjly8bvDz9YeQNoFwv5BIVNrruff4DGaYC2y3nKOxW6N51i39ZCKhWalh_AuvC-3T9z6MG6pBq3bPM6amZJus6gSmrkVI0iCzTONPJ0kqqWlmOvj_h48-697xQ.jpg",
+          "thumbnail": null,
+          "local_path": "channels/netblocks/media/photo/netblocks_1587_0.jpg",
+          "raw_url": "https://raw.githubusercontent.com/FutureCodeSystems/telscraper/main/channels/netblocks/media/photo/netblocks_1587_0.jpg",
+          "size_bytes": 4605
+        },
+        {
+          "type": "photo",
+          "post_id": "netblocks/1587",
+          "url": "https://cdn4.telesco.pe/file/mUVS6YNbe-g7jAJUli6oXNccqQa8cazR-tBmj8z5-4Kv3K_mZyDH0zB0R-7DvuClgIJ_J0CkZcxGpZ0Rso76QYXC3c7pUbFSJfwH34G5txIuW9766PMkZsaKSF9UXXWeFA1oKBiDgPtGBwo0EvB3Sz9_UAWihNuHAAl-Ze4VFSv9NUaPOgWVXcXg_tGreted5twEQrSXt-pBUdxY6DgfW1pkn4qriB6KU90RGMStPOTxi6KI_3SD3DzLvonYHveaYwwDhjea4_vrIK8ejR7foMY-EobKEvbTDXbAJ3We63Vrc9mYnJH7r8GekzgwfIylbsdiffHRLjgrt2eoE6POOQ.jpg",
+          "full_url": "https://cdn4.telesco.pe/file/mUVS6YNbe-g7jAJUli6oXNccqQa8cazR-tBmj8z5-4Kv3K_mZyDH0zB0R-7DvuClgIJ_J0CkZcxGpZ0Rso76QYXC3c7pUbFSJfwH34G5txIuW9766PMkZsaKSF9UXXWeFA1oKBiDgPtGBwo0EvB3Sz9_UAWihNuHAAl-Ze4VFSv9NUaPOgWVXcXg_tGreted5twEQrSXt-pBUdxY6DgfW1pkn4qriB6KU90RGMStPOTxi6KI_3SD3DzLvonYHveaYwwDhjea4_vrIK8ejR7foMY-EobKEvbTDXbAJ3We63Vrc9mYnJH7r8GekzgwfIylbsdiffHRLjgrt2eoE6POOQ.jpg",
+          "thumbnail": null,
+          "local_path": "channels/netblocks/media/photo/netblocks_1587_1.jpg",
+          "raw_url": "https://raw.githubusercontent.com/FutureCodeSystems/telscraper/main/channels/netblocks/media/photo/netblocks_1587_1.jpg",
+          "size_bytes": 51056
+        }
+      ]
+    },
+    "poll": {
+      "has_poll": false,
+      "question": null,
+      "options": [],
+      "total_votes": null,
+      "is_anonymous": null,
+      "is_closed": false
+    },
+    "buttons": [],
+    "hashtags": [
+      "ffffff",
+      "d7e3ec",
+      "Ukraine"
+    ],
+    "mentions": [],
+    "links": [],
+    "emoji": [
+      "️",
+      "😢",
+      "🤬",
+      "🔥",
+      "🤯",
+      "👍",
+      "😁",
+      "👏"
+    ],
+    "reactions": [],
+    "type": "album"
+  },
+  {
+    "index": 7,
     "post_url": "https://t.me/netblocks/1586",
     "post_id": "netblocks/1586",
     "date": "2026-11-18T17:14:39+00:00",
@@ -12,8 +513,8 @@
     "text": "⚠️ Confirmed: Network data show a decline in internet connectivity in #Pakistan resulting in slow service. The incident is consistent with a fault on the SMW5 international subsea cable system with operators now attempting to establish alternative routes.",
     "text_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29AA0.png')\"><b>⚠️</b></i> Confirmed: Network data show a decline in internet connectivity in <a href=\"?q=%23Pakistan\">#Pakistan</a> resulting in slow service. The incident is consistent with a fault on the SMW5 international subsea cable system with operators now attempting to establish alternative routes.",
     "is_edited": false,
-    "views": 6810,
-    "views_raw": "6.81K",
+    "views": 17200,
+    "views_raw": "17.2K",
     "forward": {
       "forwarded": false,
       "from": null,
@@ -34,8 +535,8 @@
         {
           "type": "photo",
           "post_id": "netblocks/1586",
-          "url": "https://cdn4.telesco.pe/file/RmW2XrnQLzHxRGdL98KKBbDd4-yyt_vX8FYVosyKPLVwY_bi4n8OI-rXg4fGLD4iahozpVzcFcb-tagku2MuLSLXUzM2lWcrVbZluEDyNu7Du7aRTPSe0pXzWrJtM2o_7UIl5JjFMvZjwme1H03yBwowl-lfD2FMxbGsyLU4EfiQ1mMudX8_GD5ryDGJd2zDaG0aXjJA1nmThGCbwhsPhooRNoexmg3lGD8MCprCkUT_BxCtKwI_mAkTeDLlqdaXXWfPqwsOxB7anidJRRoBmkk7scJZn6hSRmysWt37-mtzLuAzmYpK77D9vtstb_LaQGaoOT_ko9P0bY2oVOG4rQ.jpg",
-          "full_url": "https://cdn4.telesco.pe/file/RmW2XrnQLzHxRGdL98KKBbDd4-yyt_vX8FYVosyKPLVwY_bi4n8OI-rXg4fGLD4iahozpVzcFcb-tagku2MuLSLXUzM2lWcrVbZluEDyNu7Du7aRTPSe0pXzWrJtM2o_7UIl5JjFMvZjwme1H03yBwowl-lfD2FMxbGsyLU4EfiQ1mMudX8_GD5ryDGJd2zDaG0aXjJA1nmThGCbwhsPhooRNoexmg3lGD8MCprCkUT_BxCtKwI_mAkTeDLlqdaXXWfPqwsOxB7anidJRRoBmkk7scJZn6hSRmysWt37-mtzLuAzmYpK77D9vtstb_LaQGaoOT_ko9P0bY2oVOG4rQ.jpg",
+          "url": "https://cdn4.telesco.pe/file/JkbiaXvRRPPmgOSEOGbe9AK8t8ZxSe5srdZyOkuSe8gCLHnjAgxG3kVojGsz9d57QuZeN9y9wj8SKhqoowDmDOEs9D1XqUS67RnbHSGxzeQR5jJr0wLeVTWb98dNJ35Mh8ypP0VEVv27PywMsiVvb1WJSm7SkC4mVVNkk_uSPSN41asGuwtBmmnfu_2lOtmwAWitq8QDV4cTvtPpmuK98dnmZWYBwjly8bvDz9YeQNoFwv5BIVNrruff4DGaYC2y3nKOxW6N51i39ZCKhWalh_AuvC-3T9z6MG6pBq3bPM6amZJus6gSmrkVI0iCzTONPJ0kqqWlmOvj_h48-697xQ.jpg",
+          "full_url": "https://cdn4.telesco.pe/file/JkbiaXvRRPPmgOSEOGbe9AK8t8ZxSe5srdZyOkuSe8gCLHnjAgxG3kVojGsz9d57QuZeN9y9wj8SKhqoowDmDOEs9D1XqUS67RnbHSGxzeQR5jJr0wLeVTWb98dNJ35Mh8ypP0VEVv27PywMsiVvb1WJSm7SkC4mVVNkk_uSPSN41asGuwtBmmnfu_2lOtmwAWitq8QDV4cTvtPpmuK98dnmZWYBwjly8bvDz9YeQNoFwv5BIVNrruff4DGaYC2y3nKOxW6N51i39ZCKhWalh_AuvC-3T9z6MG6pBq3bPM6amZJus6gSmrkVI0iCzTONPJ0kqqWlmOvj_h48-697xQ.jpg",
           "thumbnail": null,
           "local_path": "channels/netblocks/media/photo/netblocks_1586_0.jpg",
           "raw_url": "https://raw.githubusercontent.com/FutureCodeSystems/telscraper/main/channels/netblocks/media/photo/netblocks_1586_0.jpg",
@@ -44,8 +545,8 @@
         {
           "type": "photo",
           "post_id": "netblocks/1586",
-          "url": "https://cdn4.telesco.pe/file/dfIeyItT3dTGZ2uPolMqAVLFKWoPfsmv-i1p_eYwC-xdbQSCSeimqXLpr4u6Ouj0KOtQEI0RfkNi7s9iymdHAI-0vGYptGxopx7by3bVQ-bAU-xiU4l8KTndTAJ0Ku9q0dIW8PJPp3FGc9c3nxEQaYaZUYxqH9APg5R4liaxeVNFNuFMhwio3HgR7fi414IHw_v0wGpRMc4rZcKqGsVrHHNrKUho7eqZ3P2DcxT2HgfwdfUbL2Ksygj3AlRRStU3uW9KSA5VDdOg4PlowmDEe4S7cfqK3_uYZBSd9pkjRb6yWXduNTFXbcHb3VT5HhaJaZf8q-QQ-1hN7Blt0NMkww.jpg",
-          "full_url": "https://cdn4.telesco.pe/file/dfIeyItT3dTGZ2uPolMqAVLFKWoPfsmv-i1p_eYwC-xdbQSCSeimqXLpr4u6Ouj0KOtQEI0RfkNi7s9iymdHAI-0vGYptGxopx7by3bVQ-bAU-xiU4l8KTndTAJ0Ku9q0dIW8PJPp3FGc9c3nxEQaYaZUYxqH9APg5R4liaxeVNFNuFMhwio3HgR7fi414IHw_v0wGpRMc4rZcKqGsVrHHNrKUho7eqZ3P2DcxT2HgfwdfUbL2Ksygj3AlRRStU3uW9KSA5VDdOg4PlowmDEe4S7cfqK3_uYZBSd9pkjRb6yWXduNTFXbcHb3VT5HhaJaZf8q-QQ-1hN7Blt0NMkww.jpg",
+          "url": "https://cdn4.telesco.pe/file/YyYKoqZpr4F_BsG1lkro_aw7Gj0DaylNn_oMux6bt8nU1wWb3xdPqf5wcOoMtdHH_Z2LSC5KhGR-D_wB6IHFS40sD_C94nRPZKdOnpq1KvLuh_puJfuFgd9BfPInbkuV92JqwTn6WVTkZdWTjgfoNlEBMTVHF5WUmI3tj1BZi7Zozo_boMeejl3fgBRgghN1jEwLPqAfsVdSwFzypNdBeswBOQWj4AnrDaMj7icclBSikOSG8FsDXhpDVwtzv5JcBMD7tdvQv1gYkTNsN4LPwE49hYYlXL9H8PlJ_UaRAzlABQDge8krcZxeOxFxohM9bEy-O5EHFA-xKCSTIVJEAQ.jpg",
+          "full_url": "https://cdn4.telesco.pe/file/YyYKoqZpr4F_BsG1lkro_aw7Gj0DaylNn_oMux6bt8nU1wWb3xdPqf5wcOoMtdHH_Z2LSC5KhGR-D_wB6IHFS40sD_C94nRPZKdOnpq1KvLuh_puJfuFgd9BfPInbkuV92JqwTn6WVTkZdWTjgfoNlEBMTVHF5WUmI3tj1BZi7Zozo_boMeejl3fgBRgghN1jEwLPqAfsVdSwFzypNdBeswBOQWj4AnrDaMj7icclBSikOSG8FsDXhpDVwtzv5JcBMD7tdvQv1gYkTNsN4LPwE49hYYlXL9H8PlJ_UaRAzlABQDge8krcZxeOxFxohM9bEy-O5EHFA-xKCSTIVJEAQ.jpg",
           "thumbnail": null,
           "local_path": "channels/netblocks/media/photo/netblocks_1586_1.jpg",
           "raw_url": "https://raw.githubusercontent.com/FutureCodeSystems/telscraper/main/channels/netblocks/media/photo/netblocks_1586_1.jpg",
@@ -84,7 +585,7 @@
     "type": "album"
   },
   {
-    "index": 2,
+    "index": 8,
     "post_url": "https://t.me/netblocks/1585",
     "post_id": "netblocks/1585",
     "date": "2026-11-17T18:27:48+00:00",
@@ -96,8 +597,8 @@
     "text": "ℹ️ Note: Apple services including the App Store and iCloud are experiencing international outages at the present time; incident not related to country-level internet restrictions or filtering #AppleDown #iCloudDown",
     "text_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E284B9.png')\"><b>ℹ️</b></i> Note: Apple services including the App Store and iCloud are experiencing international outages at the present time; incident not related to country-level internet restrictions or filtering <a href=\"?q=%23AppleDown\">#AppleDown</a> <a href=\"?q=%23iCloudDown\">#iCloudDown</a>",
     "is_edited": false,
-    "views": 8840,
-    "views_raw": "8.84K",
+    "views": 18300,
+    "views_raw": "18.3K",
     "forward": {
       "forwarded": false,
       "from": null,
@@ -118,8 +619,8 @@
         {
           "type": "photo",
           "post_id": "netblocks/1585",
-          "url": "https://cdn4.telesco.pe/file/RmW2XrnQLzHxRGdL98KKBbDd4-yyt_vX8FYVosyKPLVwY_bi4n8OI-rXg4fGLD4iahozpVzcFcb-tagku2MuLSLXUzM2lWcrVbZluEDyNu7Du7aRTPSe0pXzWrJtM2o_7UIl5JjFMvZjwme1H03yBwowl-lfD2FMxbGsyLU4EfiQ1mMudX8_GD5ryDGJd2zDaG0aXjJA1nmThGCbwhsPhooRNoexmg3lGD8MCprCkUT_BxCtKwI_mAkTeDLlqdaXXWfPqwsOxB7anidJRRoBmkk7scJZn6hSRmysWt37-mtzLuAzmYpK77D9vtstb_LaQGaoOT_ko9P0bY2oVOG4rQ.jpg",
-          "full_url": "https://cdn4.telesco.pe/file/RmW2XrnQLzHxRGdL98KKBbDd4-yyt_vX8FYVosyKPLVwY_bi4n8OI-rXg4fGLD4iahozpVzcFcb-tagku2MuLSLXUzM2lWcrVbZluEDyNu7Du7aRTPSe0pXzWrJtM2o_7UIl5JjFMvZjwme1H03yBwowl-lfD2FMxbGsyLU4EfiQ1mMudX8_GD5ryDGJd2zDaG0aXjJA1nmThGCbwhsPhooRNoexmg3lGD8MCprCkUT_BxCtKwI_mAkTeDLlqdaXXWfPqwsOxB7anidJRRoBmkk7scJZn6hSRmysWt37-mtzLuAzmYpK77D9vtstb_LaQGaoOT_ko9P0bY2oVOG4rQ.jpg",
+          "url": "https://cdn4.telesco.pe/file/JkbiaXvRRPPmgOSEOGbe9AK8t8ZxSe5srdZyOkuSe8gCLHnjAgxG3kVojGsz9d57QuZeN9y9wj8SKhqoowDmDOEs9D1XqUS67RnbHSGxzeQR5jJr0wLeVTWb98dNJ35Mh8ypP0VEVv27PywMsiVvb1WJSm7SkC4mVVNkk_uSPSN41asGuwtBmmnfu_2lOtmwAWitq8QDV4cTvtPpmuK98dnmZWYBwjly8bvDz9YeQNoFwv5BIVNrruff4DGaYC2y3nKOxW6N51i39ZCKhWalh_AuvC-3T9z6MG6pBq3bPM6amZJus6gSmrkVI0iCzTONPJ0kqqWlmOvj_h48-697xQ.jpg",
+          "full_url": "https://cdn4.telesco.pe/file/JkbiaXvRRPPmgOSEOGbe9AK8t8ZxSe5srdZyOkuSe8gCLHnjAgxG3kVojGsz9d57QuZeN9y9wj8SKhqoowDmDOEs9D1XqUS67RnbHSGxzeQR5jJr0wLeVTWb98dNJ35Mh8ypP0VEVv27PywMsiVvb1WJSm7SkC4mVVNkk_uSPSN41asGuwtBmmnfu_2lOtmwAWitq8QDV4cTvtPpmuK98dnmZWYBwjly8bvDz9YeQNoFwv5BIVNrruff4DGaYC2y3nKOxW6N51i39ZCKhWalh_AuvC-3T9z6MG6pBq3bPM6amZJus6gSmrkVI0iCzTONPJ0kqqWlmOvj_h48-697xQ.jpg",
           "thumbnail": null,
           "local_path": "channels/netblocks/media/photo/netblocks_1585_0.jpg",
           "raw_url": "https://raw.githubusercontent.com/FutureCodeSystems/telscraper/main/channels/netblocks/media/photo/netblocks_1585_0.jpg",
@@ -128,8 +629,8 @@
         {
           "type": "photo",
           "post_id": "netblocks/1585",
-          "url": "https://cdn4.telesco.pe/file/RgXCX5oiX98ilWqDBUCM4mbnwwvgPdjFe4ursYuSvn6KcC5RcGyIiY3aSgiTOQKBQetVB4v-T8nKOuXnUdK7KH5BOI--nwmYFbpR_WmSDHp3MdNZU4yjh6mpx-Xud6pzVHjsRhTwvl47iIWHiNBjt0rEfy7-D_Sn_TgxoOUo3IwAa2KNUrEwIa2mX6Fj-qxDMTSmUwsPkP2YM5iVjWYW9tMBBZ1nZCkT2RxvapUMSdnEyV0GwAT8TXfUjuD1W8IMbHwg1TGCibSlKy26SVTElqUTU7R2P8_no8Ha2lT2YeDGooBeD3V0_zQK8ir64VRx4SQaQTS5RXa6lwdwQNUasA.jpg",
-          "full_url": "https://cdn4.telesco.pe/file/RgXCX5oiX98ilWqDBUCM4mbnwwvgPdjFe4ursYuSvn6KcC5RcGyIiY3aSgiTOQKBQetVB4v-T8nKOuXnUdK7KH5BOI--nwmYFbpR_WmSDHp3MdNZU4yjh6mpx-Xud6pzVHjsRhTwvl47iIWHiNBjt0rEfy7-D_Sn_TgxoOUo3IwAa2KNUrEwIa2mX6Fj-qxDMTSmUwsPkP2YM5iVjWYW9tMBBZ1nZCkT2RxvapUMSdnEyV0GwAT8TXfUjuD1W8IMbHwg1TGCibSlKy26SVTElqUTU7R2P8_no8Ha2lT2YeDGooBeD3V0_zQK8ir64VRx4SQaQTS5RXa6lwdwQNUasA.jpg",
+          "url": "https://cdn4.telesco.pe/file/E6v0NUKPf3WQCuDuGfNGia2Cz5rFD27Up8RrZaveXpbgqYZugbV52yqca6wdiACawOw4Tf6-sgDQ3-Cw2zs0wpdxuRFfO2hROTYLK3kTQqdGJj-ZJ-IK0JQVe_YjGd35E_qjq-VQOoifti3F79JyuCAP0wDIadFLttUNDI_iSTLBcxY6_rHz3VnrHyj4x1wWks9ImtQwi4r61dleViTm7gm8ngYVCGYpxgnuETFgSWuhkUtW-9D7gIvOdsb0Sv4a89gzVfOy_e2WW8ODpD_bkTW67bM5sdmjiS8USIxSvTXiksLsV98C361sQqEytQQPlOj0NKUxlzs_K9kM1_vhug.jpg",
+          "full_url": "https://cdn4.telesco.pe/file/E6v0NUKPf3WQCuDuGfNGia2Cz5rFD27Up8RrZaveXpbgqYZugbV52yqca6wdiACawOw4Tf6-sgDQ3-Cw2zs0wpdxuRFfO2hROTYLK3kTQqdGJj-ZJ-IK0JQVe_YjGd35E_qjq-VQOoifti3F79JyuCAP0wDIadFLttUNDI_iSTLBcxY6_rHz3VnrHyj4x1wWks9ImtQwi4r61dleViTm7gm8ngYVCGYpxgnuETFgSWuhkUtW-9D7gIvOdsb0Sv4a89gzVfOy_e2WW8ODpD_bkTW67bM5sdmjiS8USIxSvTXiksLsV98C361sQqEytQQPlOj0NKUxlzs_K9kM1_vhug.jpg",
           "thumbnail": null,
           "local_path": "channels/netblocks/media/photo/netblocks_1585_1.jpg",
           "raw_url": "https://raw.githubusercontent.com/FutureCodeSystems/telscraper/main/channels/netblocks/media/photo/netblocks_1585_1.jpg",
@@ -160,18 +661,18 @@
       "😁",
       "🤯",
       "😱",
+      "🤬",
       "😢",
       "🤩",
       "👎",
       "🔥",
-      "🤬",
       "🎉"
     ],
     "reactions": [],
     "type": "album"
   },
   {
-    "index": 3,
+    "index": 9,
     "post_url": "https://t.me/netblocks/1584",
     "post_id": "netblocks/1584",
     "date": "2026-11-16T17:26:01+00:00",
@@ -183,8 +684,8 @@
     "text": "⚠️ Confirmed: Metrics show restrictions to Telegram on multiple internet providers in #Iraq and #Jordan; the measure comes amid heightened security concerns in both countries, with authorities citing the spread of extremist content, incitement and threats to national security.",
     "text_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29AA0.png')\"><b>⚠️</b></i> Confirmed: Metrics show restrictions to Telegram on multiple internet providers in <a href=\"?q=%23Iraq\">#Iraq</a> and <a href=\"?q=%23Jordan\">#Jordan</a>; the measure comes amid heightened security concerns in both countries, with authorities citing the spread of extremist content, incitement and threats to national security.",
     "is_edited": false,
-    "views": 10400,
-    "views_raw": "10.4K",
+    "views": 16000,
+    "views_raw": "16K",
     "forward": {
       "forwarded": false,
       "from": null,
@@ -205,8 +706,8 @@
         {
           "type": "photo",
           "post_id": "netblocks/1584",
-          "url": "https://cdn4.telesco.pe/file/RmW2XrnQLzHxRGdL98KKBbDd4-yyt_vX8FYVosyKPLVwY_bi4n8OI-rXg4fGLD4iahozpVzcFcb-tagku2MuLSLXUzM2lWcrVbZluEDyNu7Du7aRTPSe0pXzWrJtM2o_7UIl5JjFMvZjwme1H03yBwowl-lfD2FMxbGsyLU4EfiQ1mMudX8_GD5ryDGJd2zDaG0aXjJA1nmThGCbwhsPhooRNoexmg3lGD8MCprCkUT_BxCtKwI_mAkTeDLlqdaXXWfPqwsOxB7anidJRRoBmkk7scJZn6hSRmysWt37-mtzLuAzmYpK77D9vtstb_LaQGaoOT_ko9P0bY2oVOG4rQ.jpg",
-          "full_url": "https://cdn4.telesco.pe/file/RmW2XrnQLzHxRGdL98KKBbDd4-yyt_vX8FYVosyKPLVwY_bi4n8OI-rXg4fGLD4iahozpVzcFcb-tagku2MuLSLXUzM2lWcrVbZluEDyNu7Du7aRTPSe0pXzWrJtM2o_7UIl5JjFMvZjwme1H03yBwowl-lfD2FMxbGsyLU4EfiQ1mMudX8_GD5ryDGJd2zDaG0aXjJA1nmThGCbwhsPhooRNoexmg3lGD8MCprCkUT_BxCtKwI_mAkTeDLlqdaXXWfPqwsOxB7anidJRRoBmkk7scJZn6hSRmysWt37-mtzLuAzmYpK77D9vtstb_LaQGaoOT_ko9P0bY2oVOG4rQ.jpg",
+          "url": "https://cdn4.telesco.pe/file/JkbiaXvRRPPmgOSEOGbe9AK8t8ZxSe5srdZyOkuSe8gCLHnjAgxG3kVojGsz9d57QuZeN9y9wj8SKhqoowDmDOEs9D1XqUS67RnbHSGxzeQR5jJr0wLeVTWb98dNJ35Mh8ypP0VEVv27PywMsiVvb1WJSm7SkC4mVVNkk_uSPSN41asGuwtBmmnfu_2lOtmwAWitq8QDV4cTvtPpmuK98dnmZWYBwjly8bvDz9YeQNoFwv5BIVNrruff4DGaYC2y3nKOxW6N51i39ZCKhWalh_AuvC-3T9z6MG6pBq3bPM6amZJus6gSmrkVI0iCzTONPJ0kqqWlmOvj_h48-697xQ.jpg",
+          "full_url": "https://cdn4.telesco.pe/file/JkbiaXvRRPPmgOSEOGbe9AK8t8ZxSe5srdZyOkuSe8gCLHnjAgxG3kVojGsz9d57QuZeN9y9wj8SKhqoowDmDOEs9D1XqUS67RnbHSGxzeQR5jJr0wLeVTWb98dNJ35Mh8ypP0VEVv27PywMsiVvb1WJSm7SkC4mVVNkk_uSPSN41asGuwtBmmnfu_2lOtmwAWitq8QDV4cTvtPpmuK98dnmZWYBwjly8bvDz9YeQNoFwv5BIVNrruff4DGaYC2y3nKOxW6N51i39ZCKhWalh_AuvC-3T9z6MG6pBq3bPM6amZJus6gSmrkVI0iCzTONPJ0kqqWlmOvj_h48-697xQ.jpg",
           "thumbnail": null,
           "local_path": "channels/netblocks/media/photo/netblocks_1584_0.jpg",
           "raw_url": "https://raw.githubusercontent.com/FutureCodeSystems/telscraper/main/channels/netblocks/media/photo/netblocks_1584_0.jpg",
@@ -215,8 +716,8 @@
         {
           "type": "photo",
           "post_id": "netblocks/1584",
-          "url": "https://cdn4.telesco.pe/file/bsWAwuqMOx7V9VC7AtqLwmzTt6i5pIhycx-yTfxD7sI5mXaviFAcYAMNfcRliycLZdn--4bn_V3JYDFcKS-BgQISWMN1RkFH4mi2tittWHvJQLy1QDZ6E8p5qnWhGetVeww0pUx188LaUsVsi-xgUUq1VqpqIbsBVO6MlG7oWC1hi7UMjfe2dw20DUBx3hsfuqsa_BcnlKO3_WlEU_IRLmIlYTmvm0Ven5iBKZ18xvpSKOcvIFipxyv-dCrNTdnKLMWqV04F1ZYapuWXN2qEmcmAP2plc0FuM_iJyYgwkTiAegPYuvRR_-ooVG3LUOFTHn8ne5dvHiybstaZjXSadQ.jpg",
-          "full_url": "https://cdn4.telesco.pe/file/bsWAwuqMOx7V9VC7AtqLwmzTt6i5pIhycx-yTfxD7sI5mXaviFAcYAMNfcRliycLZdn--4bn_V3JYDFcKS-BgQISWMN1RkFH4mi2tittWHvJQLy1QDZ6E8p5qnWhGetVeww0pUx188LaUsVsi-xgUUq1VqpqIbsBVO6MlG7oWC1hi7UMjfe2dw20DUBx3hsfuqsa_BcnlKO3_WlEU_IRLmIlYTmvm0Ven5iBKZ18xvpSKOcvIFipxyv-dCrNTdnKLMWqV04F1ZYapuWXN2qEmcmAP2plc0FuM_iJyYgwkTiAegPYuvRR_-ooVG3LUOFTHn8ne5dvHiybstaZjXSadQ.jpg",
+          "url": "https://cdn4.telesco.pe/file/P21lS94miVprpiZv29GwMetZib7vlY-WVYS1uCuGkHhGqKViIc2bCJ-mjMDuvk_7B4j0Lwt5d2-l578vNgjdXTwLWGJRXQ4O5xJQrDT_dwuDQ4i-lE2yYK-k0xvmggT8ijK9mw7Ag2_KEuV-JFxrSuqClwqonGV0znjPlqw4SJ6BSF4_H30CEG3GpMOKpCFJFK0wYaOCDNdOzb4WeGxFPdbyPixjbqV1ttc-VVNXRTS3Fl6UfUfqJAkF67lnUGco8wAm2ol6T8IjiyfGOMS4qf7TI7gTYKmRnC3lsWCMEDt2dJjM9tjYhftC8500sJzBPg94M1d7LVrBVO3HCXLVkg.jpg",
+          "full_url": "https://cdn4.telesco.pe/file/P21lS94miVprpiZv29GwMetZib7vlY-WVYS1uCuGkHhGqKViIc2bCJ-mjMDuvk_7B4j0Lwt5d2-l578vNgjdXTwLWGJRXQ4O5xJQrDT_dwuDQ4i-lE2yYK-k0xvmggT8ijK9mw7Ag2_KEuV-JFxrSuqClwqonGV0znjPlqw4SJ6BSF4_H30CEG3GpMOKpCFJFK0wYaOCDNdOzb4WeGxFPdbyPixjbqV1ttc-VVNXRTS3Fl6UfUfqJAkF67lnUGco8wAm2ol6T8IjiyfGOMS4qf7TI7gTYKmRnC3lsWCMEDt2dJjM9tjYhftC8500sJzBPg94M1d7LVrBVO3HCXLVkg.jpg",
           "thumbnail": null,
           "local_path": "channels/netblocks/media/photo/netblocks_1584_1.jpg",
           "raw_url": "https://raw.githubusercontent.com/FutureCodeSystems/telscraper/main/channels/netblocks/media/photo/netblocks_1584_1.jpg",
@@ -249,14 +750,14 @@
       "😢",
       "🤩",
       "👍",
-      "🎉",
-      "🔥"
+      "🔥",
+      "🎉"
     ],
     "reactions": [],
     "type": "album"
   },
   {
-    "index": 4,
+    "index": 10,
     "post_url": "https://t.me/netblocks/1583",
     "post_id": "netblocks/1583",
     "date": "2026-11-11T21:41:59+00:00",
@@ -268,8 +769,8 @@
     "text": "⚠️ Confirmed: Metrics show a disruption to internet connectivity in Casablanca, #Morocco, falling to 67% of ordinary levels. The incident corresponds to a major power outage attributed to strong winds and storms per utility company SRM Casablanca-Settat.",
     "text_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29AA0.png')\"><b>⚠️</b></i> Confirmed: Metrics show a disruption to internet connectivity in Casablanca, <a href=\"?q=%23Morocco\">#Morocco</a>, falling to 67% of ordinary levels. The incident corresponds to a major power outage attributed to strong winds and storms per utility company SRM Casablanca-Settat.",
     "is_edited": false,
-    "views": 15000,
-    "views_raw": "15K",
+    "views": 19400,
+    "views_raw": "19.4K",
     "forward": {
       "forwarded": false,
       "from": null,
@@ -290,8 +791,8 @@
         {
           "type": "photo",
           "post_id": "netblocks/1583",
-          "url": "https://cdn4.telesco.pe/file/RmW2XrnQLzHxRGdL98KKBbDd4-yyt_vX8FYVosyKPLVwY_bi4n8OI-rXg4fGLD4iahozpVzcFcb-tagku2MuLSLXUzM2lWcrVbZluEDyNu7Du7aRTPSe0pXzWrJtM2o_7UIl5JjFMvZjwme1H03yBwowl-lfD2FMxbGsyLU4EfiQ1mMudX8_GD5ryDGJd2zDaG0aXjJA1nmThGCbwhsPhooRNoexmg3lGD8MCprCkUT_BxCtKwI_mAkTeDLlqdaXXWfPqwsOxB7anidJRRoBmkk7scJZn6hSRmysWt37-mtzLuAzmYpK77D9vtstb_LaQGaoOT_ko9P0bY2oVOG4rQ.jpg",
-          "full_url": "https://cdn4.telesco.pe/file/RmW2XrnQLzHxRGdL98KKBbDd4-yyt_vX8FYVosyKPLVwY_bi4n8OI-rXg4fGLD4iahozpVzcFcb-tagku2MuLSLXUzM2lWcrVbZluEDyNu7Du7aRTPSe0pXzWrJtM2o_7UIl5JjFMvZjwme1H03yBwowl-lfD2FMxbGsyLU4EfiQ1mMudX8_GD5ryDGJd2zDaG0aXjJA1nmThGCbwhsPhooRNoexmg3lGD8MCprCkUT_BxCtKwI_mAkTeDLlqdaXXWfPqwsOxB7anidJRRoBmkk7scJZn6hSRmysWt37-mtzLuAzmYpK77D9vtstb_LaQGaoOT_ko9P0bY2oVOG4rQ.jpg",
+          "url": "https://cdn4.telesco.pe/file/JkbiaXvRRPPmgOSEOGbe9AK8t8ZxSe5srdZyOkuSe8gCLHnjAgxG3kVojGsz9d57QuZeN9y9wj8SKhqoowDmDOEs9D1XqUS67RnbHSGxzeQR5jJr0wLeVTWb98dNJ35Mh8ypP0VEVv27PywMsiVvb1WJSm7SkC4mVVNkk_uSPSN41asGuwtBmmnfu_2lOtmwAWitq8QDV4cTvtPpmuK98dnmZWYBwjly8bvDz9YeQNoFwv5BIVNrruff4DGaYC2y3nKOxW6N51i39ZCKhWalh_AuvC-3T9z6MG6pBq3bPM6amZJus6gSmrkVI0iCzTONPJ0kqqWlmOvj_h48-697xQ.jpg",
+          "full_url": "https://cdn4.telesco.pe/file/JkbiaXvRRPPmgOSEOGbe9AK8t8ZxSe5srdZyOkuSe8gCLHnjAgxG3kVojGsz9d57QuZeN9y9wj8SKhqoowDmDOEs9D1XqUS67RnbHSGxzeQR5jJr0wLeVTWb98dNJ35Mh8ypP0VEVv27PywMsiVvb1WJSm7SkC4mVVNkk_uSPSN41asGuwtBmmnfu_2lOtmwAWitq8QDV4cTvtPpmuK98dnmZWYBwjly8bvDz9YeQNoFwv5BIVNrruff4DGaYC2y3nKOxW6N51i39ZCKhWalh_AuvC-3T9z6MG6pBq3bPM6amZJus6gSmrkVI0iCzTONPJ0kqqWlmOvj_h48-697xQ.jpg",
           "thumbnail": null,
           "local_path": "channels/netblocks/media/photo/netblocks_1583_0.jpg",
           "raw_url": "https://raw.githubusercontent.com/FutureCodeSystems/telscraper/main/channels/netblocks/media/photo/netblocks_1583_0.jpg",
@@ -300,8 +801,8 @@
         {
           "type": "photo",
           "post_id": "netblocks/1583",
-          "url": "https://cdn4.telesco.pe/file/VMJoW3Ww2PqjKxaJ0cSm4SgLAEGigmMGJT_U9Dej_GuKSWR5hiXepwx0klvByowg2P9vgetFbqzOfhdVCk8jTr6sgEctYJbj5aaOMGAWv_24DZaKBhNkYPdqzV7SerCtSa2MNtCs_poFDjq-8MMsjFgHH4uh8aygGl99v5AIP3KHFsOr_JeGopaesvyrBb8eYPi5HrHgYlfruHHT1K3W_VnNSNzJvhiXsbybJY0yyeb-F4D6wm1SaIsc_87hgtnJ-b1WVBMg50hSYvJuH2Yd3ZvvBg180DeBGpScHVt5O6VBUP0VA_pN8MIEVGgdUq9JjWkreO64mfQDB10N_oW0kg.jpg",
-          "full_url": "https://cdn4.telesco.pe/file/VMJoW3Ww2PqjKxaJ0cSm4SgLAEGigmMGJT_U9Dej_GuKSWR5hiXepwx0klvByowg2P9vgetFbqzOfhdVCk8jTr6sgEctYJbj5aaOMGAWv_24DZaKBhNkYPdqzV7SerCtSa2MNtCs_poFDjq-8MMsjFgHH4uh8aygGl99v5AIP3KHFsOr_JeGopaesvyrBb8eYPi5HrHgYlfruHHT1K3W_VnNSNzJvhiXsbybJY0yyeb-F4D6wm1SaIsc_87hgtnJ-b1WVBMg50hSYvJuH2Yd3ZvvBg180DeBGpScHVt5O6VBUP0VA_pN8MIEVGgdUq9JjWkreO64mfQDB10N_oW0kg.jpg",
+          "url": "https://cdn4.telesco.pe/file/g7rgYyyyfKylAAvALUID32ha4vr7dPT2D8_jqX122GXhchqXqf6Tx0jXMSDG4NnVEqnNVU4oSZED2h3WVM8lhUJnqxIzw7K3rxldOIsRL27XMJNOQ7GFchvq2AdmcDfIYUscwAXXrIdafzqzXTMT-gYCalz57lEv96dw3HYYWDuQvgR6uAYnQlxsL-es8ljNEqdJBQEbKsx-4P_QBJVRR2xPxTCY0drWPonF3QVkEkG0VPQBVTN6yBHuGQFRgZ2eUklWaP99R38QMM3rEWBVqHUS88cz7MYZW6R_Yg5_695uAsKuXrhIOSOhOf9MyjIxQq9w069KtR9CVF8SXcz3cA.jpg",
+          "full_url": "https://cdn4.telesco.pe/file/g7rgYyyyfKylAAvALUID32ha4vr7dPT2D8_jqX122GXhchqXqf6Tx0jXMSDG4NnVEqnNVU4oSZED2h3WVM8lhUJnqxIzw7K3rxldOIsRL27XMJNOQ7GFchvq2AdmcDfIYUscwAXXrIdafzqzXTMT-gYCalz57lEv96dw3HYYWDuQvgR6uAYnQlxsL-es8ljNEqdJBQEbKsx-4P_QBJVRR2xPxTCY0drWPonF3QVkEkG0VPQBVTN6yBHuGQFRgZ2eUklWaP99R38QMM3rEWBVqHUS88cz7MYZW6R_Yg5_695uAsKuXrhIOSOhOf9MyjIxQq9w069KtR9CVF8SXcz3cA.jpg",
           "thumbnail": null,
           "local_path": "channels/netblocks/media/photo/netblocks_1583_1.jpg",
           "raw_url": "https://raw.githubusercontent.com/FutureCodeSystems/telscraper/main/channels/netblocks/media/photo/netblocks_1583_1.jpg",
@@ -330,15 +831,15 @@
       "🤯",
       "😁",
       "🤬",
-      "🔥",
       "😢",
+      "🔥",
       "🥰"
     ],
     "reactions": [],
     "type": "album"
   },
   {
-    "index": 5,
+    "index": 11,
     "post_url": "https://t.me/netblocks/1582",
     "post_id": "netblocks/1582",
     "date": "2026-11-03T15:19:44+00:00",
@@ -350,8 +851,8 @@
     "text": "⚠️ Confirmed: Network data show a decline in internet connectivity across multiple regions of #Ukraine following a series of Russian drone attacks targeting energy infrastructure, described by Ukrenergo as one of the largest attacks on the country&#39;s energy system to date 📉",
     "text_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29AA0.png')\"><b>⚠️</b></i> Confirmed: Network data show a decline in internet connectivity across multiple regions of <a href=\"?q=%23Ukraine\">#Ukraine</a> following a series of Russian drone attacks targeting energy infrastructure, described by Ukrenergo as one of the largest attacks on the country&#39;s energy system to date <i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9389.png')\"><b>📉</b></i>",
     "is_edited": false,
-    "views": 21100,
-    "views_raw": "21.1K",
+    "views": 24800,
+    "views_raw": "24.8K",
     "forward": {
       "forwarded": false,
       "from": null,
@@ -372,8 +873,8 @@
         {
           "type": "photo",
           "post_id": "netblocks/1582",
-          "url": "https://cdn4.telesco.pe/file/RmW2XrnQLzHxRGdL98KKBbDd4-yyt_vX8FYVosyKPLVwY_bi4n8OI-rXg4fGLD4iahozpVzcFcb-tagku2MuLSLXUzM2lWcrVbZluEDyNu7Du7aRTPSe0pXzWrJtM2o_7UIl5JjFMvZjwme1H03yBwowl-lfD2FMxbGsyLU4EfiQ1mMudX8_GD5ryDGJd2zDaG0aXjJA1nmThGCbwhsPhooRNoexmg3lGD8MCprCkUT_BxCtKwI_mAkTeDLlqdaXXWfPqwsOxB7anidJRRoBmkk7scJZn6hSRmysWt37-mtzLuAzmYpK77D9vtstb_LaQGaoOT_ko9P0bY2oVOG4rQ.jpg",
-          "full_url": "https://cdn4.telesco.pe/file/RmW2XrnQLzHxRGdL98KKBbDd4-yyt_vX8FYVosyKPLVwY_bi4n8OI-rXg4fGLD4iahozpVzcFcb-tagku2MuLSLXUzM2lWcrVbZluEDyNu7Du7aRTPSe0pXzWrJtM2o_7UIl5JjFMvZjwme1H03yBwowl-lfD2FMxbGsyLU4EfiQ1mMudX8_GD5ryDGJd2zDaG0aXjJA1nmThGCbwhsPhooRNoexmg3lGD8MCprCkUT_BxCtKwI_mAkTeDLlqdaXXWfPqwsOxB7anidJRRoBmkk7scJZn6hSRmysWt37-mtzLuAzmYpK77D9vtstb_LaQGaoOT_ko9P0bY2oVOG4rQ.jpg",
+          "url": "https://cdn4.telesco.pe/file/JkbiaXvRRPPmgOSEOGbe9AK8t8ZxSe5srdZyOkuSe8gCLHnjAgxG3kVojGsz9d57QuZeN9y9wj8SKhqoowDmDOEs9D1XqUS67RnbHSGxzeQR5jJr0wLeVTWb98dNJ35Mh8ypP0VEVv27PywMsiVvb1WJSm7SkC4mVVNkk_uSPSN41asGuwtBmmnfu_2lOtmwAWitq8QDV4cTvtPpmuK98dnmZWYBwjly8bvDz9YeQNoFwv5BIVNrruff4DGaYC2y3nKOxW6N51i39ZCKhWalh_AuvC-3T9z6MG6pBq3bPM6amZJus6gSmrkVI0iCzTONPJ0kqqWlmOvj_h48-697xQ.jpg",
+          "full_url": "https://cdn4.telesco.pe/file/JkbiaXvRRPPmgOSEOGbe9AK8t8ZxSe5srdZyOkuSe8gCLHnjAgxG3kVojGsz9d57QuZeN9y9wj8SKhqoowDmDOEs9D1XqUS67RnbHSGxzeQR5jJr0wLeVTWb98dNJ35Mh8ypP0VEVv27PywMsiVvb1WJSm7SkC4mVVNkk_uSPSN41asGuwtBmmnfu_2lOtmwAWitq8QDV4cTvtPpmuK98dnmZWYBwjly8bvDz9YeQNoFwv5BIVNrruff4DGaYC2y3nKOxW6N51i39ZCKhWalh_AuvC-3T9z6MG6pBq3bPM6amZJus6gSmrkVI0iCzTONPJ0kqqWlmOvj_h48-697xQ.jpg",
           "thumbnail": null,
           "local_path": "channels/netblocks/media/photo/netblocks_1582_0.jpg",
           "raw_url": "https://raw.githubusercontent.com/FutureCodeSystems/telscraper/main/channels/netblocks/media/photo/netblocks_1582_0.jpg",
@@ -382,8 +883,8 @@
         {
           "type": "photo",
           "post_id": "netblocks/1582",
-          "url": "https://cdn4.telesco.pe/file/sFqf_qizULKWbPsU6rRK11_toF6DYi2-U_1uMatUbljl-Ga_gy8Ag1irqN5hHChDK_i__Yr97cw4xiHfEj1bHoOmmFH9mAzWe-yKnWDvd7Fe5DNqEYNPgT0LNVdRn19HFPL00RK5iGQ310VT2QVuFavH5z7Gqq6D7AZghPaoQB5i-ZXCNN-8nmlH9EREE_lYCslXEsaiXNI_bbler5IcIDXsllmPLAmn-BprNV3kQONhr7ZBlXwJiiMzuZDhnX9I-T7Zr0i7ES0kzrKMjGh4yap6zSogeFSL08NP0akaLIPK5WHlXAKeeBRc3-40l4F7M6SC9CD77XgNyzXQCt3Ehw.jpg",
-          "full_url": "https://cdn4.telesco.pe/file/sFqf_qizULKWbPsU6rRK11_toF6DYi2-U_1uMatUbljl-Ga_gy8Ag1irqN5hHChDK_i__Yr97cw4xiHfEj1bHoOmmFH9mAzWe-yKnWDvd7Fe5DNqEYNPgT0LNVdRn19HFPL00RK5iGQ310VT2QVuFavH5z7Gqq6D7AZghPaoQB5i-ZXCNN-8nmlH9EREE_lYCslXEsaiXNI_bbler5IcIDXsllmPLAmn-BprNV3kQONhr7ZBlXwJiiMzuZDhnX9I-T7Zr0i7ES0kzrKMjGh4yap6zSogeFSL08NP0akaLIPK5WHlXAKeeBRc3-40l4F7M6SC9CD77XgNyzXQCt3Ehw.jpg",
+          "url": "https://cdn4.telesco.pe/file/OyQ9DIfapfv8X0fVDANfr01uENMJEmCVaBRgPxUZRzuGV7OVLAhdryqiQStpKmpEMwGjQYSzha2Hv7Fi92H37eWg73fgdbiE5P3Yz2bkqdQUNU7rqHUYdHP1kxuixhz1K2xdiXKYkneNADppE812VgvSplt7VEnLXWtlMiJl9a5-YFaFUc4uQZRkl2l2n5PyrmkUQ5DwEBvHPFInazH30UQUzp27yU8vJe8p-hB3VY65XnEPh4qgBhd6DbI5K4nTSVyc8nZYfHDejIxpecDMD56p3VyAjII3SeaTjyty1uuTv8funhsdAEqWwHfLwcr-RC4GhC9FR2hfaGwhmL9srA.jpg",
+          "full_url": "https://cdn4.telesco.pe/file/OyQ9DIfapfv8X0fVDANfr01uENMJEmCVaBRgPxUZRzuGV7OVLAhdryqiQStpKmpEMwGjQYSzha2Hv7Fi92H37eWg73fgdbiE5P3Yz2bkqdQUNU7rqHUYdHP1kxuixhz1K2xdiXKYkneNADppE812VgvSplt7VEnLXWtlMiJl9a5-YFaFUc4uQZRkl2l2n5PyrmkUQ5DwEBvHPFInazH30UQUzp27yU8vJe8p-hB3VY65XnEPh4qgBhd6DbI5K4nTSVyc8nZYfHDejIxpecDMD56p3VyAjII3SeaTjyty1uuTv8funhsdAEqWwHfLwcr-RC4GhC9FR2hfaGwhmL9srA.jpg",
           "thumbnail": null,
           "local_path": "channels/netblocks/media/photo/netblocks_1582_1.jpg",
           "raw_url": "https://raw.githubusercontent.com/FutureCodeSystems/telscraper/main/channels/netblocks/media/photo/netblocks_1582_1.jpg",
@@ -425,7 +926,7 @@
     "type": "album"
   },
   {
-    "index": 6,
+    "index": 12,
     "post_url": "https://t.me/netblocks/1581",
     "post_id": "netblocks/1581",
     "date": "2026-11-03T14:51:50+00:00",
@@ -437,8 +938,8 @@
     "text": "⚠️ Confirmed: Metrics show a significant decline in internet connectivity in parts of occupied Crimea with high impact to Sevastopol, corresponding to power outages after Ukrainian drone attacks target energy infrastructure 🔌",
     "text_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29AA0.png')\"><b>⚠️</b></i> Confirmed: Metrics show a significant decline in internet connectivity in parts of occupied Crimea with high impact to Sevastopol, corresponding to power outages after Ukrainian drone attacks target energy infrastructure <i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F948C.png')\"><b>🔌</b></i>",
     "is_edited": false,
-    "views": 16900,
-    "views_raw": "16.9K",
+    "views": 21200,
+    "views_raw": "21.2K",
     "forward": {
       "forwarded": false,
       "from": null,
@@ -459,8 +960,8 @@
         {
           "type": "photo",
           "post_id": "netblocks/1581",
-          "url": "https://cdn4.telesco.pe/file/RmW2XrnQLzHxRGdL98KKBbDd4-yyt_vX8FYVosyKPLVwY_bi4n8OI-rXg4fGLD4iahozpVzcFcb-tagku2MuLSLXUzM2lWcrVbZluEDyNu7Du7aRTPSe0pXzWrJtM2o_7UIl5JjFMvZjwme1H03yBwowl-lfD2FMxbGsyLU4EfiQ1mMudX8_GD5ryDGJd2zDaG0aXjJA1nmThGCbwhsPhooRNoexmg3lGD8MCprCkUT_BxCtKwI_mAkTeDLlqdaXXWfPqwsOxB7anidJRRoBmkk7scJZn6hSRmysWt37-mtzLuAzmYpK77D9vtstb_LaQGaoOT_ko9P0bY2oVOG4rQ.jpg",
-          "full_url": "https://cdn4.telesco.pe/file/RmW2XrnQLzHxRGdL98KKBbDd4-yyt_vX8FYVosyKPLVwY_bi4n8OI-rXg4fGLD4iahozpVzcFcb-tagku2MuLSLXUzM2lWcrVbZluEDyNu7Du7aRTPSe0pXzWrJtM2o_7UIl5JjFMvZjwme1H03yBwowl-lfD2FMxbGsyLU4EfiQ1mMudX8_GD5ryDGJd2zDaG0aXjJA1nmThGCbwhsPhooRNoexmg3lGD8MCprCkUT_BxCtKwI_mAkTeDLlqdaXXWfPqwsOxB7anidJRRoBmkk7scJZn6hSRmysWt37-mtzLuAzmYpK77D9vtstb_LaQGaoOT_ko9P0bY2oVOG4rQ.jpg",
+          "url": "https://cdn4.telesco.pe/file/JkbiaXvRRPPmgOSEOGbe9AK8t8ZxSe5srdZyOkuSe8gCLHnjAgxG3kVojGsz9d57QuZeN9y9wj8SKhqoowDmDOEs9D1XqUS67RnbHSGxzeQR5jJr0wLeVTWb98dNJ35Mh8ypP0VEVv27PywMsiVvb1WJSm7SkC4mVVNkk_uSPSN41asGuwtBmmnfu_2lOtmwAWitq8QDV4cTvtPpmuK98dnmZWYBwjly8bvDz9YeQNoFwv5BIVNrruff4DGaYC2y3nKOxW6N51i39ZCKhWalh_AuvC-3T9z6MG6pBq3bPM6amZJus6gSmrkVI0iCzTONPJ0kqqWlmOvj_h48-697xQ.jpg",
+          "full_url": "https://cdn4.telesco.pe/file/JkbiaXvRRPPmgOSEOGbe9AK8t8ZxSe5srdZyOkuSe8gCLHnjAgxG3kVojGsz9d57QuZeN9y9wj8SKhqoowDmDOEs9D1XqUS67RnbHSGxzeQR5jJr0wLeVTWb98dNJ35Mh8ypP0VEVv27PywMsiVvb1WJSm7SkC4mVVNkk_uSPSN41asGuwtBmmnfu_2lOtmwAWitq8QDV4cTvtPpmuK98dnmZWYBwjly8bvDz9YeQNoFwv5BIVNrruff4DGaYC2y3nKOxW6N51i39ZCKhWalh_AuvC-3T9z6MG6pBq3bPM6amZJus6gSmrkVI0iCzTONPJ0kqqWlmOvj_h48-697xQ.jpg",
           "thumbnail": null,
           "local_path": "channels/netblocks/media/photo/netblocks_1581_0.jpg",
           "raw_url": "https://raw.githubusercontent.com/FutureCodeSystems/telscraper/main/channels/netblocks/media/photo/netblocks_1581_0.jpg",
@@ -469,8 +970,8 @@
         {
           "type": "photo",
           "post_id": "netblocks/1581",
-          "url": "https://cdn4.telesco.pe/file/ALnc9H8rjjEgFRIIMf0LnuSM4mXilylPGOpyWDcoDN325D_ZKwRswXcMrsVCmKYd32sf5Z982sPOLh4-nAHt3oPoWN5lYDXIoCUyrhDwY8msn7MZb_PzpmBCJ2EM73qy2W_ujw4rqmR_BIEQYwocMXCJpKz250tFOS4f6tRFLs1g3y6bGtWflNdGUz4SoThpsybulPdhBvsAboIX4yprmkxs67Mu24V0HGT6tgJK4wqHoTXcxxyb2bdx66B_Vqc2pSGQTIR6lmQl7Oltp2KSAWgTVJwFmJgKeT4CDQW9wYTjoOtaNctEgOZBPrRWRuPyFLf8e06O5IX_CoVyQ9Ds2A.jpg",
-          "full_url": "https://cdn4.telesco.pe/file/ALnc9H8rjjEgFRIIMf0LnuSM4mXilylPGOpyWDcoDN325D_ZKwRswXcMrsVCmKYd32sf5Z982sPOLh4-nAHt3oPoWN5lYDXIoCUyrhDwY8msn7MZb_PzpmBCJ2EM73qy2W_ujw4rqmR_BIEQYwocMXCJpKz250tFOS4f6tRFLs1g3y6bGtWflNdGUz4SoThpsybulPdhBvsAboIX4yprmkxs67Mu24V0HGT6tgJK4wqHoTXcxxyb2bdx66B_Vqc2pSGQTIR6lmQl7Oltp2KSAWgTVJwFmJgKeT4CDQW9wYTjoOtaNctEgOZBPrRWRuPyFLf8e06O5IX_CoVyQ9Ds2A.jpg",
+          "url": "https://cdn4.telesco.pe/file/ECHnU5_EZXYtqrdzyNqZyozpTvwxknLRCnSiwt-BABrVmRYgtGzQ76-xjmSSkg2poyEK600uXtgABFMY2TkRJxd7bAheFou_ayHhTh1-rjnP3-SOIijU47YlsH0XLCV2mcwvXxzzEpXlVirWKcR5Z2-1RoJ8gKW1Ki6Y2SHVw14yBpIV-GILX8yAWg4WdQH7pdmqoq3tgsjPjV-iC3U7emBbPnpVug4J_SXIvtgrkMHDqoU5iLpmHIcPbIcLBU1EWFPL2gogv7XNEBdpGK4e7ghX0JytyAAxBgUjHko2u8oviqT3Tg4Fk2pAZz0mn7mZotmCyruOiR0iE62Ur8f_Xg.jpg",
+          "full_url": "https://cdn4.telesco.pe/file/ECHnU5_EZXYtqrdzyNqZyozpTvwxknLRCnSiwt-BABrVmRYgtGzQ76-xjmSSkg2poyEK600uXtgABFMY2TkRJxd7bAheFou_ayHhTh1-rjnP3-SOIijU47YlsH0XLCV2mcwvXxzzEpXlVirWKcR5Z2-1RoJ8gKW1Ki6Y2SHVw14yBpIV-GILX8yAWg4WdQH7pdmqoq3tgsjPjV-iC3U7emBbPnpVug4J_SXIvtgrkMHDqoU5iLpmHIcPbIcLBU1EWFPL2gogv7XNEBdpGK4e7ghX0JytyAAxBgUjHko2u8oviqT3Tg4Fk2pAZz0mn7mZotmCyruOiR0iE62Ur8f_Xg.jpg",
           "thumbnail": null,
           "local_path": "channels/netblocks/media/photo/netblocks_1581_1.jpg",
           "raw_url": "https://raw.githubusercontent.com/FutureCodeSystems/telscraper/main/channels/netblocks/media/photo/netblocks_1581_1.jpg",
@@ -500,15 +1001,15 @@
       "🔥",
       "👏",
       "🤯",
-      "😁",
       "🤬",
+      "😁",
       "🥰"
     ],
     "reactions": [],
     "type": "album"
   },
   {
-    "index": 7,
+    "index": 13,
     "post_url": "https://t.me/netblocks/1580",
     "post_id": "netblocks/1580",
     "date": "2026-11-02T23:33:14+00:00",
@@ -520,8 +1021,8 @@
     "text": "⚠️ Confirmed: Network data show a significant decline in internet connectivity in Zhytomyr Oblast, western #Ukraine, amid renewed Russian drone attacks on energy infrastructure; observed connectivity is now down to 48% of ordinary levels",
     "text_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29AA0.png')\"><b>⚠️</b></i> Confirmed: Network data show a significant decline in internet connectivity in Zhytomyr Oblast, western <a href=\"?q=%23Ukraine\">#Ukraine</a>, amid renewed Russian drone attacks on energy infrastructure; observed connectivity is now down to 48% of ordinary levels",
     "is_edited": false,
-    "views": 24500,
-    "views_raw": "24.5K",
+    "views": 29700,
+    "views_raw": "29.7K",
     "forward": {
       "forwarded": false,
       "from": null,
@@ -542,8 +1043,8 @@
         {
           "type": "photo",
           "post_id": "netblocks/1580",
-          "url": "https://cdn4.telesco.pe/file/RmW2XrnQLzHxRGdL98KKBbDd4-yyt_vX8FYVosyKPLVwY_bi4n8OI-rXg4fGLD4iahozpVzcFcb-tagku2MuLSLXUzM2lWcrVbZluEDyNu7Du7aRTPSe0pXzWrJtM2o_7UIl5JjFMvZjwme1H03yBwowl-lfD2FMxbGsyLU4EfiQ1mMudX8_GD5ryDGJd2zDaG0aXjJA1nmThGCbwhsPhooRNoexmg3lGD8MCprCkUT_BxCtKwI_mAkTeDLlqdaXXWfPqwsOxB7anidJRRoBmkk7scJZn6hSRmysWt37-mtzLuAzmYpK77D9vtstb_LaQGaoOT_ko9P0bY2oVOG4rQ.jpg",
-          "full_url": "https://cdn4.telesco.pe/file/RmW2XrnQLzHxRGdL98KKBbDd4-yyt_vX8FYVosyKPLVwY_bi4n8OI-rXg4fGLD4iahozpVzcFcb-tagku2MuLSLXUzM2lWcrVbZluEDyNu7Du7aRTPSe0pXzWrJtM2o_7UIl5JjFMvZjwme1H03yBwowl-lfD2FMxbGsyLU4EfiQ1mMudX8_GD5ryDGJd2zDaG0aXjJA1nmThGCbwhsPhooRNoexmg3lGD8MCprCkUT_BxCtKwI_mAkTeDLlqdaXXWfPqwsOxB7anidJRRoBmkk7scJZn6hSRmysWt37-mtzLuAzmYpK77D9vtstb_LaQGaoOT_ko9P0bY2oVOG4rQ.jpg",
+          "url": "https://cdn4.telesco.pe/file/JkbiaXvRRPPmgOSEOGbe9AK8t8ZxSe5srdZyOkuSe8gCLHnjAgxG3kVojGsz9d57QuZeN9y9wj8SKhqoowDmDOEs9D1XqUS67RnbHSGxzeQR5jJr0wLeVTWb98dNJ35Mh8ypP0VEVv27PywMsiVvb1WJSm7SkC4mVVNkk_uSPSN41asGuwtBmmnfu_2lOtmwAWitq8QDV4cTvtPpmuK98dnmZWYBwjly8bvDz9YeQNoFwv5BIVNrruff4DGaYC2y3nKOxW6N51i39ZCKhWalh_AuvC-3T9z6MG6pBq3bPM6amZJus6gSmrkVI0iCzTONPJ0kqqWlmOvj_h48-697xQ.jpg",
+          "full_url": "https://cdn4.telesco.pe/file/JkbiaXvRRPPmgOSEOGbe9AK8t8ZxSe5srdZyOkuSe8gCLHnjAgxG3kVojGsz9d57QuZeN9y9wj8SKhqoowDmDOEs9D1XqUS67RnbHSGxzeQR5jJr0wLeVTWb98dNJ35Mh8ypP0VEVv27PywMsiVvb1WJSm7SkC4mVVNkk_uSPSN41asGuwtBmmnfu_2lOtmwAWitq8QDV4cTvtPpmuK98dnmZWYBwjly8bvDz9YeQNoFwv5BIVNrruff4DGaYC2y3nKOxW6N51i39ZCKhWalh_AuvC-3T9z6MG6pBq3bPM6amZJus6gSmrkVI0iCzTONPJ0kqqWlmOvj_h48-697xQ.jpg",
           "thumbnail": null,
           "local_path": "channels/netblocks/media/photo/netblocks_1580_0.jpg",
           "raw_url": "https://raw.githubusercontent.com/FutureCodeSystems/telscraper/main/channels/netblocks/media/photo/netblocks_1580_0.jpg",
@@ -552,8 +1053,8 @@
         {
           "type": "photo",
           "post_id": "netblocks/1580",
-          "url": "https://cdn4.telesco.pe/file/TpqnvuAddBToWkrhas7NF3khfdwKME7HS1AbFmmc_ZNA1pZvL62G7yNxfPif56nuytQ7twuQa3nppKW3tJaxFmY2cMM2LAfF0S0iyZPDJ8lPTrSdZa-4sR8sFIq9hdt9HvxaUckv0AHaVZBdxiJ2uowMEXdY5pETcyFmCoYOV5DmcD3hm6gxzuGihfBooWzi8cl_ReR6JPE_WEtb2NcmrHkf5yaBYFqoQPebtzHk86hWbNSSJ4RpmE6shF5k1BOjMvfLFBA32HVbwv5WbyG1YmrMly9dKjoDt3B4sMGhSkVzIWSUmEhVopDL7T8BNm3qqa4rG2diArh0NsUgpPBAZQ.jpg",
-          "full_url": "https://cdn4.telesco.pe/file/TpqnvuAddBToWkrhas7NF3khfdwKME7HS1AbFmmc_ZNA1pZvL62G7yNxfPif56nuytQ7twuQa3nppKW3tJaxFmY2cMM2LAfF0S0iyZPDJ8lPTrSdZa-4sR8sFIq9hdt9HvxaUckv0AHaVZBdxiJ2uowMEXdY5pETcyFmCoYOV5DmcD3hm6gxzuGihfBooWzi8cl_ReR6JPE_WEtb2NcmrHkf5yaBYFqoQPebtzHk86hWbNSSJ4RpmE6shF5k1BOjMvfLFBA32HVbwv5WbyG1YmrMly9dKjoDt3B4sMGhSkVzIWSUmEhVopDL7T8BNm3qqa4rG2diArh0NsUgpPBAZQ.jpg",
+          "url": "https://cdn4.telesco.pe/file/ZN3_4WKcKbYuvN6bMiBewD4V3h9E1oU6euiNo89F8C6F6rgEfyeJlOqTCgkMwqRawRGri1y54oMUd4jz2FSnnn8xwnsuHwSy15xfEssSRB1Xq4G0AotbMC0xNAzQfV7EGm-AQ2NFRaQrtyJ_CPTI0YMOG80J0BVTm_1e_arrO-kQoi8kupEI61kQhOcgyTeRt3Xs6m9gsaqKrjVKrPU8Z792QsUxZ5qzUNvFZAqbnIsLniY0WIgCz-xJkgxR3o5I0YtsIJwZ7YiEIexIg06IGsHue0JauQOPLVUfshhD-1s7MToD7EGjHUH-aD9KSoq5gve5DfISgs8zA7qNyXHUqw.jpg",
+          "full_url": "https://cdn4.telesco.pe/file/ZN3_4WKcKbYuvN6bMiBewD4V3h9E1oU6euiNo89F8C6F6rgEfyeJlOqTCgkMwqRawRGri1y54oMUd4jz2FSnnn8xwnsuHwSy15xfEssSRB1Xq4G0AotbMC0xNAzQfV7EGm-AQ2NFRaQrtyJ_CPTI0YMOG80J0BVTm_1e_arrO-kQoi8kupEI61kQhOcgyTeRt3Xs6m9gsaqKrjVKrPU8Z792QsUxZ5qzUNvFZAqbnIsLniY0WIgCz-xJkgxR3o5I0YtsIJwZ7YiEIexIg06IGsHue0JauQOPLVUfshhD-1s7MToD7EGjHUH-aD9KSoq5gve5DfISgs8zA7qNyXHUqw.jpg",
           "thumbnail": null,
           "local_path": "channels/netblocks/media/photo/netblocks_1580_1.jpg",
           "raw_url": "https://raw.githubusercontent.com/FutureCodeSystems/telscraper/main/channels/netblocks/media/photo/netblocks_1580_1.jpg",
@@ -590,7 +1091,7 @@
     "type": "album"
   },
   {
-    "index": 8,
+    "index": 14,
     "post_url": "https://t.me/netblocks/1579",
     "post_id": "netblocks/1579",
     "date": "2026-11-02T12:15:17+00:00",
@@ -602,8 +1103,8 @@
     "text": "ℹ️ Confirmed: A power outage has knocked out internet connectivity across much of La Palma, Canary Islands; the losses in service are attributed to severe storms and lightning, with near-total recovery now evident 🔌",
     "text_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E284B9.png')\"><b>ℹ️</b></i> Confirmed: A power outage has knocked out internet connectivity across much of La Palma, Canary Islands; the losses in service are attributed to severe storms and lightning, with near-total recovery now evident <i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F948C.png')\"><b>🔌</b></i>",
     "is_edited": false,
-    "views": 15500,
-    "views_raw": "15.5K",
+    "views": 19500,
+    "views_raw": "19.5K",
     "forward": {
       "forwarded": false,
       "from": null,
@@ -624,8 +1125,8 @@
         {
           "type": "photo",
           "post_id": "netblocks/1579",
-          "url": "https://cdn4.telesco.pe/file/RmW2XrnQLzHxRGdL98KKBbDd4-yyt_vX8FYVosyKPLVwY_bi4n8OI-rXg4fGLD4iahozpVzcFcb-tagku2MuLSLXUzM2lWcrVbZluEDyNu7Du7aRTPSe0pXzWrJtM2o_7UIl5JjFMvZjwme1H03yBwowl-lfD2FMxbGsyLU4EfiQ1mMudX8_GD5ryDGJd2zDaG0aXjJA1nmThGCbwhsPhooRNoexmg3lGD8MCprCkUT_BxCtKwI_mAkTeDLlqdaXXWfPqwsOxB7anidJRRoBmkk7scJZn6hSRmysWt37-mtzLuAzmYpK77D9vtstb_LaQGaoOT_ko9P0bY2oVOG4rQ.jpg",
-          "full_url": "https://cdn4.telesco.pe/file/RmW2XrnQLzHxRGdL98KKBbDd4-yyt_vX8FYVosyKPLVwY_bi4n8OI-rXg4fGLD4iahozpVzcFcb-tagku2MuLSLXUzM2lWcrVbZluEDyNu7Du7aRTPSe0pXzWrJtM2o_7UIl5JjFMvZjwme1H03yBwowl-lfD2FMxbGsyLU4EfiQ1mMudX8_GD5ryDGJd2zDaG0aXjJA1nmThGCbwhsPhooRNoexmg3lGD8MCprCkUT_BxCtKwI_mAkTeDLlqdaXXWfPqwsOxB7anidJRRoBmkk7scJZn6hSRmysWt37-mtzLuAzmYpK77D9vtstb_LaQGaoOT_ko9P0bY2oVOG4rQ.jpg",
+          "url": "https://cdn4.telesco.pe/file/JkbiaXvRRPPmgOSEOGbe9AK8t8ZxSe5srdZyOkuSe8gCLHnjAgxG3kVojGsz9d57QuZeN9y9wj8SKhqoowDmDOEs9D1XqUS67RnbHSGxzeQR5jJr0wLeVTWb98dNJ35Mh8ypP0VEVv27PywMsiVvb1WJSm7SkC4mVVNkk_uSPSN41asGuwtBmmnfu_2lOtmwAWitq8QDV4cTvtPpmuK98dnmZWYBwjly8bvDz9YeQNoFwv5BIVNrruff4DGaYC2y3nKOxW6N51i39ZCKhWalh_AuvC-3T9z6MG6pBq3bPM6amZJus6gSmrkVI0iCzTONPJ0kqqWlmOvj_h48-697xQ.jpg",
+          "full_url": "https://cdn4.telesco.pe/file/JkbiaXvRRPPmgOSEOGbe9AK8t8ZxSe5srdZyOkuSe8gCLHnjAgxG3kVojGsz9d57QuZeN9y9wj8SKhqoowDmDOEs9D1XqUS67RnbHSGxzeQR5jJr0wLeVTWb98dNJ35Mh8ypP0VEVv27PywMsiVvb1WJSm7SkC4mVVNkk_uSPSN41asGuwtBmmnfu_2lOtmwAWitq8QDV4cTvtPpmuK98dnmZWYBwjly8bvDz9YeQNoFwv5BIVNrruff4DGaYC2y3nKOxW6N51i39ZCKhWalh_AuvC-3T9z6MG6pBq3bPM6amZJus6gSmrkVI0iCzTONPJ0kqqWlmOvj_h48-697xQ.jpg",
           "thumbnail": null,
           "local_path": "channels/netblocks/media/photo/netblocks_1579_0.jpg",
           "raw_url": "https://raw.githubusercontent.com/FutureCodeSystems/telscraper/main/channels/netblocks/media/photo/netblocks_1579_0.jpg",
@@ -634,8 +1135,8 @@
         {
           "type": "photo",
           "post_id": "netblocks/1579",
-          "url": "https://cdn4.telesco.pe/file/iKbccjLTTwEWejdTWmXAGiW8fMKodh-yuCZjGR-zxA--9NsjxKovFw10f-ZEYuWD6xjo_T4u4ZCQpDinLmzeDklgBcEsGOp26oOmexwtQkSo0ZHi9VOYDYef3stb0IVG4N8XPduTgQtIbKubLtj27_PQefPEe3VtzirCAXzz89C8I65dHRAz9dakyWxqPLPtCeZi4ErEwsrSeE7IvwL5FgitTSR60V1C-ZF30UX2REQxJepSpLyx_82oj20ISSRKPk_SEBNVnH_01LZroNXxIxO73tUMm9BQupwI4h8RbIffRlBLbNxOBRJ_5PnGw1MTWOIJayfUAi3lGbto46E17Q.jpg",
-          "full_url": "https://cdn4.telesco.pe/file/iKbccjLTTwEWejdTWmXAGiW8fMKodh-yuCZjGR-zxA--9NsjxKovFw10f-ZEYuWD6xjo_T4u4ZCQpDinLmzeDklgBcEsGOp26oOmexwtQkSo0ZHi9VOYDYef3stb0IVG4N8XPduTgQtIbKubLtj27_PQefPEe3VtzirCAXzz89C8I65dHRAz9dakyWxqPLPtCeZi4ErEwsrSeE7IvwL5FgitTSR60V1C-ZF30UX2REQxJepSpLyx_82oj20ISSRKPk_SEBNVnH_01LZroNXxIxO73tUMm9BQupwI4h8RbIffRlBLbNxOBRJ_5PnGw1MTWOIJayfUAi3lGbto46E17Q.jpg",
+          "url": "https://cdn4.telesco.pe/file/XdkkAHLK-4iu_XbZByt3B0ft8va_lgXCq6WUso0lyonev4FpHuRnMxWUxotNNsTkIQU5T62A0x9ehCmvn4fzoqA7r6vcOD_VQHjOCykst-MLxaoNVvyfH7IvynpV6oNQ3AsO32hN83jdip3iwz9FEL6BfwC9wwJT8Sz5kU70rfCVGe3gB2G-fsXE_sj22JwEPiNQYz3_SKMizZZJaHD3rvFpCB5qtSCXleZSJfU6-RGaIE6S3ZBsWdQZMcOwPsZYyql7sjug2QwQZZkZ62qi7_2MMKjDkpSQvqpVxiRXCf39oq0d4ARPOhIrLyi1OR1TQ6Az9wLeu6EbHs_zkCd7NA.jpg",
+          "full_url": "https://cdn4.telesco.pe/file/XdkkAHLK-4iu_XbZByt3B0ft8va_lgXCq6WUso0lyonev4FpHuRnMxWUxotNNsTkIQU5T62A0x9ehCmvn4fzoqA7r6vcOD_VQHjOCykst-MLxaoNVvyfH7IvynpV6oNQ3AsO32hN83jdip3iwz9FEL6BfwC9wwJT8Sz5kU70rfCVGe3gB2G-fsXE_sj22JwEPiNQYz3_SKMizZZJaHD3rvFpCB5qtSCXleZSJfU6-RGaIE6S3ZBsWdQZMcOwPsZYyql7sjug2QwQZZkZ62qi7_2MMKjDkpSQvqpVxiRXCf39oq0d4ARPOhIrLyi1OR1TQ6Az9wLeu6EbHs_zkCd7NA.jpg",
           "thumbnail": null,
           "local_path": "channels/netblocks/media/photo/netblocks_1579_1.jpg",
           "raw_url": "https://raw.githubusercontent.com/FutureCodeSystems/telscraper/main/channels/netblocks/media/photo/netblocks_1579_1.jpg",
@@ -671,7 +1172,7 @@
     "type": "album"
   },
   {
-    "index": 9,
+    "index": 15,
     "post_url": "https://t.me/netblocks/1578",
     "post_id": "netblocks/1578",
     "date": "2026-10-24T14:55:57+00:00",
@@ -683,8 +1184,8 @@
     "text": "⚠️ Confirmed: Network data show internet connectivity has been knocked out in occupied Crimea, amid power outages following Ukrainian drone attacks targeting energy infrastructure 🔌",
     "text_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29AA0.png')\"><b>⚠️</b></i> Confirmed: Network data show internet connectivity has been knocked out in occupied Crimea, amid power outages following Ukrainian drone attacks targeting energy infrastructure <i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F948C.png')\"><b>🔌</b></i>",
     "is_edited": false,
-    "views": 24600,
-    "views_raw": "24.6K",
+    "views": 29500,
+    "views_raw": "29.5K",
     "forward": {
       "forwarded": false,
       "from": null,
@@ -705,8 +1206,8 @@
         {
           "type": "photo",
           "post_id": "netblocks/1578",
-          "url": "https://cdn4.telesco.pe/file/RmW2XrnQLzHxRGdL98KKBbDd4-yyt_vX8FYVosyKPLVwY_bi4n8OI-rXg4fGLD4iahozpVzcFcb-tagku2MuLSLXUzM2lWcrVbZluEDyNu7Du7aRTPSe0pXzWrJtM2o_7UIl5JjFMvZjwme1H03yBwowl-lfD2FMxbGsyLU4EfiQ1mMudX8_GD5ryDGJd2zDaG0aXjJA1nmThGCbwhsPhooRNoexmg3lGD8MCprCkUT_BxCtKwI_mAkTeDLlqdaXXWfPqwsOxB7anidJRRoBmkk7scJZn6hSRmysWt37-mtzLuAzmYpK77D9vtstb_LaQGaoOT_ko9P0bY2oVOG4rQ.jpg",
-          "full_url": "https://cdn4.telesco.pe/file/RmW2XrnQLzHxRGdL98KKBbDd4-yyt_vX8FYVosyKPLVwY_bi4n8OI-rXg4fGLD4iahozpVzcFcb-tagku2MuLSLXUzM2lWcrVbZluEDyNu7Du7aRTPSe0pXzWrJtM2o_7UIl5JjFMvZjwme1H03yBwowl-lfD2FMxbGsyLU4EfiQ1mMudX8_GD5ryDGJd2zDaG0aXjJA1nmThGCbwhsPhooRNoexmg3lGD8MCprCkUT_BxCtKwI_mAkTeDLlqdaXXWfPqwsOxB7anidJRRoBmkk7scJZn6hSRmysWt37-mtzLuAzmYpK77D9vtstb_LaQGaoOT_ko9P0bY2oVOG4rQ.jpg",
+          "url": "https://cdn4.telesco.pe/file/JkbiaXvRRPPmgOSEOGbe9AK8t8ZxSe5srdZyOkuSe8gCLHnjAgxG3kVojGsz9d57QuZeN9y9wj8SKhqoowDmDOEs9D1XqUS67RnbHSGxzeQR5jJr0wLeVTWb98dNJ35Mh8ypP0VEVv27PywMsiVvb1WJSm7SkC4mVVNkk_uSPSN41asGuwtBmmnfu_2lOtmwAWitq8QDV4cTvtPpmuK98dnmZWYBwjly8bvDz9YeQNoFwv5BIVNrruff4DGaYC2y3nKOxW6N51i39ZCKhWalh_AuvC-3T9z6MG6pBq3bPM6amZJus6gSmrkVI0iCzTONPJ0kqqWlmOvj_h48-697xQ.jpg",
+          "full_url": "https://cdn4.telesco.pe/file/JkbiaXvRRPPmgOSEOGbe9AK8t8ZxSe5srdZyOkuSe8gCLHnjAgxG3kVojGsz9d57QuZeN9y9wj8SKhqoowDmDOEs9D1XqUS67RnbHSGxzeQR5jJr0wLeVTWb98dNJ35Mh8ypP0VEVv27PywMsiVvb1WJSm7SkC4mVVNkk_uSPSN41asGuwtBmmnfu_2lOtmwAWitq8QDV4cTvtPpmuK98dnmZWYBwjly8bvDz9YeQNoFwv5BIVNrruff4DGaYC2y3nKOxW6N51i39ZCKhWalh_AuvC-3T9z6MG6pBq3bPM6amZJus6gSmrkVI0iCzTONPJ0kqqWlmOvj_h48-697xQ.jpg",
           "thumbnail": null,
           "local_path": "channels/netblocks/media/photo/netblocks_1578_0.jpg",
           "raw_url": "https://raw.githubusercontent.com/FutureCodeSystems/telscraper/main/channels/netblocks/media/photo/netblocks_1578_0.jpg",
@@ -715,8 +1216,8 @@
         {
           "type": "photo",
           "post_id": "netblocks/1578",
-          "url": "https://cdn4.telesco.pe/file/hVg8F_QOAg2kvKVv35dBAb6rhdBN-HUJoswgwUmzls5eFgVBn2xlTwi1dOVy7Z3CnT-A57uyWwyAEizaqJjDLiRDdaGb8OCOQ_BWkw4UZEByd2zKhPQ9uXuvlqJWtTz8uz2PUXO__xK_VLX13czNiDe9wvni13AkS60wFeP5_gpC0rq965pGiGmSuH3lEIenvUi1ZQaxf0s9wP736h7IDlDhCt7jGYWek-yPx1sKumpXKIyyDuk5JghShSdH-rXZo2QrxoH5nHQLb7soy1TVp8b73ijtSVIUIIp5jbGU_50fADN5VweBJrjxEp2_yN8c4pAAP_4yLkLIZkZA4Qb0Eg.jpg",
-          "full_url": "https://cdn4.telesco.pe/file/hVg8F_QOAg2kvKVv35dBAb6rhdBN-HUJoswgwUmzls5eFgVBn2xlTwi1dOVy7Z3CnT-A57uyWwyAEizaqJjDLiRDdaGb8OCOQ_BWkw4UZEByd2zKhPQ9uXuvlqJWtTz8uz2PUXO__xK_VLX13czNiDe9wvni13AkS60wFeP5_gpC0rq965pGiGmSuH3lEIenvUi1ZQaxf0s9wP736h7IDlDhCt7jGYWek-yPx1sKumpXKIyyDuk5JghShSdH-rXZo2QrxoH5nHQLb7soy1TVp8b73ijtSVIUIIp5jbGU_50fADN5VweBJrjxEp2_yN8c4pAAP_4yLkLIZkZA4Qb0Eg.jpg",
+          "url": "https://cdn4.telesco.pe/file/Pvcj5O2ywgve-kwJBtBRhMKUCm2yG8Di8fZLBgoCWni4PdMlmVda5IBBSPJR8Wcro9FgAqlUnuuxSKJfZnVHWwpR91EFFYmQmhsYQ2qk0FoiLWqxhbawqCHI1yJUjMFX8NdJE_uguMqVKLol1ttDpE89bopuJvES9JDqCPLOHW2v7yY4-MO5vb_wTZQjcF8p6dtYnbSHZSYe2M2gMALS33dp4lHEgdovfPP6y5cOWJ9KIULnmJDNFmHmLgu0II_xI-lr4M57xUscbIj5kRzkiVmmFtwI4QeJLQMJQQrBJAVdzLVwALt9AI-K4QXQqF3cPY6NDPyc5Gp5JeB2OsarZg.jpg",
+          "full_url": "https://cdn4.telesco.pe/file/Pvcj5O2ywgve-kwJBtBRhMKUCm2yG8Di8fZLBgoCWni4PdMlmVda5IBBSPJR8Wcro9FgAqlUnuuxSKJfZnVHWwpR91EFFYmQmhsYQ2qk0FoiLWqxhbawqCHI1yJUjMFX8NdJE_uguMqVKLol1ttDpE89bopuJvES9JDqCPLOHW2v7yY4-MO5vb_wTZQjcF8p6dtYnbSHZSYe2M2gMALS33dp4lHEgdovfPP6y5cOWJ9KIULnmJDNFmHmLgu0II_xI-lr4M57xUscbIj5kRzkiVmmFtwI4QeJLQMJQQrBJAVdzLVwALt9AI-K4QXQqF3cPY6NDPyc5Gp5JeB2OsarZg.jpg",
           "thumbnail": null,
           "local_path": "channels/netblocks/media/photo/netblocks_1578_1.jpg",
           "raw_url": "https://raw.githubusercontent.com/FutureCodeSystems/telscraper/main/channels/netblocks/media/photo/netblocks_1578_1.jpg",
@@ -725,8 +1226,8 @@
         {
           "type": "photo",
           "post_id": "netblocks/1578",
-          "url": "https://cdn4.telesco.pe/file/oi_Wkn1joS7EH7cuhJmOg6UnQ3rKKP92fUcpRUyj2N4f30p43wxWf2xAX0oU4wdnULHKIsPDwn0hGG3__mixEEV9uU2RFLfd6y5B0jaFuaG0s5xwAleC3RT2VD228zNA1HmxRKX-U4X9V-K5q9tZ4cVf3MUuI6ASm9ZWR_SHPRNzkq2dnhw3MH5nL-PZukNl8tr-Fv1kBBAFm0fXQjkNocwzmHUosmeKzKWvrI0F9RHMnhhzGvogEpqXg2N9DAk-PyoFHR4m9Pbpu9SCWRR4dEEUpquQ4mGgPOBWpvi4u2bIyZF8QyslC7yzbTaZ73sXi-CjvlbDsG2EZxcQPwoB3g.jpg",
-          "full_url": "https://cdn4.telesco.pe/file/oi_Wkn1joS7EH7cuhJmOg6UnQ3rKKP92fUcpRUyj2N4f30p43wxWf2xAX0oU4wdnULHKIsPDwn0hGG3__mixEEV9uU2RFLfd6y5B0jaFuaG0s5xwAleC3RT2VD228zNA1HmxRKX-U4X9V-K5q9tZ4cVf3MUuI6ASm9ZWR_SHPRNzkq2dnhw3MH5nL-PZukNl8tr-Fv1kBBAFm0fXQjkNocwzmHUosmeKzKWvrI0F9RHMnhhzGvogEpqXg2N9DAk-PyoFHR4m9Pbpu9SCWRR4dEEUpquQ4mGgPOBWpvi4u2bIyZF8QyslC7yzbTaZ73sXi-CjvlbDsG2EZxcQPwoB3g.jpg",
+          "url": "https://cdn4.telesco.pe/file/o_dNFxfy8lrku4F9MbhKo5D3EVfbbX301WxHS9mNXd7ufc73aJUdV0Spv1n16rGcpFhZxQJUFHZr3rD54lik-oqbbAXTvGWcn9RSe550Vr_Zm--uKLO_0M2hSG8SFjGHTTXCcXo0tDIscT3kbVoPyDNSuloHn2FoUuZM0d9Ol-pOTTUFTaWFROdnFjHBi4CnDw9m2MT8vM3XGf7zuqvtA9eosXApDuoJaHkya9UjLRQUzXTMkAE8xpJKeAr5GxGgDXh_ujYFTKBCkqXqW--61NFmURHTfbvn-nM9WYLB7K2ccBMteg9PRjGjUc_7CyOXvuq-o1iC4PtrUWmZ0iM-5Q.jpg",
+          "full_url": "https://cdn4.telesco.pe/file/o_dNFxfy8lrku4F9MbhKo5D3EVfbbX301WxHS9mNXd7ufc73aJUdV0Spv1n16rGcpFhZxQJUFHZr3rD54lik-oqbbAXTvGWcn9RSe550Vr_Zm--uKLO_0M2hSG8SFjGHTTXCcXo0tDIscT3kbVoPyDNSuloHn2FoUuZM0d9Ol-pOTTUFTaWFROdnFjHBi4CnDw9m2MT8vM3XGf7zuqvtA9eosXApDuoJaHkya9UjLRQUzXTMkAE8xpJKeAr5GxGgDXh_ujYFTKBCkqXqW--61NFmURHTfbvn-nM9WYLB7K2ccBMteg9PRjGjUc_7CyOXvuq-o1iC4PtrUWmZ0iM-5Q.jpg",
           "thumbnail": null,
           "local_path": "channels/netblocks/media/photo/netblocks_1578_2.jpg",
           "raw_url": "https://raw.githubusercontent.com/FutureCodeSystems/telscraper/main/channels/netblocks/media/photo/netblocks_1578_2.jpg",
@@ -766,7 +1267,7 @@
     "type": "album"
   },
   {
-    "index": 10,
+    "index": 16,
     "post_url": "https://t.me/netblocks/1577",
     "post_id": "netblocks/1577",
     "date": "2026-10-24T00:36:17+00:00",
@@ -778,8 +1279,8 @@
     "text": "⚠️ Confirmed: Network data show internet connectivity has been knocked out in occupied Crimea, amid power outages following Ukrainian drone attacks targeting energy infrastructure 🔌",
     "text_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29AA0.png')\"><b>⚠️</b></i> Confirmed: Network data show internet connectivity has been knocked out in occupied Crimea, amid power outages following Ukrainian drone attacks targeting energy infrastructure <i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F948C.png')\"><b>🔌</b></i>",
     "is_edited": false,
-    "views": 20300,
-    "views_raw": "20.3K",
+    "views": 23400,
+    "views_raw": "23.4K",
     "forward": {
       "forwarded": false,
       "from": null,
@@ -800,8 +1301,8 @@
         {
           "type": "photo",
           "post_id": "netblocks/1577",
-          "url": "https://cdn4.telesco.pe/file/RmW2XrnQLzHxRGdL98KKBbDd4-yyt_vX8FYVosyKPLVwY_bi4n8OI-rXg4fGLD4iahozpVzcFcb-tagku2MuLSLXUzM2lWcrVbZluEDyNu7Du7aRTPSe0pXzWrJtM2o_7UIl5JjFMvZjwme1H03yBwowl-lfD2FMxbGsyLU4EfiQ1mMudX8_GD5ryDGJd2zDaG0aXjJA1nmThGCbwhsPhooRNoexmg3lGD8MCprCkUT_BxCtKwI_mAkTeDLlqdaXXWfPqwsOxB7anidJRRoBmkk7scJZn6hSRmysWt37-mtzLuAzmYpK77D9vtstb_LaQGaoOT_ko9P0bY2oVOG4rQ.jpg",
-          "full_url": "https://cdn4.telesco.pe/file/RmW2XrnQLzHxRGdL98KKBbDd4-yyt_vX8FYVosyKPLVwY_bi4n8OI-rXg4fGLD4iahozpVzcFcb-tagku2MuLSLXUzM2lWcrVbZluEDyNu7Du7aRTPSe0pXzWrJtM2o_7UIl5JjFMvZjwme1H03yBwowl-lfD2FMxbGsyLU4EfiQ1mMudX8_GD5ryDGJd2zDaG0aXjJA1nmThGCbwhsPhooRNoexmg3lGD8MCprCkUT_BxCtKwI_mAkTeDLlqdaXXWfPqwsOxB7anidJRRoBmkk7scJZn6hSRmysWt37-mtzLuAzmYpK77D9vtstb_LaQGaoOT_ko9P0bY2oVOG4rQ.jpg",
+          "url": "https://cdn4.telesco.pe/file/JkbiaXvRRPPmgOSEOGbe9AK8t8ZxSe5srdZyOkuSe8gCLHnjAgxG3kVojGsz9d57QuZeN9y9wj8SKhqoowDmDOEs9D1XqUS67RnbHSGxzeQR5jJr0wLeVTWb98dNJ35Mh8ypP0VEVv27PywMsiVvb1WJSm7SkC4mVVNkk_uSPSN41asGuwtBmmnfu_2lOtmwAWitq8QDV4cTvtPpmuK98dnmZWYBwjly8bvDz9YeQNoFwv5BIVNrruff4DGaYC2y3nKOxW6N51i39ZCKhWalh_AuvC-3T9z6MG6pBq3bPM6amZJus6gSmrkVI0iCzTONPJ0kqqWlmOvj_h48-697xQ.jpg",
+          "full_url": "https://cdn4.telesco.pe/file/JkbiaXvRRPPmgOSEOGbe9AK8t8ZxSe5srdZyOkuSe8gCLHnjAgxG3kVojGsz9d57QuZeN9y9wj8SKhqoowDmDOEs9D1XqUS67RnbHSGxzeQR5jJr0wLeVTWb98dNJ35Mh8ypP0VEVv27PywMsiVvb1WJSm7SkC4mVVNkk_uSPSN41asGuwtBmmnfu_2lOtmwAWitq8QDV4cTvtPpmuK98dnmZWYBwjly8bvDz9YeQNoFwv5BIVNrruff4DGaYC2y3nKOxW6N51i39ZCKhWalh_AuvC-3T9z6MG6pBq3bPM6amZJus6gSmrkVI0iCzTONPJ0kqqWlmOvj_h48-697xQ.jpg",
           "thumbnail": null,
           "local_path": "channels/netblocks/media/photo/netblocks_1577_0.jpg",
           "raw_url": "https://raw.githubusercontent.com/FutureCodeSystems/telscraper/main/channels/netblocks/media/photo/netblocks_1577_0.jpg",
@@ -810,8 +1311,8 @@
         {
           "type": "photo",
           "post_id": "netblocks/1577",
-          "url": "https://cdn4.telesco.pe/file/pFmgbUaUoCbsoe7FpRC5Y-sV7tkWc5uehIFynWFwMI9-Un1_TmwZGs3JIJDJdJVCRF4MI7diBgcX-vdvRSkLfOD5rwOBsRIM5qqCM0soTRKZsyN1Do5pXKGQPkXj-rSsZod-IPTAY2osxP5i4Z_lgOeuu_wpWEac4nN8y9vM68Xwlbj2yLgQIxlCO0QBnHMk4XvXHHXdU9nbpXKWNELxBh_EEerXqZbe-3i0j7H02lxIB_vHzeLncjlr0vJJrm1izGekjO3BJG3zsCywS4WFCojXyju-OgSE0s3XvFbady2a_fh84SSta5wFt8cxudylaHDTxScN8iqvbBaY431MiA.jpg",
-          "full_url": "https://cdn4.telesco.pe/file/pFmgbUaUoCbsoe7FpRC5Y-sV7tkWc5uehIFynWFwMI9-Un1_TmwZGs3JIJDJdJVCRF4MI7diBgcX-vdvRSkLfOD5rwOBsRIM5qqCM0soTRKZsyN1Do5pXKGQPkXj-rSsZod-IPTAY2osxP5i4Z_lgOeuu_wpWEac4nN8y9vM68Xwlbj2yLgQIxlCO0QBnHMk4XvXHHXdU9nbpXKWNELxBh_EEerXqZbe-3i0j7H02lxIB_vHzeLncjlr0vJJrm1izGekjO3BJG3zsCywS4WFCojXyju-OgSE0s3XvFbady2a_fh84SSta5wFt8cxudylaHDTxScN8iqvbBaY431MiA.jpg",
+          "url": "https://cdn4.telesco.pe/file/e-BnQv-JOCdSEtcD0UnCCt38Zqq8GpB8VDV_jT-3pFmRU0idZ8G_08ZMVxQ1TWC19te8GmW__ONVfrJxEyGUiZ0RM7uDmILjWzPnRm8bo5W8R43y8BuaDjHuZoFt9Ro66S4fF5HUyACN_lkzK4EaUrr1-9tYQ6Y-qluopNY8RWEJBg0KRTRbcntXHvb3h4W68czNgejRrVYBu-isI4DmjMw5VzN5Q77d4EoW1AYuz_UVc1L1LqORjaPp93r7TAdN6kJT2Hlz88tje2g5RoMXcdgZrp034AHxYQBbM0Nd7Ppxy1XfjolCrS5hgo8zkiNC1XWLOx2_jgNZvI7_Q3tGaw.jpg",
+          "full_url": "https://cdn4.telesco.pe/file/e-BnQv-JOCdSEtcD0UnCCt38Zqq8GpB8VDV_jT-3pFmRU0idZ8G_08ZMVxQ1TWC19te8GmW__ONVfrJxEyGUiZ0RM7uDmILjWzPnRm8bo5W8R43y8BuaDjHuZoFt9Ro66S4fF5HUyACN_lkzK4EaUrr1-9tYQ6Y-qluopNY8RWEJBg0KRTRbcntXHvb3h4W68czNgejRrVYBu-isI4DmjMw5VzN5Q77d4EoW1AYuz_UVc1L1LqORjaPp93r7TAdN6kJT2Hlz88tje2g5RoMXcdgZrp034AHxYQBbM0Nd7Ppxy1XfjolCrS5hgo8zkiNC1XWLOx2_jgNZvI7_Q3tGaw.jpg",
           "thumbnail": null,
           "local_path": "channels/netblocks/media/photo/netblocks_1577_1.jpg",
           "raw_url": "https://raw.githubusercontent.com/FutureCodeSystems/telscraper/main/channels/netblocks/media/photo/netblocks_1577_1.jpg",
@@ -849,7 +1350,7 @@
     "type": "album"
   },
   {
-    "index": 11,
+    "index": 17,
     "post_url": "https://t.me/netblocks/1576",
     "post_id": "netblocks/1576",
     "date": "2026-10-22T14:17:02+00:00",
@@ -861,8 +1362,8 @@
     "text": "⚠️ Confirmed: Metrics show a disruption to internet connectivity in Zhytomyr Oblast, #Ukraine, corresponding to the third set of power outages this week as Russia&#39;s strategy of drone attacks targeting energy infrastructure during the colder months expands westward",
     "text_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29AA0.png')\"><b>⚠️</b></i> Confirmed: Metrics show a disruption to internet connectivity in Zhytomyr Oblast, <a href=\"?q=%23Ukraine\">#Ukraine</a>, corresponding to the third set of power outages this week as Russia&#39;s strategy of drone attacks targeting energy infrastructure during the colder months expands westward",
     "is_edited": false,
-    "views": 20500,
-    "views_raw": "20.5K",
+    "views": 24300,
+    "views_raw": "24.3K",
     "forward": {
       "forwarded": false,
       "from": null,
@@ -883,8 +1384,8 @@
         {
           "type": "photo",
           "post_id": "netblocks/1576",
-          "url": "https://cdn4.telesco.pe/file/RmW2XrnQLzHxRGdL98KKBbDd4-yyt_vX8FYVosyKPLVwY_bi4n8OI-rXg4fGLD4iahozpVzcFcb-tagku2MuLSLXUzM2lWcrVbZluEDyNu7Du7aRTPSe0pXzWrJtM2o_7UIl5JjFMvZjwme1H03yBwowl-lfD2FMxbGsyLU4EfiQ1mMudX8_GD5ryDGJd2zDaG0aXjJA1nmThGCbwhsPhooRNoexmg3lGD8MCprCkUT_BxCtKwI_mAkTeDLlqdaXXWfPqwsOxB7anidJRRoBmkk7scJZn6hSRmysWt37-mtzLuAzmYpK77D9vtstb_LaQGaoOT_ko9P0bY2oVOG4rQ.jpg",
-          "full_url": "https://cdn4.telesco.pe/file/RmW2XrnQLzHxRGdL98KKBbDd4-yyt_vX8FYVosyKPLVwY_bi4n8OI-rXg4fGLD4iahozpVzcFcb-tagku2MuLSLXUzM2lWcrVbZluEDyNu7Du7aRTPSe0pXzWrJtM2o_7UIl5JjFMvZjwme1H03yBwowl-lfD2FMxbGsyLU4EfiQ1mMudX8_GD5ryDGJd2zDaG0aXjJA1nmThGCbwhsPhooRNoexmg3lGD8MCprCkUT_BxCtKwI_mAkTeDLlqdaXXWfPqwsOxB7anidJRRoBmkk7scJZn6hSRmysWt37-mtzLuAzmYpK77D9vtstb_LaQGaoOT_ko9P0bY2oVOG4rQ.jpg",
+          "url": "https://cdn4.telesco.pe/file/JkbiaXvRRPPmgOSEOGbe9AK8t8ZxSe5srdZyOkuSe8gCLHnjAgxG3kVojGsz9d57QuZeN9y9wj8SKhqoowDmDOEs9D1XqUS67RnbHSGxzeQR5jJr0wLeVTWb98dNJ35Mh8ypP0VEVv27PywMsiVvb1WJSm7SkC4mVVNkk_uSPSN41asGuwtBmmnfu_2lOtmwAWitq8QDV4cTvtPpmuK98dnmZWYBwjly8bvDz9YeQNoFwv5BIVNrruff4DGaYC2y3nKOxW6N51i39ZCKhWalh_AuvC-3T9z6MG6pBq3bPM6amZJus6gSmrkVI0iCzTONPJ0kqqWlmOvj_h48-697xQ.jpg",
+          "full_url": "https://cdn4.telesco.pe/file/JkbiaXvRRPPmgOSEOGbe9AK8t8ZxSe5srdZyOkuSe8gCLHnjAgxG3kVojGsz9d57QuZeN9y9wj8SKhqoowDmDOEs9D1XqUS67RnbHSGxzeQR5jJr0wLeVTWb98dNJ35Mh8ypP0VEVv27PywMsiVvb1WJSm7SkC4mVVNkk_uSPSN41asGuwtBmmnfu_2lOtmwAWitq8QDV4cTvtPpmuK98dnmZWYBwjly8bvDz9YeQNoFwv5BIVNrruff4DGaYC2y3nKOxW6N51i39ZCKhWalh_AuvC-3T9z6MG6pBq3bPM6amZJus6gSmrkVI0iCzTONPJ0kqqWlmOvj_h48-697xQ.jpg",
           "thumbnail": null,
           "local_path": "channels/netblocks/media/photo/netblocks_1576_0.jpg",
           "raw_url": "https://raw.githubusercontent.com/FutureCodeSystems/telscraper/main/channels/netblocks/media/photo/netblocks_1576_0.jpg",
@@ -893,8 +1394,8 @@
         {
           "type": "photo",
           "post_id": "netblocks/1576",
-          "url": "https://cdn4.telesco.pe/file/EXegNI9zmoiLXJknofnSbEbXB8KDlSF4DGcm_TV5MT_-9dgyGyT-AYth4wFn0SJUbUoLfzm4itKqHqVFCks-mewpCTWVRRGBJKL62e_Vm3zb34lGJZGMrUdk22WbBPrubaeFQ2fWaDnnmnYzCQdX98t7Bhlq_2EGxuUwzyUiYIQ-ewmPOxZJkobcx7tTUTy5QD0gVRy4OjZimv0TfZkbUWGtPQulp4pJ-FPHr7yq-qMbknqBiD40UtOI0wFasz7aWjksq1LViT4kFgrBS1a4ncpWtjeH88SicFHHjnRZJvc2r7ezDvkgGrd-adR0ECVOFbWgUYhMdlHNS4YHngcc_g.jpg",
-          "full_url": "https://cdn4.telesco.pe/file/EXegNI9zmoiLXJknofnSbEbXB8KDlSF4DGcm_TV5MT_-9dgyGyT-AYth4wFn0SJUbUoLfzm4itKqHqVFCks-mewpCTWVRRGBJKL62e_Vm3zb34lGJZGMrUdk22WbBPrubaeFQ2fWaDnnmnYzCQdX98t7Bhlq_2EGxuUwzyUiYIQ-ewmPOxZJkobcx7tTUTy5QD0gVRy4OjZimv0TfZkbUWGtPQulp4pJ-FPHr7yq-qMbknqBiD40UtOI0wFasz7aWjksq1LViT4kFgrBS1a4ncpWtjeH88SicFHHjnRZJvc2r7ezDvkgGrd-adR0ECVOFbWgUYhMdlHNS4YHngcc_g.jpg",
+          "url": "https://cdn4.telesco.pe/file/Ux9a9CUnh_U0qh7fIUF5-zAdfv-UMtReWxQ4BrNuSomiV3OVYzvFYVqPxOlWPTgPHUXaSqIFY9O52ZA6eytsSksK52BRlO04MikclsHI4wtwUO4f_KrrZzl297zKZwrAP_55RkVjCQx5XvJa783t8KTNjMSQrWuOWnKkOiSFETgAt3ACse07HEwKBjdJDxw4yncWOYj95Rq_6QuhM-CWxnu6waM5ntrCMhPZwFmuhYElc0Pk8GIkkW1bF9MRcsKbN4tLujir6uyhy-UiF7SOn2XZT0HEkTlaBSjFCa8sTaD4S4V9wQgDc9vz-GYVauqw3A3cTgtRl2WftP7bBAOtfA.jpg",
+          "full_url": "https://cdn4.telesco.pe/file/Ux9a9CUnh_U0qh7fIUF5-zAdfv-UMtReWxQ4BrNuSomiV3OVYzvFYVqPxOlWPTgPHUXaSqIFY9O52ZA6eytsSksK52BRlO04MikclsHI4wtwUO4f_KrrZzl297zKZwrAP_55RkVjCQx5XvJa783t8KTNjMSQrWuOWnKkOiSFETgAt3ACse07HEwKBjdJDxw4yncWOYj95Rq_6QuhM-CWxnu6waM5ntrCMhPZwFmuhYElc0Pk8GIkkW1bF9MRcsKbN4tLujir6uyhy-UiF7SOn2XZT0HEkTlaBSjFCa8sTaD4S4V9wQgDc9vz-GYVauqw3A3cTgtRl2WftP7bBAOtfA.jpg",
           "thumbnail": null,
           "local_path": "channels/netblocks/media/photo/netblocks_1576_1.jpg",
           "raw_url": "https://raw.githubusercontent.com/FutureCodeSystems/telscraper/main/channels/netblocks/media/photo/netblocks_1576_1.jpg",
@@ -933,7 +1434,7 @@
     "type": "album"
   },
   {
-    "index": 12,
+    "index": 18,
     "post_url": "https://t.me/netblocks/1575",
     "post_id": "netblocks/1575",
     "date": "2026-10-21T18:06:32+00:00",
@@ -945,8 +1446,8 @@
     "text": "⚠️ Confirmed: Network data show an ongoing disruption to North Korea&#39;s already limited internet connectivity. The incident corresponds with the loss of international access to websites under the country&#39;s .kp domain.",
     "text_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29AA0.png')\"><b>⚠️</b></i> Confirmed: Network data show an ongoing disruption to North Korea&#39;s already limited internet connectivity. The incident corresponds with the loss of international access to websites under the country&#39;s .kp domain.",
     "is_edited": false,
-    "views": 33000,
-    "views_raw": "33K",
+    "views": 35500,
+    "views_raw": "35.5K",
     "forward": {
       "forwarded": false,
       "from": null,
@@ -967,8 +1468,8 @@
         {
           "type": "photo",
           "post_id": "netblocks/1575",
-          "url": "https://cdn4.telesco.pe/file/RmW2XrnQLzHxRGdL98KKBbDd4-yyt_vX8FYVosyKPLVwY_bi4n8OI-rXg4fGLD4iahozpVzcFcb-tagku2MuLSLXUzM2lWcrVbZluEDyNu7Du7aRTPSe0pXzWrJtM2o_7UIl5JjFMvZjwme1H03yBwowl-lfD2FMxbGsyLU4EfiQ1mMudX8_GD5ryDGJd2zDaG0aXjJA1nmThGCbwhsPhooRNoexmg3lGD8MCprCkUT_BxCtKwI_mAkTeDLlqdaXXWfPqwsOxB7anidJRRoBmkk7scJZn6hSRmysWt37-mtzLuAzmYpK77D9vtstb_LaQGaoOT_ko9P0bY2oVOG4rQ.jpg",
-          "full_url": "https://cdn4.telesco.pe/file/RmW2XrnQLzHxRGdL98KKBbDd4-yyt_vX8FYVosyKPLVwY_bi4n8OI-rXg4fGLD4iahozpVzcFcb-tagku2MuLSLXUzM2lWcrVbZluEDyNu7Du7aRTPSe0pXzWrJtM2o_7UIl5JjFMvZjwme1H03yBwowl-lfD2FMxbGsyLU4EfiQ1mMudX8_GD5ryDGJd2zDaG0aXjJA1nmThGCbwhsPhooRNoexmg3lGD8MCprCkUT_BxCtKwI_mAkTeDLlqdaXXWfPqwsOxB7anidJRRoBmkk7scJZn6hSRmysWt37-mtzLuAzmYpK77D9vtstb_LaQGaoOT_ko9P0bY2oVOG4rQ.jpg",
+          "url": "https://cdn4.telesco.pe/file/JkbiaXvRRPPmgOSEOGbe9AK8t8ZxSe5srdZyOkuSe8gCLHnjAgxG3kVojGsz9d57QuZeN9y9wj8SKhqoowDmDOEs9D1XqUS67RnbHSGxzeQR5jJr0wLeVTWb98dNJ35Mh8ypP0VEVv27PywMsiVvb1WJSm7SkC4mVVNkk_uSPSN41asGuwtBmmnfu_2lOtmwAWitq8QDV4cTvtPpmuK98dnmZWYBwjly8bvDz9YeQNoFwv5BIVNrruff4DGaYC2y3nKOxW6N51i39ZCKhWalh_AuvC-3T9z6MG6pBq3bPM6amZJus6gSmrkVI0iCzTONPJ0kqqWlmOvj_h48-697xQ.jpg",
+          "full_url": "https://cdn4.telesco.pe/file/JkbiaXvRRPPmgOSEOGbe9AK8t8ZxSe5srdZyOkuSe8gCLHnjAgxG3kVojGsz9d57QuZeN9y9wj8SKhqoowDmDOEs9D1XqUS67RnbHSGxzeQR5jJr0wLeVTWb98dNJ35Mh8ypP0VEVv27PywMsiVvb1WJSm7SkC4mVVNkk_uSPSN41asGuwtBmmnfu_2lOtmwAWitq8QDV4cTvtPpmuK98dnmZWYBwjly8bvDz9YeQNoFwv5BIVNrruff4DGaYC2y3nKOxW6N51i39ZCKhWalh_AuvC-3T9z6MG6pBq3bPM6amZJus6gSmrkVI0iCzTONPJ0kqqWlmOvj_h48-697xQ.jpg",
           "thumbnail": null,
           "local_path": "channels/netblocks/media/photo/netblocks_1575_0.jpg",
           "raw_url": "https://raw.githubusercontent.com/FutureCodeSystems/telscraper/main/channels/netblocks/media/photo/netblocks_1575_0.jpg",
@@ -977,8 +1478,8 @@
         {
           "type": "photo",
           "post_id": "netblocks/1575",
-          "url": "https://cdn4.telesco.pe/file/SfSU_vqRjLV5txFi9BA1QLkWxhNeDrN9w3XFT3VVHe47YvIF3z2gFqhe1RXNQ4ufjcen7DZyxzDH-Y35css0fn7tjr7glmZM36CA5B8trwGe11WCR6MyZ-9FCbl_8IaAlGQn6yAOgSPWAHTvlVv9lwe-qMYfigkFwdgXHqF2cF71VCCyTtlV9F5zzWXZDIWwugjWVplELN8d4FvUXZMvZVk82ucycJOy0hq9WmpXWvlky5VbXR8nVkUF3NaRVYBim5dXRoO1tI3PVsU4PcIorZMpHw_3F03PMG57FU4c7T57gb3dD5ZoT3So8h3nqIVp_qqAna0skxzL-JKjByRC1Q.jpg",
-          "full_url": "https://cdn4.telesco.pe/file/SfSU_vqRjLV5txFi9BA1QLkWxhNeDrN9w3XFT3VVHe47YvIF3z2gFqhe1RXNQ4ufjcen7DZyxzDH-Y35css0fn7tjr7glmZM36CA5B8trwGe11WCR6MyZ-9FCbl_8IaAlGQn6yAOgSPWAHTvlVv9lwe-qMYfigkFwdgXHqF2cF71VCCyTtlV9F5zzWXZDIWwugjWVplELN8d4FvUXZMvZVk82ucycJOy0hq9WmpXWvlky5VbXR8nVkUF3NaRVYBim5dXRoO1tI3PVsU4PcIorZMpHw_3F03PMG57FU4c7T57gb3dD5ZoT3So8h3nqIVp_qqAna0skxzL-JKjByRC1Q.jpg",
+          "url": "https://cdn4.telesco.pe/file/RZRsz5r0wkMZjlKGtCjRD8Q9EpmIvl-cbiYJse3dp09nYU0pNhR1vDi43rVJBSXv03q8e1LE8bi5tZ50qMkzl0lKZXINPwr-OugmLMvWvnOJo619UV71s3JQVR_f5etmHhfwlMdjQA1x2-nHNefCHibgrLIfbKOumh0T_rtHZkRPo0SdAEmaDceST5INLnWkdH9Z2IA9fYWA58WYLl7KID_K_tGiwt2IbTXnbyt7fRtVuEjk4Nng0yLzxSDqK1hBRGoP4Y27fNyEJnGGZxau_uXl3rbDxZx5j5KJI54YbB1wsv8qTEr40V811uwtO4-a4rfbyG8R5QBZUGdLBm4NIA.jpg",
+          "full_url": "https://cdn4.telesco.pe/file/RZRsz5r0wkMZjlKGtCjRD8Q9EpmIvl-cbiYJse3dp09nYU0pNhR1vDi43rVJBSXv03q8e1LE8bi5tZ50qMkzl0lKZXINPwr-OugmLMvWvnOJo619UV71s3JQVR_f5etmHhfwlMdjQA1x2-nHNefCHibgrLIfbKOumh0T_rtHZkRPo0SdAEmaDceST5INLnWkdH9Z2IA9fYWA58WYLl7KID_K_tGiwt2IbTXnbyt7fRtVuEjk4Nng0yLzxSDqK1hBRGoP4Y27fNyEJnGGZxau_uXl3rbDxZx5j5KJI54YbB1wsv8qTEr40V811uwtO4-a4rfbyG8R5QBZUGdLBm4NIA.jpg",
           "thumbnail": null,
           "local_path": "channels/netblocks/media/photo/netblocks_1575_1.jpg",
           "raw_url": "https://raw.githubusercontent.com/FutureCodeSystems/telscraper/main/channels/netblocks/media/photo/netblocks_1575_1.jpg",
@@ -1018,7 +1519,7 @@
     "type": "album"
   },
   {
-    "index": 13,
+    "index": 19,
     "post_url": "https://t.me/netblocks/1574",
     "post_id": "netblocks/1574",
     "date": "2026-10-18T23:15:32+00:00",
@@ -1030,8 +1531,8 @@
     "text": "⚠️ Confirmed: Network data show a significant decline in internet connectivity in Donetsk Oblast, Russian-occupied #Ukraine, amid renewed Ukrainian drone attacks on energy infrastructure; observed connectivity is now down to 39% of ordinary levels",
     "text_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29AA0.png')\"><b>⚠️</b></i> Confirmed: Network data show a significant decline in internet connectivity in Donetsk Oblast, Russian-occupied <a href=\"?q=%23Ukraine\">#Ukraine</a>, amid renewed Ukrainian drone attacks on energy infrastructure; observed connectivity is now down to 39% of ordinary levels",
     "is_edited": false,
-    "views": 22000,
-    "views_raw": "22K",
+    "views": 23700,
+    "views_raw": "23.7K",
     "forward": {
       "forwarded": false,
       "from": null,
@@ -1052,8 +1553,8 @@
         {
           "type": "photo",
           "post_id": "netblocks/1574",
-          "url": "https://cdn4.telesco.pe/file/RmW2XrnQLzHxRGdL98KKBbDd4-yyt_vX8FYVosyKPLVwY_bi4n8OI-rXg4fGLD4iahozpVzcFcb-tagku2MuLSLXUzM2lWcrVbZluEDyNu7Du7aRTPSe0pXzWrJtM2o_7UIl5JjFMvZjwme1H03yBwowl-lfD2FMxbGsyLU4EfiQ1mMudX8_GD5ryDGJd2zDaG0aXjJA1nmThGCbwhsPhooRNoexmg3lGD8MCprCkUT_BxCtKwI_mAkTeDLlqdaXXWfPqwsOxB7anidJRRoBmkk7scJZn6hSRmysWt37-mtzLuAzmYpK77D9vtstb_LaQGaoOT_ko9P0bY2oVOG4rQ.jpg",
-          "full_url": "https://cdn4.telesco.pe/file/RmW2XrnQLzHxRGdL98KKBbDd4-yyt_vX8FYVosyKPLVwY_bi4n8OI-rXg4fGLD4iahozpVzcFcb-tagku2MuLSLXUzM2lWcrVbZluEDyNu7Du7aRTPSe0pXzWrJtM2o_7UIl5JjFMvZjwme1H03yBwowl-lfD2FMxbGsyLU4EfiQ1mMudX8_GD5ryDGJd2zDaG0aXjJA1nmThGCbwhsPhooRNoexmg3lGD8MCprCkUT_BxCtKwI_mAkTeDLlqdaXXWfPqwsOxB7anidJRRoBmkk7scJZn6hSRmysWt37-mtzLuAzmYpK77D9vtstb_LaQGaoOT_ko9P0bY2oVOG4rQ.jpg",
+          "url": "https://cdn4.telesco.pe/file/JkbiaXvRRPPmgOSEOGbe9AK8t8ZxSe5srdZyOkuSe8gCLHnjAgxG3kVojGsz9d57QuZeN9y9wj8SKhqoowDmDOEs9D1XqUS67RnbHSGxzeQR5jJr0wLeVTWb98dNJ35Mh8ypP0VEVv27PywMsiVvb1WJSm7SkC4mVVNkk_uSPSN41asGuwtBmmnfu_2lOtmwAWitq8QDV4cTvtPpmuK98dnmZWYBwjly8bvDz9YeQNoFwv5BIVNrruff4DGaYC2y3nKOxW6N51i39ZCKhWalh_AuvC-3T9z6MG6pBq3bPM6amZJus6gSmrkVI0iCzTONPJ0kqqWlmOvj_h48-697xQ.jpg",
+          "full_url": "https://cdn4.telesco.pe/file/JkbiaXvRRPPmgOSEOGbe9AK8t8ZxSe5srdZyOkuSe8gCLHnjAgxG3kVojGsz9d57QuZeN9y9wj8SKhqoowDmDOEs9D1XqUS67RnbHSGxzeQR5jJr0wLeVTWb98dNJ35Mh8ypP0VEVv27PywMsiVvb1WJSm7SkC4mVVNkk_uSPSN41asGuwtBmmnfu_2lOtmwAWitq8QDV4cTvtPpmuK98dnmZWYBwjly8bvDz9YeQNoFwv5BIVNrruff4DGaYC2y3nKOxW6N51i39ZCKhWalh_AuvC-3T9z6MG6pBq3bPM6amZJus6gSmrkVI0iCzTONPJ0kqqWlmOvj_h48-697xQ.jpg",
           "thumbnail": null,
           "local_path": "channels/netblocks/media/photo/netblocks_1574_0.jpg",
           "raw_url": "https://raw.githubusercontent.com/FutureCodeSystems/telscraper/main/channels/netblocks/media/photo/netblocks_1574_0.jpg",
@@ -1062,8 +1563,8 @@
         {
           "type": "photo",
           "post_id": "netblocks/1574",
-          "url": "https://cdn4.telesco.pe/file/JBoB66jWSc0FAcTSToq8opw5H5R2QMhmIbgPYDD1LkO73LzUqjRhXzHA4PH9BAOOM2rTo8DA8C_aN7Qckyv77WzaKlFrjpQkb7dQ1O0a-rt9yTArPoPqpBc_fbisSWHCfVPXZg-vklwnenlPOCkeeMWX5OwDSvDB-XVIFM5fqmcQsJeB2j9v5pcpYMUtC8AwVho9xm1uSwUX2jalws6pMF1cHdx1UJpUeotv2maoRkW-wJaqrbdebh1WLZU0sw2IO8J8WriS31rQ2_m6dDZxYGmTLJPoz3N_MB6dQXfTln-O59fzour00iXHbuD2Vi7s3bDpl2FFncadOR8NAdJDyg.jpg",
-          "full_url": "https://cdn4.telesco.pe/file/JBoB66jWSc0FAcTSToq8opw5H5R2QMhmIbgPYDD1LkO73LzUqjRhXzHA4PH9BAOOM2rTo8DA8C_aN7Qckyv77WzaKlFrjpQkb7dQ1O0a-rt9yTArPoPqpBc_fbisSWHCfVPXZg-vklwnenlPOCkeeMWX5OwDSvDB-XVIFM5fqmcQsJeB2j9v5pcpYMUtC8AwVho9xm1uSwUX2jalws6pMF1cHdx1UJpUeotv2maoRkW-wJaqrbdebh1WLZU0sw2IO8J8WriS31rQ2_m6dDZxYGmTLJPoz3N_MB6dQXfTln-O59fzour00iXHbuD2Vi7s3bDpl2FFncadOR8NAdJDyg.jpg",
+          "url": "https://cdn4.telesco.pe/file/LqiMgrPBOXv1TXyLPgKIdPh-clO0GaQ6fdP7ZhEKHeKnJ6wmANs5_ZiK68VCVQzxEmgsAjnpcCG9HKT02bTKhBDxqOPO1RnCAaUU8iZu9l5vQ0Ych1SKagdETgC4YwCiNT5-U1zg71IcOjJC-aqLTFJ9OZWtwS5Pj_99hurZfVD49Oz9y4Ws9EWRg0PplRYttUSD0Hr4SwebyADoRcQO5op_qGKI9JI4sk-RG0oYW0O9lxoe79XaD8KFOvLSOYYb2A3RnAiZlOZdJ5yk0qhotBN4DfoL9lHACEjCWUN6GKge1vpS2JxWg5eLnI1iNzwO025gX5_CXdbJCI9xdE0Lqg.jpg",
+          "full_url": "https://cdn4.telesco.pe/file/LqiMgrPBOXv1TXyLPgKIdPh-clO0GaQ6fdP7ZhEKHeKnJ6wmANs5_ZiK68VCVQzxEmgsAjnpcCG9HKT02bTKhBDxqOPO1RnCAaUU8iZu9l5vQ0Ych1SKagdETgC4YwCiNT5-U1zg71IcOjJC-aqLTFJ9OZWtwS5Pj_99hurZfVD49Oz9y4Ws9EWRg0PplRYttUSD0Hr4SwebyADoRcQO5op_qGKI9JI4sk-RG0oYW0O9lxoe79XaD8KFOvLSOYYb2A3RnAiZlOZdJ5yk0qhotBN4DfoL9lHACEjCWUN6GKge1vpS2JxWg5eLnI1iNzwO025gX5_CXdbJCI9xdE0Lqg.jpg",
           "thumbnail": null,
           "local_path": "channels/netblocks/media/photo/netblocks_1574_1.jpg",
           "raw_url": "https://raw.githubusercontent.com/FutureCodeSystems/telscraper/main/channels/netblocks/media/photo/netblocks_1574_1.jpg",
@@ -1097,511 +1598,6 @@
       "😢",
       "😁",
       "🔥"
-    ],
-    "reactions": [],
-    "type": "album"
-  },
-  {
-    "index": 14,
-    "post_url": "https://t.me/netblocks/1573",
-    "post_id": "netblocks/1573",
-    "date": "2026-10-18T01:48:28+00:00",
-    "date_unix": 1792288108,
-    "edit_date": null,
-    "edit_date_unix": null,
-    "author": null,
-    "author_url": null,
-    "text": "⚠️ Confirmed: Russian social media network VK (VKontakte) is currently experiencing a major disruption, with metrics showing connectivity at 56% of ordinary levels. The incident comes amid reports of a Ukrainian drone attack in the vicinity of its St. Petersburg data center",
-    "text_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29AA0.png')\"><b>⚠️</b></i> Confirmed: Russian social media network VK (VKontakte) is currently experiencing a major disruption, with metrics showing connectivity at 56% of ordinary levels. The incident comes amid reports of a Ukrainian drone attack in the vicinity of its St. Petersburg data center",
-    "is_edited": false,
-    "views": 24300,
-    "views_raw": "24.3K",
-    "forward": {
-      "forwarded": false,
-      "from": null,
-      "from_url": null,
-      "date": null,
-      "date_unix": null
-    },
-    "reply": {
-      "is_reply": false,
-      "to_url": null,
-      "to_text": null
-    },
-    "pinned": false,
-    "media": {
-      "has_media": true,
-      "type": "album",
-      "items": [
-        {
-          "type": "photo",
-          "post_id": "netblocks/1573",
-          "url": "https://cdn4.telesco.pe/file/RmW2XrnQLzHxRGdL98KKBbDd4-yyt_vX8FYVosyKPLVwY_bi4n8OI-rXg4fGLD4iahozpVzcFcb-tagku2MuLSLXUzM2lWcrVbZluEDyNu7Du7aRTPSe0pXzWrJtM2o_7UIl5JjFMvZjwme1H03yBwowl-lfD2FMxbGsyLU4EfiQ1mMudX8_GD5ryDGJd2zDaG0aXjJA1nmThGCbwhsPhooRNoexmg3lGD8MCprCkUT_BxCtKwI_mAkTeDLlqdaXXWfPqwsOxB7anidJRRoBmkk7scJZn6hSRmysWt37-mtzLuAzmYpK77D9vtstb_LaQGaoOT_ko9P0bY2oVOG4rQ.jpg",
-          "full_url": "https://cdn4.telesco.pe/file/RmW2XrnQLzHxRGdL98KKBbDd4-yyt_vX8FYVosyKPLVwY_bi4n8OI-rXg4fGLD4iahozpVzcFcb-tagku2MuLSLXUzM2lWcrVbZluEDyNu7Du7aRTPSe0pXzWrJtM2o_7UIl5JjFMvZjwme1H03yBwowl-lfD2FMxbGsyLU4EfiQ1mMudX8_GD5ryDGJd2zDaG0aXjJA1nmThGCbwhsPhooRNoexmg3lGD8MCprCkUT_BxCtKwI_mAkTeDLlqdaXXWfPqwsOxB7anidJRRoBmkk7scJZn6hSRmysWt37-mtzLuAzmYpK77D9vtstb_LaQGaoOT_ko9P0bY2oVOG4rQ.jpg",
-          "thumbnail": null,
-          "local_path": "channels/netblocks/media/photo/netblocks_1573_0.jpg",
-          "raw_url": "https://raw.githubusercontent.com/FutureCodeSystems/telscraper/main/channels/netblocks/media/photo/netblocks_1573_0.jpg",
-          "size_bytes": 4605
-        },
-        {
-          "type": "photo",
-          "post_id": "netblocks/1573",
-          "url": "https://cdn4.telesco.pe/file/RQP9SB97AuwcuoZnM7tDuxjyY_1nQ5cVF2hnTIiEaTHkQCUdVgSNaxMQcmJeq2vUxH7nynpbxtNexFL92ISnIyOV00slvpbAIDgVidkR7_6g60Q1vebABg_ZSuinq3bdUkEn8VVFl2XKltKDQfn5wwAmWwz9KDZwtRPUMxSfS5Kxrp8UdJal-eZdz9qjrN6MWpdicywIo5juYElFfwq7HfJnXfL2AgEt6ZlbnZ8WoRW1OpUsQoySB2Mx-s2_mo9GramUkjHsLNGY7d6YQD3hejRLDNb-XUfxp14QQdIUcwqk3gPpl6gX-oPqCCJwlP5uTV-rTt58mKcV9KyjnJ2WgQ.jpg",
-          "full_url": "https://cdn4.telesco.pe/file/RQP9SB97AuwcuoZnM7tDuxjyY_1nQ5cVF2hnTIiEaTHkQCUdVgSNaxMQcmJeq2vUxH7nynpbxtNexFL92ISnIyOV00slvpbAIDgVidkR7_6g60Q1vebABg_ZSuinq3bdUkEn8VVFl2XKltKDQfn5wwAmWwz9KDZwtRPUMxSfS5Kxrp8UdJal-eZdz9qjrN6MWpdicywIo5juYElFfwq7HfJnXfL2AgEt6ZlbnZ8WoRW1OpUsQoySB2Mx-s2_mo9GramUkjHsLNGY7d6YQD3hejRLDNb-XUfxp14QQdIUcwqk3gPpl6gX-oPqCCJwlP5uTV-rTt58mKcV9KyjnJ2WgQ.jpg",
-          "thumbnail": null,
-          "local_path": "channels/netblocks/media/photo/netblocks_1573_1.jpg",
-          "raw_url": "https://raw.githubusercontent.com/FutureCodeSystems/telscraper/main/channels/netblocks/media/photo/netblocks_1573_1.jpg",
-          "size_bytes": 32380
-        }
-      ]
-    },
-    "poll": {
-      "has_poll": false,
-      "question": null,
-      "options": [],
-      "total_votes": null,
-      "is_anonymous": null,
-      "is_closed": false
-    },
-    "buttons": [],
-    "hashtags": [
-      "ffffff",
-      "d7e3ec"
-    ],
-    "mentions": [],
-    "links": [],
-    "emoji": [
-      "️",
-      "🎉",
-      "😁",
-      "🤬",
-      "😢",
-      "🔥",
-      "👍",
-      "👏",
-      "🤯",
-      "😱"
-    ],
-    "reactions": [],
-    "type": "album"
-  },
-  {
-    "index": 15,
-    "post_url": "https://t.me/netblocks/1572",
-    "post_id": "netblocks/1572",
-    "date": "2026-10-17T22:23:26+00:00",
-    "date_unix": 1792275806,
-    "edit_date": null,
-    "edit_date_unix": null,
-    "author": null,
-    "author_url": null,
-    "text": "⚠️ Confirmed: Live network data show a significant reduction in internet connectivity across the US territory of #Guam corresponding to power outages as Category 4-equivalent Super Typhoon #Champi passes the island; observed connectivity is now down to 41% of ordinary levels",
-    "text_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29AA0.png')\"><b>⚠️</b></i> Confirmed: Live network data show a significant reduction in internet connectivity across the US territory of <a href=\"?q=%23Guam\">#Guam</a> corresponding to power outages as Category 4-equivalent Super Typhoon <a href=\"?q=%23Champi\">#Champi</a> passes the island; observed connectivity is now down to 41% of ordinary levels",
-    "is_edited": false,
-    "views": 20900,
-    "views_raw": "20.9K",
-    "forward": {
-      "forwarded": false,
-      "from": null,
-      "from_url": null,
-      "date": null,
-      "date_unix": null
-    },
-    "reply": {
-      "is_reply": false,
-      "to_url": null,
-      "to_text": null
-    },
-    "pinned": false,
-    "media": {
-      "has_media": true,
-      "type": "album",
-      "items": [
-        {
-          "type": "photo",
-          "post_id": "netblocks/1572",
-          "url": "https://cdn4.telesco.pe/file/RmW2XrnQLzHxRGdL98KKBbDd4-yyt_vX8FYVosyKPLVwY_bi4n8OI-rXg4fGLD4iahozpVzcFcb-tagku2MuLSLXUzM2lWcrVbZluEDyNu7Du7aRTPSe0pXzWrJtM2o_7UIl5JjFMvZjwme1H03yBwowl-lfD2FMxbGsyLU4EfiQ1mMudX8_GD5ryDGJd2zDaG0aXjJA1nmThGCbwhsPhooRNoexmg3lGD8MCprCkUT_BxCtKwI_mAkTeDLlqdaXXWfPqwsOxB7anidJRRoBmkk7scJZn6hSRmysWt37-mtzLuAzmYpK77D9vtstb_LaQGaoOT_ko9P0bY2oVOG4rQ.jpg",
-          "full_url": "https://cdn4.telesco.pe/file/RmW2XrnQLzHxRGdL98KKBbDd4-yyt_vX8FYVosyKPLVwY_bi4n8OI-rXg4fGLD4iahozpVzcFcb-tagku2MuLSLXUzM2lWcrVbZluEDyNu7Du7aRTPSe0pXzWrJtM2o_7UIl5JjFMvZjwme1H03yBwowl-lfD2FMxbGsyLU4EfiQ1mMudX8_GD5ryDGJd2zDaG0aXjJA1nmThGCbwhsPhooRNoexmg3lGD8MCprCkUT_BxCtKwI_mAkTeDLlqdaXXWfPqwsOxB7anidJRRoBmkk7scJZn6hSRmysWt37-mtzLuAzmYpK77D9vtstb_LaQGaoOT_ko9P0bY2oVOG4rQ.jpg",
-          "thumbnail": null,
-          "local_path": "channels/netblocks/media/photo/netblocks_1572_0.jpg",
-          "raw_url": "https://raw.githubusercontent.com/FutureCodeSystems/telscraper/main/channels/netblocks/media/photo/netblocks_1572_0.jpg",
-          "size_bytes": 4605
-        },
-        {
-          "type": "photo",
-          "post_id": "netblocks/1572",
-          "url": "https://cdn4.telesco.pe/file/bFKjQEJLee8zdjrEaUIGX8jhw1XLda43NUpFn71fbgctMtDOoZA9qVHj6YlAzNasylVLXiGzeWuCxPFgG4cF3-4jePpLoISJAp5d-u-FJUwkamiyeNAipAk7QlukQYzjBJldD8OLfexThCL54dXEQW0ZFYeTV_pSI8TL5FpD-Eci99CJk7s122xm2bA50Q7puoyb8jtIakGyRe721BY83XuTeYDkvtSM8Aet5RFTX8f0mNZXgBcY7nmtJ3XBlvSy1l-mYSTmDMUDTEjcj-yo0Hs7j-TSGvLvK3bkogdTth5LRhE2WNXsv1jANnUOsZy0z2f-d8MXVFnIBrploexlZg.jpg",
-          "full_url": "https://cdn4.telesco.pe/file/bFKjQEJLee8zdjrEaUIGX8jhw1XLda43NUpFn71fbgctMtDOoZA9qVHj6YlAzNasylVLXiGzeWuCxPFgG4cF3-4jePpLoISJAp5d-u-FJUwkamiyeNAipAk7QlukQYzjBJldD8OLfexThCL54dXEQW0ZFYeTV_pSI8TL5FpD-Eci99CJk7s122xm2bA50Q7puoyb8jtIakGyRe721BY83XuTeYDkvtSM8Aet5RFTX8f0mNZXgBcY7nmtJ3XBlvSy1l-mYSTmDMUDTEjcj-yo0Hs7j-TSGvLvK3bkogdTth5LRhE2WNXsv1jANnUOsZy0z2f-d8MXVFnIBrploexlZg.jpg",
-          "thumbnail": null,
-          "local_path": "channels/netblocks/media/photo/netblocks_1572_1.jpg",
-          "raw_url": "https://raw.githubusercontent.com/FutureCodeSystems/telscraper/main/channels/netblocks/media/photo/netblocks_1572_1.jpg",
-          "size_bytes": 33333
-        }
-      ]
-    },
-    "poll": {
-      "has_poll": false,
-      "question": null,
-      "options": [],
-      "total_votes": null,
-      "is_anonymous": null,
-      "is_closed": false
-    },
-    "buttons": [],
-    "hashtags": [
-      "ffffff",
-      "d7e3ec",
-      "Guam",
-      "Champi"
-    ],
-    "mentions": [],
-    "links": [],
-    "emoji": [
-      "️",
-      "😱",
-      "😁",
-      "😢",
-      "🤬",
-      "👍",
-      "🔥",
-      "🎉"
-    ],
-    "reactions": [],
-    "type": "album"
-  },
-  {
-    "index": 16,
-    "post_url": "https://t.me/netblocks/1571",
-    "post_id": "netblocks/1571",
-    "date": "2026-10-17T12:51:57+00:00",
-    "date_unix": 1792241517,
-    "edit_date": null,
-    "edit_date_unix": null,
-    "author": null,
-    "author_url": null,
-    "text": "⚠️ Confirmed: Metrics show a decline in internet connectivity in Sri Lanka corresponding to a nationwide power outage as energy grid operator NSO reports a total system failure linked to instability in the national transmission network",
-    "text_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29AA0.png')\"><b>⚠️</b></i> Confirmed: Metrics show a decline in internet connectivity in Sri Lanka corresponding to a nationwide power outage as energy grid operator NSO reports a total system failure linked to instability in the national transmission network",
-    "is_edited": false,
-    "views": 19700,
-    "views_raw": "19.7K",
-    "forward": {
-      "forwarded": false,
-      "from": null,
-      "from_url": null,
-      "date": null,
-      "date_unix": null
-    },
-    "reply": {
-      "is_reply": false,
-      "to_url": null,
-      "to_text": null
-    },
-    "pinned": false,
-    "media": {
-      "has_media": true,
-      "type": "album",
-      "items": [
-        {
-          "type": "photo",
-          "post_id": "netblocks/1571",
-          "url": "https://cdn4.telesco.pe/file/RmW2XrnQLzHxRGdL98KKBbDd4-yyt_vX8FYVosyKPLVwY_bi4n8OI-rXg4fGLD4iahozpVzcFcb-tagku2MuLSLXUzM2lWcrVbZluEDyNu7Du7aRTPSe0pXzWrJtM2o_7UIl5JjFMvZjwme1H03yBwowl-lfD2FMxbGsyLU4EfiQ1mMudX8_GD5ryDGJd2zDaG0aXjJA1nmThGCbwhsPhooRNoexmg3lGD8MCprCkUT_BxCtKwI_mAkTeDLlqdaXXWfPqwsOxB7anidJRRoBmkk7scJZn6hSRmysWt37-mtzLuAzmYpK77D9vtstb_LaQGaoOT_ko9P0bY2oVOG4rQ.jpg",
-          "full_url": "https://cdn4.telesco.pe/file/RmW2XrnQLzHxRGdL98KKBbDd4-yyt_vX8FYVosyKPLVwY_bi4n8OI-rXg4fGLD4iahozpVzcFcb-tagku2MuLSLXUzM2lWcrVbZluEDyNu7Du7aRTPSe0pXzWrJtM2o_7UIl5JjFMvZjwme1H03yBwowl-lfD2FMxbGsyLU4EfiQ1mMudX8_GD5ryDGJd2zDaG0aXjJA1nmThGCbwhsPhooRNoexmg3lGD8MCprCkUT_BxCtKwI_mAkTeDLlqdaXXWfPqwsOxB7anidJRRoBmkk7scJZn6hSRmysWt37-mtzLuAzmYpK77D9vtstb_LaQGaoOT_ko9P0bY2oVOG4rQ.jpg",
-          "thumbnail": null,
-          "local_path": "channels/netblocks/media/photo/netblocks_1571_0.jpg",
-          "raw_url": "https://raw.githubusercontent.com/FutureCodeSystems/telscraper/main/channels/netblocks/media/photo/netblocks_1571_0.jpg",
-          "size_bytes": 4605
-        },
-        {
-          "type": "photo",
-          "post_id": "netblocks/1571",
-          "url": "https://cdn4.telesco.pe/file/c6Fck7UqG9xe63uyG1ofoX6Gp5Zv6zRtA3-yg-d46-LyVNM-Yi6rCI8_KUbfKZFAY5t7Blsd6P_IqXWQPktgMVh5AKS215Z5iMjk_P2-hfhuR3XovfyDSEWgGvAO5fTXZdSx9imv--E4k1ZWcLEMGjWQB_MYzSyQmW2f5Isy8jGVHXk3evLc7AEKBDLVDWItLGJcqpIW_6ce7ZUKj09YWEtEFy66IA0DvMEUOrNE1aGPbWjbcdLPiQzfQ-xyuDPkkKMrmuJZ4K1jXdvYuSpAW1NE0Ya1aIGdLoANSgv_XrqDTQiR3Gz-6h-h2kvjgeNGV7jio1VEc0O5zaKSEkl-Ng.jpg",
-          "full_url": "https://cdn4.telesco.pe/file/c6Fck7UqG9xe63uyG1ofoX6Gp5Zv6zRtA3-yg-d46-LyVNM-Yi6rCI8_KUbfKZFAY5t7Blsd6P_IqXWQPktgMVh5AKS215Z5iMjk_P2-hfhuR3XovfyDSEWgGvAO5fTXZdSx9imv--E4k1ZWcLEMGjWQB_MYzSyQmW2f5Isy8jGVHXk3evLc7AEKBDLVDWItLGJcqpIW_6ce7ZUKj09YWEtEFy66IA0DvMEUOrNE1aGPbWjbcdLPiQzfQ-xyuDPkkKMrmuJZ4K1jXdvYuSpAW1NE0Ya1aIGdLoANSgv_XrqDTQiR3Gz-6h-h2kvjgeNGV7jio1VEc0O5zaKSEkl-Ng.jpg",
-          "thumbnail": null,
-          "local_path": "channels/netblocks/media/photo/netblocks_1571_1.jpg",
-          "raw_url": "https://raw.githubusercontent.com/FutureCodeSystems/telscraper/main/channels/netblocks/media/photo/netblocks_1571_1.jpg",
-          "size_bytes": 33184
-        }
-      ]
-    },
-    "poll": {
-      "has_poll": false,
-      "question": null,
-      "options": [],
-      "total_votes": null,
-      "is_anonymous": null,
-      "is_closed": false
-    },
-    "buttons": [],
-    "hashtags": [
-      "ffffff",
-      "d7e3ec"
-    ],
-    "mentions": [],
-    "links": [],
-    "emoji": [
-      "️",
-      "😢",
-      "🔥",
-      "🤯",
-      "🤬",
-      "👍",
-      "🥰",
-      "😁",
-      "🎉",
-      "🤩"
-    ],
-    "reactions": [],
-    "type": "album"
-  },
-  {
-    "index": 17,
-    "post_url": "https://t.me/netblocks/1570",
-    "post_id": "netblocks/1570",
-    "date": "2026-10-17T12:02:27+00:00",
-    "date_unix": 1792238547,
-    "edit_date": null,
-    "edit_date_unix": null,
-    "author": null,
-    "author_url": null,
-    "text": "⚠️ Confirmed: Network data show a significant disruption to internet connectivity in Vinnytsia, #Ukraine, following Russia&#39;s latest wave of attacks targeting energy infrastructure, as authorities impose emergency power shutdowns across the country",
-    "text_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29AA0.png')\"><b>⚠️</b></i> Confirmed: Network data show a significant disruption to internet connectivity in Vinnytsia, <a href=\"?q=%23Ukraine\">#Ukraine</a>, following Russia&#39;s latest wave of attacks targeting energy infrastructure, as authorities impose emergency power shutdowns across the country",
-    "is_edited": false,
-    "views": 17100,
-    "views_raw": "17.1K",
-    "forward": {
-      "forwarded": false,
-      "from": null,
-      "from_url": null,
-      "date": null,
-      "date_unix": null
-    },
-    "reply": {
-      "is_reply": false,
-      "to_url": null,
-      "to_text": null
-    },
-    "pinned": false,
-    "media": {
-      "has_media": true,
-      "type": "album",
-      "items": [
-        {
-          "type": "photo",
-          "post_id": "netblocks/1570",
-          "url": "https://cdn4.telesco.pe/file/RmW2XrnQLzHxRGdL98KKBbDd4-yyt_vX8FYVosyKPLVwY_bi4n8OI-rXg4fGLD4iahozpVzcFcb-tagku2MuLSLXUzM2lWcrVbZluEDyNu7Du7aRTPSe0pXzWrJtM2o_7UIl5JjFMvZjwme1H03yBwowl-lfD2FMxbGsyLU4EfiQ1mMudX8_GD5ryDGJd2zDaG0aXjJA1nmThGCbwhsPhooRNoexmg3lGD8MCprCkUT_BxCtKwI_mAkTeDLlqdaXXWfPqwsOxB7anidJRRoBmkk7scJZn6hSRmysWt37-mtzLuAzmYpK77D9vtstb_LaQGaoOT_ko9P0bY2oVOG4rQ.jpg",
-          "full_url": "https://cdn4.telesco.pe/file/RmW2XrnQLzHxRGdL98KKBbDd4-yyt_vX8FYVosyKPLVwY_bi4n8OI-rXg4fGLD4iahozpVzcFcb-tagku2MuLSLXUzM2lWcrVbZluEDyNu7Du7aRTPSe0pXzWrJtM2o_7UIl5JjFMvZjwme1H03yBwowl-lfD2FMxbGsyLU4EfiQ1mMudX8_GD5ryDGJd2zDaG0aXjJA1nmThGCbwhsPhooRNoexmg3lGD8MCprCkUT_BxCtKwI_mAkTeDLlqdaXXWfPqwsOxB7anidJRRoBmkk7scJZn6hSRmysWt37-mtzLuAzmYpK77D9vtstb_LaQGaoOT_ko9P0bY2oVOG4rQ.jpg",
-          "thumbnail": null,
-          "local_path": "channels/netblocks/media/photo/netblocks_1570_0.jpg",
-          "raw_url": "https://raw.githubusercontent.com/FutureCodeSystems/telscraper/main/channels/netblocks/media/photo/netblocks_1570_0.jpg",
-          "size_bytes": 4605
-        },
-        {
-          "type": "photo",
-          "post_id": "netblocks/1570",
-          "url": "https://cdn4.telesco.pe/file/cMV9fuaHtE-4jAwVeBF8JRDFpJvyuny3m4xIGa9AZ2M6cXOzW4IpzRj-Qosc23zT1TlY5gN2idCVA42tzsIz9zuRgOqY6gQzey815vTEBw4ELUwvwXb3PoGKeNTQPe6pBzgQUr9VvqsTsgjyb7gfbooU9i2meWiI-LHoSeo3shkJOvpHbhKfQRU53-9qrCZP3tFzlYD1vXTdni5t1PV7hiFisTw6im0eVCGxfDCIv_GIXB8WsijwqimZqqz8yYIhY5DpHahdVHTIuCLf0Mn-cgHKGEQg8ydadlbcQgWuGKYEiUQ_CliDgeIlTH9acARhf4fDbhfPecxRGKfETSyGZg.jpg",
-          "full_url": "https://cdn4.telesco.pe/file/cMV9fuaHtE-4jAwVeBF8JRDFpJvyuny3m4xIGa9AZ2M6cXOzW4IpzRj-Qosc23zT1TlY5gN2idCVA42tzsIz9zuRgOqY6gQzey815vTEBw4ELUwvwXb3PoGKeNTQPe6pBzgQUr9VvqsTsgjyb7gfbooU9i2meWiI-LHoSeo3shkJOvpHbhKfQRU53-9qrCZP3tFzlYD1vXTdni5t1PV7hiFisTw6im0eVCGxfDCIv_GIXB8WsijwqimZqqz8yYIhY5DpHahdVHTIuCLf0Mn-cgHKGEQg8ydadlbcQgWuGKYEiUQ_CliDgeIlTH9acARhf4fDbhfPecxRGKfETSyGZg.jpg",
-          "thumbnail": null,
-          "local_path": "channels/netblocks/media/photo/netblocks_1570_1.jpg",
-          "raw_url": "https://raw.githubusercontent.com/FutureCodeSystems/telscraper/main/channels/netblocks/media/photo/netblocks_1570_1.jpg",
-          "size_bytes": 33909
-        }
-      ]
-    },
-    "poll": {
-      "has_poll": false,
-      "question": null,
-      "options": [],
-      "total_votes": null,
-      "is_anonymous": null,
-      "is_closed": false
-    },
-    "buttons": [],
-    "hashtags": [
-      "ffffff",
-      "d7e3ec",
-      "Ukraine",
-      "39"
-    ],
-    "mentions": [],
-    "links": [],
-    "emoji": [
-      "️",
-      "🤬",
-      "🔥",
-      "😢",
-      "😁",
-      "🥰",
-      "🎉"
-    ],
-    "reactions": [],
-    "type": "album"
-  },
-  {
-    "index": 18,
-    "post_url": "https://t.me/netblocks/1569",
-    "post_id": "netblocks/1569",
-    "date": "2026-10-17T00:10:51+00:00",
-    "date_unix": 1792195851,
-    "edit_date": null,
-    "edit_date_unix": null,
-    "author": null,
-    "author_url": null,
-    "text": "⚠️ Confirmed: Metrics show a significant disruption to internet connectivity in Zhytomyr Oblast, western #Ukraine, corresponding to power outages after Russian drone attacks targeting energy and transport infrastructure 📉",
-    "text_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29AA0.png')\"><b>⚠️</b></i> Confirmed: Metrics show a significant disruption to internet connectivity in Zhytomyr Oblast, western <a href=\"?q=%23Ukraine\">#Ukraine</a>, corresponding to power outages after Russian drone attacks targeting energy and transport infrastructure <i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9389.png')\"><b>📉</b></i>",
-    "is_edited": false,
-    "views": 18100,
-    "views_raw": "18.1K",
-    "forward": {
-      "forwarded": false,
-      "from": null,
-      "from_url": null,
-      "date": null,
-      "date_unix": null
-    },
-    "reply": {
-      "is_reply": false,
-      "to_url": null,
-      "to_text": null
-    },
-    "pinned": false,
-    "media": {
-      "has_media": true,
-      "type": "album",
-      "items": [
-        {
-          "type": "photo",
-          "post_id": "netblocks/1569",
-          "url": "https://cdn4.telesco.pe/file/RmW2XrnQLzHxRGdL98KKBbDd4-yyt_vX8FYVosyKPLVwY_bi4n8OI-rXg4fGLD4iahozpVzcFcb-tagku2MuLSLXUzM2lWcrVbZluEDyNu7Du7aRTPSe0pXzWrJtM2o_7UIl5JjFMvZjwme1H03yBwowl-lfD2FMxbGsyLU4EfiQ1mMudX8_GD5ryDGJd2zDaG0aXjJA1nmThGCbwhsPhooRNoexmg3lGD8MCprCkUT_BxCtKwI_mAkTeDLlqdaXXWfPqwsOxB7anidJRRoBmkk7scJZn6hSRmysWt37-mtzLuAzmYpK77D9vtstb_LaQGaoOT_ko9P0bY2oVOG4rQ.jpg",
-          "full_url": "https://cdn4.telesco.pe/file/RmW2XrnQLzHxRGdL98KKBbDd4-yyt_vX8FYVosyKPLVwY_bi4n8OI-rXg4fGLD4iahozpVzcFcb-tagku2MuLSLXUzM2lWcrVbZluEDyNu7Du7aRTPSe0pXzWrJtM2o_7UIl5JjFMvZjwme1H03yBwowl-lfD2FMxbGsyLU4EfiQ1mMudX8_GD5ryDGJd2zDaG0aXjJA1nmThGCbwhsPhooRNoexmg3lGD8MCprCkUT_BxCtKwI_mAkTeDLlqdaXXWfPqwsOxB7anidJRRoBmkk7scJZn6hSRmysWt37-mtzLuAzmYpK77D9vtstb_LaQGaoOT_ko9P0bY2oVOG4rQ.jpg",
-          "thumbnail": null,
-          "local_path": "channels/netblocks/media/photo/netblocks_1569_0.jpg",
-          "raw_url": "https://raw.githubusercontent.com/FutureCodeSystems/telscraper/main/channels/netblocks/media/photo/netblocks_1569_0.jpg",
-          "size_bytes": 4605
-        },
-        {
-          "type": "photo",
-          "post_id": "netblocks/1569",
-          "url": "https://cdn4.telesco.pe/file/vNlz5HsUqE4WJL4HNMW6RCwOi5pwjniKjU-6wzn_zU9VToctr2uSIasgoyqa8yR-P6mMJ2Bjolx7Ha7HVlkTTSj6ZyEU6sC1qNzc_Y3oHCZCz85ZoOADi7y_wSe7RXZk75A7ghIS0x8yIwPfoSJigUl6LZXr8ehRmDqxy14pnQHvHi23H1h58Ne_T-ths4EkUvyK6vYEMMiA9vLxe-qr6CwrERz85fZ4eimQGzCRtBumnWEKWFtmhd6y02OppiMYcPhwC1gOdSmChczqxKzqAisuo3f1TsE0t1b5ua_bqYU6uvDdU1FJ-B-OyW0TxquZ2vR43FQyFi0XjLwNpuQX_w.jpg",
-          "full_url": "https://cdn4.telesco.pe/file/vNlz5HsUqE4WJL4HNMW6RCwOi5pwjniKjU-6wzn_zU9VToctr2uSIasgoyqa8yR-P6mMJ2Bjolx7Ha7HVlkTTSj6ZyEU6sC1qNzc_Y3oHCZCz85ZoOADi7y_wSe7RXZk75A7ghIS0x8yIwPfoSJigUl6LZXr8ehRmDqxy14pnQHvHi23H1h58Ne_T-ths4EkUvyK6vYEMMiA9vLxe-qr6CwrERz85fZ4eimQGzCRtBumnWEKWFtmhd6y02OppiMYcPhwC1gOdSmChczqxKzqAisuo3f1TsE0t1b5ua_bqYU6uvDdU1FJ-B-OyW0TxquZ2vR43FQyFi0XjLwNpuQX_w.jpg",
-          "thumbnail": null,
-          "local_path": "channels/netblocks/media/photo/netblocks_1569_1.jpg",
-          "raw_url": "https://raw.githubusercontent.com/FutureCodeSystems/telscraper/main/channels/netblocks/media/photo/netblocks_1569_1.jpg",
-          "size_bytes": 35071
-        }
-      ]
-    },
-    "poll": {
-      "has_poll": false,
-      "question": null,
-      "options": [],
-      "total_votes": null,
-      "is_anonymous": null,
-      "is_closed": false
-    },
-    "buttons": [],
-    "hashtags": [
-      "ffffff",
-      "d7e3ec",
-      "Ukraine"
-    ],
-    "mentions": [],
-    "links": [],
-    "emoji": [
-      "️",
-      "📉",
-      "😱",
-      "🤬",
-      "👍",
-      "😢",
-      "🔥",
-      "😁",
-      "👏"
-    ],
-    "reactions": [],
-    "type": "album"
-  },
-  {
-    "index": 19,
-    "post_url": "https://t.me/netblocks/1568",
-    "post_id": "netblocks/1568",
-    "date": "2026-10-16T09:54:35+00:00",
-    "date_unix": 1792144475,
-    "edit_date": null,
-    "edit_date_unix": null,
-    "author": null,
-    "author_url": null,
-    "text": "⚠️ Confirmed: Network data show a decline in internet connectivity in Volyn Oblast, western #Ukraine, corresponding to power outages after an onslaught of deadly Russian drone attacks targeting energy infrastructure overnight 🔌",
-    "text_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29AA0.png')\"><b>⚠️</b></i> Confirmed: Network data show a decline in internet connectivity in Volyn Oblast, western <a href=\"?q=%23Ukraine\">#Ukraine</a>, corresponding to power outages after an onslaught of deadly Russian drone attacks targeting energy infrastructure overnight <i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F948C.png')\"><b>🔌</b></i>",
-    "is_edited": false,
-    "views": 18700,
-    "views_raw": "18.7K",
-    "forward": {
-      "forwarded": false,
-      "from": null,
-      "from_url": null,
-      "date": null,
-      "date_unix": null
-    },
-    "reply": {
-      "is_reply": false,
-      "to_url": null,
-      "to_text": null
-    },
-    "pinned": false,
-    "media": {
-      "has_media": true,
-      "type": "album",
-      "items": [
-        {
-          "type": "photo",
-          "post_id": "netblocks/1568",
-          "url": "https://cdn4.telesco.pe/file/RmW2XrnQLzHxRGdL98KKBbDd4-yyt_vX8FYVosyKPLVwY_bi4n8OI-rXg4fGLD4iahozpVzcFcb-tagku2MuLSLXUzM2lWcrVbZluEDyNu7Du7aRTPSe0pXzWrJtM2o_7UIl5JjFMvZjwme1H03yBwowl-lfD2FMxbGsyLU4EfiQ1mMudX8_GD5ryDGJd2zDaG0aXjJA1nmThGCbwhsPhooRNoexmg3lGD8MCprCkUT_BxCtKwI_mAkTeDLlqdaXXWfPqwsOxB7anidJRRoBmkk7scJZn6hSRmysWt37-mtzLuAzmYpK77D9vtstb_LaQGaoOT_ko9P0bY2oVOG4rQ.jpg",
-          "full_url": "https://cdn4.telesco.pe/file/RmW2XrnQLzHxRGdL98KKBbDd4-yyt_vX8FYVosyKPLVwY_bi4n8OI-rXg4fGLD4iahozpVzcFcb-tagku2MuLSLXUzM2lWcrVbZluEDyNu7Du7aRTPSe0pXzWrJtM2o_7UIl5JjFMvZjwme1H03yBwowl-lfD2FMxbGsyLU4EfiQ1mMudX8_GD5ryDGJd2zDaG0aXjJA1nmThGCbwhsPhooRNoexmg3lGD8MCprCkUT_BxCtKwI_mAkTeDLlqdaXXWfPqwsOxB7anidJRRoBmkk7scJZn6hSRmysWt37-mtzLuAzmYpK77D9vtstb_LaQGaoOT_ko9P0bY2oVOG4rQ.jpg",
-          "thumbnail": null,
-          "local_path": "channels/netblocks/media/photo/netblocks_1568_0.jpg",
-          "raw_url": "https://raw.githubusercontent.com/FutureCodeSystems/telscraper/main/channels/netblocks/media/photo/netblocks_1568_0.jpg",
-          "size_bytes": 4605
-        },
-        {
-          "type": "photo",
-          "post_id": "netblocks/1568",
-          "url": "https://cdn4.telesco.pe/file/MkRF1KaoNR7ZR2_cXpA4-2plPSUEekrhrLxjzNLcLkr-8AZ_Of4_348Md8Q5xIS-REUxeHtOCWz1LfKENsXPVUO3HRyFyeht1DOxCJxEKNKjnijgFNEawUs2j-AGBAp4QppeSWTgvWK--ONC9ZETAdSiYbnh99z-QZmePnzpaTZ9Ztn58p2PfUlA6E6KHXKIrJFgVJkH4bBedAyU73WgrRaYRGA6A-MQO9Jk0e1Rfuka1e6ponXqbGmrbQXP3lI_xfOUTgJv2ogTJ18079X9SqQ2oyixanwLOdHKHeE_8Uhec5JSD9RjtyRLqE8PSzfm8NfDF4MJxEvtPM-r9MMLtg.jpg",
-          "full_url": "https://cdn4.telesco.pe/file/MkRF1KaoNR7ZR2_cXpA4-2plPSUEekrhrLxjzNLcLkr-8AZ_Of4_348Md8Q5xIS-REUxeHtOCWz1LfKENsXPVUO3HRyFyeht1DOxCJxEKNKjnijgFNEawUs2j-AGBAp4QppeSWTgvWK--ONC9ZETAdSiYbnh99z-QZmePnzpaTZ9Ztn58p2PfUlA6E6KHXKIrJFgVJkH4bBedAyU73WgrRaYRGA6A-MQO9Jk0e1Rfuka1e6ponXqbGmrbQXP3lI_xfOUTgJv2ogTJ18079X9SqQ2oyixanwLOdHKHeE_8Uhec5JSD9RjtyRLqE8PSzfm8NfDF4MJxEvtPM-r9MMLtg.jpg",
-          "thumbnail": null,
-          "local_path": "channels/netblocks/media/photo/netblocks_1568_1.jpg",
-          "raw_url": "https://raw.githubusercontent.com/FutureCodeSystems/telscraper/main/channels/netblocks/media/photo/netblocks_1568_1.jpg",
-          "size_bytes": 33136
-        }
-      ]
-    },
-    "poll": {
-      "has_poll": false,
-      "question": null,
-      "options": [],
-      "total_votes": null,
-      "is_anonymous": null,
-      "is_closed": false
-    },
-    "buttons": [],
-    "hashtags": [
-      "ffffff",
-      "d7e3ec",
-      "Ukraine"
-    ],
-    "mentions": [],
-    "links": [],
-    "emoji": [
-      "️",
-      "🔌",
-      "🤬",
-      "😁",
-      "😢",
-      "👍",
-      "🎉",
-      "🔥",
-      "🥰",
-      "🤯",
-      "🤩"
     ],
     "reactions": [],
     "type": "album"
